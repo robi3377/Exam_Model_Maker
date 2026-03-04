@@ -1,0 +1,595 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘ungraforientatcu5vârfurisi8arce. Care B. ((x+1)%2==0) || (x>=2)
+,
+dintre urma˘toarele liste de valori pot reprezenta sirul gradelor C. ((x+1)%2==0) && (x>=2)
+,
+exterioarealevârfuriloraceluigraf? D. !((x%2==0)||(x>0))
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ un graf neorientat cu 50 noduri ¸si 32 B. n·2 (n−1)·(n−2)
+muchii. Care este numa˘rul maxim de varfuri cu gradul 0 pe C. (n−1)·2 (n)·(n−1)
+carelepoateaveagraful? D. (n+1)·2 (n−1)·(n−2)
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘pentru
+, nSw++, eSortat=0;
+7
+apelulf(2,9)?
+int aux=t[i];
+8
+void f(unsigned x, unsigned y){ t[i]=t[i+1];
+1 9
+if (x<y){ t[i+1]=aux;
+2 10
+x=x-y; }
+3 11
+y=x+y; }
+4 12
+x=y-x; }
+5 13
+} return nSw;
+6 14
+while (x>=y){ }
+7 15
+printf("%c", 'A'); int main(){
+8 16
+x=x-y; int t[]={1,3,4,5,2,6}, n=6;
+9 17
+printf("%c", 'B'); int nSw=bubble(t, n);
+10 18
+} return 0;
+11 19
+} }
+12 20
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiademaijos. Ceseafiseazalaapelul
+, C. 16 12 13 14 15 16
+f(5)?
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentruprogramuldemaijos,cevaloaresereturneaza˘ C. 2
+dinfunctiabubble? D. 6
+,
+int bubble(int t[], int n){ E. 1
+1
+int nSw=0, eSortat=0; F. 5
+2
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care este valoarea variabilei k, dupa˘ executia urma˘- parcursulaplica˘riimetodeiindicate.
+,
+toareisecventedecodC? A. 6,7
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Cevaloarevaaveavariabila r,dupa˘executareaurma˘-
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care este valoarea variabilei k, dupa˘ executia urma˘- }
+, 8
+toareisecventedecodC?
+, A. 0
+int n=100, k=0;
+1 B. recursivitateinfinita˘
+for (int i=0; i<n; i++){
+2 C. 7
+for (int j=i+1; j<n; j++){
+3
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Careestevaloareavariabilei k,dupa˘executiaurma˘-
+, C. recursivitateinfinita˘
+toareisecventedecodC?
+, D. 7
+1 int n=100, k=0; E. 0
+for (int i=0; i<n; i++){
+2 F. 9
+for (int j=i+1; j<n; j++){
+3 14. (3p.) Pentru a verifica daca˘ în tabloul unidimensional
+k++;
+4 (6,7,11,15,16,25,30)exista˘elementulcuvaloareax=11,se
+}
+5 aplica˘ metoda căutării binare. Indicati succesiunea de ele-
+} ,
+6 mentedintablouaca˘rorvaloaresecompara˘cuvaloarealuixpe
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiademaijos. Câtecaractere⁎se
+,
+afiseaza˘laapelulf(20, 2024) E. recursivitateinfinita˘
+F. 13
+int f(int x, int y) {
+1
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ un graf orientat cu 5 vârfuri si 8 arce. A. (cid:79)(mn)
+,
+Caredintreurma˘toarelelistedevaloripotreprezentas , irulgrade- B. (cid:79)(m∗log 2 n)
+lorexterioarealevârfuriloraceluigraf? C. (cid:79)(n∗log m)
+2
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se utilizeaza˘ metoda backtracking pentru a genera spectivnelemente,secunoasteunalgoritmoptimderezolvare,
+,
+toate submultimile cu 4 elemente ale multimii {1, 2, 3, 4, avândcomplexitateadetimp:
+, ,
+5, 6}. Câtesolut , iisevorgenera? A. (cid:79)(mn)
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ functia de mai jos. Ce se afiseaza la F. 6,7
+,
+apelulf(5)? 15. (3p.) Ce valoare va avea variabila r, dupa˘ executarea ur-
+ma˘toareisecventedecodC?
+1 void f(int x) { ,
+printf("%d",x); int num = 153, r = 0, x = num;
+2 1
+while(x>1){ while (x != 0) {
+3 2
+f(x-2); int y = x % 10;
+4 3
+x=x-1; r = r + y ⁎ y ⁎ y;
+5 4
+} x = x / 10;
+6 5
+} }
+7 6
+Pagina2din4
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care este valoarea variabilei a, dupa˘ executarea ur-
+ma˘toareisecventedecod? F. 153
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiademaijos. Câtecaractere⁎se
+, 2 void f(unsigned a,unsigned n){
+afiseaza˘laapelulf(20, 2024)
+for (unsigned i=1; i<=n; i++){
+3
+int f(int x, int y) { if (i%2==0)
+1 4
+printf("⁎"); a=a-i⁎i;
+2 5
+if(x<=1 || y<=1) else
+3 6
+return 0; a=a+i⁎i;
+4 7
+if(x>y) }
+5 8
+return 1+f(f(x/y,y),y); printf("%u", a);
+6 9
+return 1+f(x,f(x,y/x)); }
+7 10
+Pagina2din4
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘daca˘, dintrecareunsingurnodesteizolat,sepotconstrui.
+,
+dupa˘apel,secitesc,înaceasta˘ordine,numerele212 57 3254 A. n·2n·(n+1)
+91 6310 0? B. (n+1)·2 (n−1)·(n−2)
+void f(){ C. (n−1)·2 (n)·(n−1)
+1
+2 unsigned x, y=0; D. n·2 (n−1)·(n−2)
+3 scanf("%u", &x); E. (n−1)·2 (n−1)·(n−2)
+4 while (x!=0){ F. n·2n·(n−1)
+while(x>9)
+5 16. (3p.) Câtefrunzearearboreledatprinvectoruldetati(6,
+x=x/10; ,
+6 2, 3, 4, 6, 0)?
+y=y⁎10+x;
+7 A. 5
+scanf("%u", &x);
+8
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Ce valoare va avea variabila r, dupa˘ executarea ur-
+printf("⁎");
+2
+ma˘toareisecventedecodC?
+3 if(x<=1 || y<=1) ,
+return 0; int num = 153, r = 0;
+4 1
+if(x>y) int x = num;
+5 2
+return 1+f(f(x/y,y),y); while (x != 0) {
+6 3
+return 1+f(x,f(x,y/x)); int y = x % 10;
+7 4
+} r = r + y ⁎ y ⁎ y;
+8 5
+x = x / 10;
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ functia C de mai jos. Ce valoare se va
+,
+E. (1,0,1,1,1) afisapentruapelulf(25,6)
+,
+F. (2,3,2,1,1)
+1
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se utilizeaza˘ metoda backtracking pentru a genera spectivnelemente,secunoas , teunalgoritmoptimderezolvare,
+toate submultimile cu 4 elemente ale multimii {1, 2, 3, 4, avândcomplexitateadetimp:
+5, 6}. Câtes , olut , iisevorgenera? , A. (cid:79)(n∗log 2 m)
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Ce valoare va avea variabila r, dupa˘ executarea ur- dintrecareunsingurnodesteizolat,sepotconstrui.
+ma˘toareisecventedecodC? A.
+n·2n·(n+1)
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ functia de mai jos. Ce valoare se re-
+void f(){ ,
+1 turneazalaapelulg(1,1)?
+unsigned x;
+2
+3 scanf("%u", &x); 1 int g(int x, int y){
+4 unsigned y=0; 2 if (x > 0){
+5 while (x!=0){ 3 if (y == 0)
+6 while(x>9){ 4 return g(x-1,1);
+7 x=x/10; 5 if (y > 0)
+8 } 6 return g(x-1, g(x, y-1));
+9 y=y⁎10+x; 7 }
+10 scanf("%u", &x); 8 return y+1;
+11 } 9 }
+printf("%u", y);
+12 A. recursivitateinfinita˘
+}
+13 B. 2
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se utilizeaza˘ metoda backtracking pentru a genera
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Careestevaloareavariabilei k,dupa˘executiaurma˘- 4
+, if(x>y)
+toareisecventedecodC? 5
+, return 1+f(f(x/y,y),y);
+6
+1 int n=100, k=0; 7 return 1+f(x,f(x,y/x));
+2 for (int i=0; i<n; i++){ 8 }
+for (int j=i+1; j<n; j++){
+3
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Ungrafneorientatare10noduri,numerotatedela1
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Cevalorisevorrega˘siînvectorul v,dupa˘executarea
+int g(int x, int y){
+1
+urma˘toareisecventedecod?
+2 if (x > 0){ ,
+if (y == 0) int v[] = {1,2,3,4,5,6};
+3 1
+return g(x-1,1); do{
+4 2
+if (y > 0) for(int i=1;i<=5;i++){
+5 3
+return g(x-1, g(x, y-1)); v[i]=1+v[i-1];
+6 4
+} }
+7 5
+return y+1; v[0]=v[5];
+8 6
+} } while (v[5]<15);
+9 7
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiademaijos. Câtecaractere⁎se
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[HARD] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Consider the following recursive function in Python:
+
+```python
+def mystery(x):
+    if x == 0:
+        return 0
+    else:
+        return x + mystery(x - 1)
+```
+
+What will be the output of calling `mystery(5)`?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] In a recursive algorithm for calculating factorial, which of the following is crucial to prevent infinite recursion?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] What is the time complexity of the following recursive function that calculates the nth Fibonacci number?
+
+```python
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+```
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Consider the following recursive function for checking if a string is a palindrome:
+
+```python
+def is_palindrome(s):
+    if len(s) <= 1:
+        return True
+    elif s[0] != s[-1]:
+        return False
+    else:
+        return is_palindrome(s[1:-1])
+```
+
+Which of the following strings will return `True` when passed to `is_palindrome`?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Consider the recursive function defined below:
+
+```python
+ def mystery(n):
+     if n == 0:
+         return 0
+     else:
+         return n + mystery(n // 2)
+```
+What is the result of calling `mystery(10)`?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Which of the following statements is true about recursive functions?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Given the following recursive function:
+
+```python
+ def factorize(n):
+     if n == 1:
+         return [1]
+     else:
+         return factorize(n - 1) + [n]
+```
+What does the function `factorize(4)` return?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] A recursive function is designed to solve a problem by breaking it into smaller sub-problems. Which of the following best describes 'tail recursion'?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[HARD] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[HARD] S.L.dr. ing. StelianNICOLA
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[HARD] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:84586731-m01-b9e91179 ===
+[HARD] În contextul recursivității, ce reprezintă 'cazul de bază'?
+
+=== source:84586731-m01-b9e91179 ===
+[HARD] Ce se întâmplă dacă nu se definește un caz de bază într-o funcție recursivă?
+
+=== source:84586731-m01-b9e91179 ===
+[HARD] Cum poate fi optimizată o funcție recursivă pentru a evita recalcularea acelorași subprobleme?
+
+=== source:84586731-m01-b9e91179 ===
+[HARD] Care dintre următoarele afirmații despre recursivitate este adevărată?
+
+=== source:84586731-m01-b9e91179 ===
+[HARD] În implementarea unui algoritm de căutare binară recursiv, care dintre următoarele este un aspect crucial?
+
+=== source:84586731-m02-b9e91179 ===
+[HARD] Ce se întâmplă dacă lipsește condiția de oprire într-o funcție recursivă?
+
+=== source:84586731-m02-b9e91179 ===
+[HARD] Care dintre următoarele funcții recursiv calculate factorialul unui număr întreg pozitiv?
+
+=== source:84586731-m02-b9e91179 ===
+[HARD] Cum se caracterizează recursivitatea indirectă?
+
+=== source:84586731-m02-b9e91179 ===
+[HARD] Ce se întâmplă dacă o funcție recursivă este apelată cu un parametru care nu ajunge niciodată la condiția de oprire?
+
+=== source:84586731-m02-b9e91179 ===
+[HARD] Un programator scrie o funcție recursivă pentru a calcula suma elementelor dintr-o listă de numere întregi. Care ar trebui să fie condiția de oprire?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[HARD] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce se va afișa la apelul funcției recursiv test(3) pentru funcția de mai jos?
+
+void test(int n) {
+    if (n > 0) {
+        printf("%d ", n);
+        test(n - 1);
+    }
+    printf("%d ", n);
+}
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care este rezultatul final al apelului funcției recursiv sum(4) definită astfel?
+
+int sum(int n) {
+    if (n == 0) return 0;
+    return n + sum(n - 1);
+}
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce problemă ar putea apărea la execuția unui program care conține o funcție recursivă fără un caz de bază clar definit?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Cum poate afecta utilizarea recursivității eficiența unui algoritm în comparație cu o implementare iterativă echivalentă?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Cum se poate transforma o funcție recursivă mutuală (unde funcțiile se apelează reciproc) în funcții iterative pentru a îmbunătăți eficiența?

@@ -1,0 +1,339 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ functia C de mai jos. Ce valoare se va
+, 14 }
+afisapentruapelulf(25,6)
+, 15 return nSw;
+1 void f(unsigned a,unsigned n){ 16 }
+2 for (unsigned i=1; i<=n; i++){ 17 int main(){
+3 if (i%2==0){ 18 int t[]={1,3,4,5,2,6};
+4 a=a-i⁎i; 19 int n=6;
+5 } 20 int nSw=bubble(t, n);
+6 else{ 21 return 0;
+7 a=a+i⁎i; 22 }
+}
+8
+} A. 3
+9
+printf("%u", a); B. 4
+10
+} C. 5
+11
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘ungraforientatcu5vârfurisi8arce. Care A. 053102010
+,
+dintre urma˘toarele liste de valori pot reprezenta sirul gradelor B. 53102010
+,
+exterioarealevârfuriloraceluigraf? C. 32100100
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘cerintaurmatoare: A. 32100100
+,
+Se dă un şir x format din n numere naturale B. 5310201
+nenule. Pentru fiecare element x din şir să se
+i C. 053102010
+verifice dacă există un număr k astfel încât
+D. 53102000
+elementul x să fie egal cu suma primelor k elemente
+i E. 32100100
+din şir.
+F. 53102010
+Pentru aceasta˘ cerinta˘ exista˘ un algoritm optim de rezolvare
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Caredintreurma˘toareleexpresiiarevaloareadeade- 2
+do{
+va˘rAdevaratdaca˘sinumaidaca˘valoareavariabileiîntregifa˘ra˘ 3
+, for(int i=1;i<=5;i++){
+semnneunnumarputerealui2? 4
+v[i]=1+v[i-1];
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Ungrafneorientatare10noduri,numerotatedela1
+int f(int x, int y) {
+la10,simuchiile[1,2],[2,3],[2,10],[3,10],[4,5],[4,6],[5,6], 1
+, printf("⁎");
+[6,9],[7,8],[7,9],[8,9]. Indicatinuma˘rulminimdemuchiicare 2
+, if(x<=1 || y<=1)
+trebuieada˘ugatepentrucagrafulobtinutsa˘fieeulerian. 3
+, return 0;
+4
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Câtefrunzeare arboreledatprinvectoruldetati(6, 5 if (y > 0)
+,
+2, 3, 4, 6, 0)? 6 return g(x-1, g(x, y-1));
+}
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Careestevaloareavariabileia,dupa˘executareaurma˘-
+}
+13
+toareisecventedecod?
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ variabilele x si y de tip int. Care din- 8
+,
+}
+treexpresiiledemaijosarevaloarenenula˘daca˘sinumaidaca˘ 9
+,
+numa˘rulobt , inutprinînsumareavalorilorvariabilelorareultima A. 13
+cifra˘0?
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiademaijos. Câtecaractere⁎se
+,
+F. 17 13 14 15 16 17 afiseaza˘laapelulf(20, 2024)
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘variabilele x si y detipint. Caredin- 18. (3p.) Daca˘seutilizeza˘metodabacktrackingpentruagen-
+,
+treexpresiiledemaijosarevaloarenenula˘daca˘sinumaidaca˘ eratoatepermutarilea4elementesiprimele5permuta˘rivorfi
+, ,
+numa˘rulobtinutprinînsumareavalorilorvariabilelorareultima (4,3,2,1),(4,3,1,2),(4,2,3,1),(4,2,1,3),(4,1,3,2),
+,
+cifra˘0? atunciultimasolutiegenerata˘este:
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Daca˘seutilizeza˘metodabacktrackingpentruagen-
+eratoatepermutarilea4elementesiprimele5permuta˘rivorfi
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care dintre expresiile de mai jos are valoare logica˘
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care dintre expresiile de mai jos are valoare logica˘ 26. (3p.) Daca˘ se considera˘ algortimul de sortare prin inter-
+deadevăratdaca˘sinumaidaca˘valoareavariabileiîntregifa˘ra˘ clasare(înimplementarestandard)avectorilorv1=(2, 7, 10,
+,
+semn x esteunnuma˘rîntreg,parsistrictpozitiv? 15, 21) si v2=(1, 3, 8, 9, 21), în câte dintre comparatii
+, , ,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Care dintre expresiile de mai jos are valoare logica˘
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Which of the following operations would set the 3rd bit (from the right, 0-indexed) of the integer x to 1?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] What does the expression (x & (x - 1)) == 0 check for a positive integer x?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Consider a 4-bit binary number. Which operation will toggle all bits of the number x?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] What is the result of the following expression if x = 6: x << 1?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Which of the following expressions clears the least significant set bit of an integer x?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] What is the result of the expression (15 & 7) | (8 ^ 5)?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] If x = 5, what is the result of the bitwise operation (~x & 9)?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Given the expression ((a << 2) & 12) | (b >> 1), if a = 2 and b = 7, what is the result?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] What is the outcome of ~x when x is an 8-bit unsigned integer with a value of 240?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Determine the result of the following expression: (0b1101 >> 1) & (0b1001 << 2).
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care dintre următoarele operații va schimba bitul cel mai semnificativ al unui număr pe 8 biți?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Ce efect are operația x & 0 pe un număr întreg x?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Cum puteți determina dacă un număr întreg x este par folosind operații pe biți?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care dintre următoarele operații va inversa bitul cel mai puțin semnificativ al unui număr întreg x?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Ce valoare are expresia (x | (1 << 3)) pentru x = 0b1001?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Cum se poate verifica dacă al doilea bit (de la dreapta) al unui număr x este 1?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Ce efect are operația x ^= x asupra unui număr întreg x?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care este rezultatul expresiei ~(x | y) dacă x = 0b1010 și y = 0b1100?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care este rezultatul operației bitwise XOR pentru numerele binare 1010 și 1100?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce valoare va avea expresia (5 << 2) | 3?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce efect are aplicarea operației x & 1 asupra unui număr întreg x?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Dacă a = 12 și b = 5, care este rezultatul expresiei a ^ b?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care este rezultatul operației bitwise NOT pe un număr întreg de 8 biți 00001111?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce valoare va avea expresia ((8 | 4) & 6)?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce face operația x >> 1 asupra numărului binar x?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Dacă x = 13, ce valoare va avea x după aplicarea operației x &= 7?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care este rezultatul expresiei ((x << 2) | (x >> 2)) pentru x = 0b0011?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Dacă x = 0b101010, care este valoarea expresiei (x & 0b111000) >> 3?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce efect are expresia (x | (1 << n)) asupra unui număr întreg x?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce valoare are expresia ((x & y) ^ (x | y)) dacă x = 0b1111 și y = 0b0000?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Cum se poate verifica dacă al treilea bit (de la dreapta) al unui număr x este 0?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce face operația (x ^= (1 << 4)) asupra unui număr întreg x?

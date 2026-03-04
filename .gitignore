@@ -1,0 +1,42 @@
+# =============================================================
+# Exam Model Generator — .gitignore
+# =============================================================
+
+# ── Secrets ───────────────────────────────────────────────────
+backend/.env
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Runtime data (uploaded / generated files) ─────────────────
+backend/uploads/
+backend/data/generated/
+backend/data/structures/
+
+# ── Editor / OS artefacts ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# ── Claude Code local settings ────────────────────────────────
+.claude/

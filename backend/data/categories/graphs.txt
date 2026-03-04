@@ -1,0 +1,259 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Careestevaloareavariabileia,dupa˘executareaurma˘-
+toareisecventedecod? A. 32100100
+,
+unsigned int a=10; B. 53102010
+1
+if((a&0x1)==0) C. 32100100
+2
+3 a=10; D. 053102010
+4 else E. 5310201
+a=11;
+5 F. 53102000
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ variabilele x si y de tip int. Care din- C. 15,7,11
+,
+treexpresiiledemaijosarevaloarenenula˘daca˘sinumaidaca˘ D. 6,7,11
+,
+numa˘rulobtinutprinînsumareavalorilorvariabilelorareultima E. 11
+,
+cifra˘0?
+F. 6,11
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Numa˘rul de elemente nule ale matricei de adiacenta˘
+F. 53102000 ,
+asociata˘unuiarborecunnodurieste:
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Cevalorisevorrega˘siînvectorul v,dupa˘executarea 5
+}
+urma˘toareisecventedecod? 6
+, while (x>=y){
+7
+1 int v[] = {1,2,3,4,5,6}; 8 printf("%c", 'A');
+2 do{ 9 x=x-y;
+3 for(int i=1;i<=5;i++){ 10 printf("%c", 'B');
+4 v[i]=1+v[i-1]; 11 }
+5 } 12 }
+v[0]=v[5];
+6
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Numa˘rul de elemente nule ale matricei de adiacenta˘ unsigned y=0;
+, 4
+asociata˘unuiarborecunnodurieste: while (x!=0){
+5
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘ungraforientatcu5vârfurisi8arce. Care 13. (3p.) Se considera˘ functia de mai jos. Ce valoare se re-
+, ,
+dintre urma˘toarele liste de valori pot reprezenta sirul gradelor turneazalaapelulg(1,1)?
+,
+exterioarealevârfuriloraceluigraf?
+int g(int x, int y){
+1
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘daca˘,
+, E. (4,4,4,4)
+dupa˘apel,secitesc,înaceasta˘ordine,numerele212 57 3254
+F. (1,2,4,3)
+91 6310 0?
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Considerând ca˘ un octet este format din 8 biti si ca˘
+unsigned int a=10; , ,
+1 tipul de date uint16_t reprezinta˘ un întreg fa˘ra˘ semn, pe o
+if((a&0x1)==0)
+2 dimensiune de 16 biti, câti octeti ocupa˘ în memorie urma˘torul
+a=10; , , ,
+3 tablou,declaratcasiuint16_t v[10]?
+else a=11; ,
+4
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ un graf neorientat cu 50 noduri¸si 32 [6,9],[7,8],[7,9],[8,9]. Indicatinuma˘rulminimdemuchiicare
+,
+muchii. Careestenuma˘rulmaximdevarfuricugradul0pecare trebuieada˘ugatepentrucagrafulobtinutsa˘fieeulerian.
+,
+lepoateaveagraful? A. 3
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘cerintaurmatoare: A. (n>>1)==0
+,
+Se dă un şir x format din n numere naturale B. (n-1)&(n+1)==0
+nenule. Pentru fiecare element x din şir să se C. (n-1)&n==0
+i
+verifice dacă există un număr k astfel încât D. (n<<1)==0
+elementul x i să fie egal cu suma primelor k elemente E. (n+1)&n==0
+din şir.
+F. (n-1)|n==0
+Pentru aceasta˘ cerinta˘ exista˘ un algoritm optim de rezolvare
+, 25. (3p.) Se utilizeaza˘ metoda backtracking pentru a gen-
+avândcomplexitateadetimp:
+era toate anagramele (permuta˘ri ale caracterelor) cuvantului
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘daca˘,
+,
+dupa˘apel,secitesc,înaceasta˘ordine,numerele212 57 3254 A. ABABA
+91 6310 0? B. ABABABABA
+void f(){ C. BABABABA
+1
+unsigned x; D. ABABAB
+2
+3 scanf("%u", &x); E. ABABABAB
+4 unsigned y; F. ABABABA
+y=0;
+5 24. (3p.) Se considera˘ functia C de mai jos. Ce valoare se va
+,
+while (x!=0){
+6 afisapentruapelulf(25,6)
+,
+while(x>9){
+7
+void f(unsigned a,unsigned n){
+x=x/10; 1
+8
+for (unsigned i=1; i<=n; i++){
+} 2
+9 if (i%2==0){
+y=y⁎10+x; 3
+10
+scanf("%u", &x); 4 a=a-i⁎i;
+11
+}
+} 5
+12
+printf("%u", y); 6 else{
+13
+a=a+i⁎i;
+} 7
+14
+}
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ functia de mai jos. Ce valoare se re- E. 15
+,
+turneazalaapelulg(1,1)? F. 64
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Ungrafneorientatare10noduri,numerotatedela1 4
+la10,simuchiile[1,2],[2,3],[2,10],[3,10],[4,5],[4,6],[5,6], 5 }
+[6,9],[ , 7,8],[7,9],[8,9]. Indicatinuma˘rulminimdemuchiicare 6 else{
+, a=a+i⁎i;
+trebuieada˘ugatepentrucagrafulobtinutsa˘fieeulerian. 7
+, }
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Numa˘ruldeelementenulealematriceideadiacenta˘ 3
+, v[i]=1+v[i-1];
+asociata˘unuiarborecunnodurieste: 4
+}
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ un graf neorientat cu 50 noduri¸si 32 A. 1
+muchii. Careestenuma˘rulmaximdevarfuricugradul0pecare B. 3
+lepoateaveagraful? C. 10
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] In a directed graph represented using an adjacency list, what is the time complexity to check if there is an edge from vertex u to vertex v?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Which of the following algorithms is NOT typically used for finding the shortest path in a graph?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] In a graph, which of the following statements is true regarding a topological sort?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] In a directed graph with 7 vertices and 15 edges, what is the maximum possible number of strongly connected components?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] What is the minimum number of edges needed to ensure that a graph with 6 vertices is connected?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] In an undirected graph with 10 vertices and 25 edges, what is the maximum possible degree of a vertex?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Într-un graf neorientat, care este numărul maxim de muchii care se pot forma între noduri fără a crea un ciclu?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care dintre următoarele algoritmi poate fi folosit pentru a detecta existența unui ciclu într-un graf orientat?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Ce structură de date este cea mai eficientă pentru reprezentarea unui graf rar (un graf cu un număr mic de muchii comparativ cu numărul maxim posibil de muchii)?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care dintre următoarele algoritme este folosit pentru a detecta un ciclu într-un graf orientat?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care este complexitatea temporală a algoritmului BFS (Breadth-First Search) aplicat pe un graf reprezentat sub formă de listă de adiacență?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Într-un graf neorientat, care este numărul maxim de muchii pe care îl poate avea graful dacă are 8 noduri?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Într-un graf orientat, care dintre următoarele algoritme poate fi utilizat pentru a determina ordinea de parcurgere a nodurilor astfel încât fiecare muchie să fie orientată de la un nod anterior la un nod ulterior?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care este complexitatea de timp pentru a verifica dacă un graf neorientat reprezentat prin matrice de adiacență este complet conectat?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] În contextul unui graf neorientat, ce înseamnă un graf bipartit?

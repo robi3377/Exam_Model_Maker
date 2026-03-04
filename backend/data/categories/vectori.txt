@@ -1,0 +1,526 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Având vectorul int v[] = {3, 1, 4, 1, 5, 9, 2, 6, 5}, care este valoarea elementului de la indexul obținut prin împărțirea sumei tuturor elementelor la numărul de elemente din vector?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Dacă avem un vector de n elemente inițializat astfel: int v[n] = {0}, ce valoare va avea v[n-1] după atribuirea v[n-1] = n?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Considerați vectorul int v[] = {10, 20, 30, 40, 50}; Ce se va afișa după executarea secvenței de cod următoare? for (int i = 0; i < 5; i += 2) printf("%d ", v[i]);
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare va avea elementul v[3] după executarea secvenței de cod de mai jos?
+[KOD]
+int v[] = {2, 4, 6, 8, 10};
+for (int i = 0; i < 5; i++) {
+    if (v[i] % 4 == 0) {
+        v[i] = v[i] / 2;
+    }
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va avea vectorul v după executarea secvenței de cod de mai jos? 
+[KOD]
+int v[] = {1, 2, 3, 4, 5};
+for (int i = 0; i < 5; i++) {
+    v[i] *= 2;
+    if (i % 2 == 0) {
+        v[i] += 1;
+    }
+}
+[/KOD]
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este valoarea variabilei 'sum' după executarea următorului cod? 
+[KOD]
+int v[] = {3, 1, 4, 1, 5, 9};
+int sum = 0;
+for (int i = 1; i < 6; i += 2) {
+    sum += v[i];
+}
+[/KOD]
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este valoarea minimă a elementelor din vectorul rezultant după executarea următorului cod? 
+[KOD]
+int v[] = {9, 7, 5, 3, 1};
+for (int i = 0; i < 5; i++) {
+    if (i % 2 == 0) {
+        v[i] -= 3;
+    } else {
+        v[i] += 2;
+    }
+}
+[/KOD]
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare se va afișa în urma executării următorului cod?
+[KOD]
+int v[] = {2, 4, 6, 8, 10};
+int i, j, sum = 0;
+for (i = 0; i < 5; i++) {
+    for (j = 0; j < 5; j++) {
+        if (i != j) {
+            sum += v[j];
+        }
+    }
+}
+printf("%d", sum);
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este valoarea elementului din vectorul v[] la indexul 3 după executarea următorului cod?
+[KOD]
+int v[] = {1, 2, 3, 4, 5};
+int i;
+for (i = 0; i < 5; i++) {
+    v[i] = v[i] * 2 + i;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare se va afișa după executarea următoarei secvențe de cod?
+[KOD]
+int v[] = {5, 7, 9, 11, 13};
+int i, max = v[0];
+for (i = 1; i < 5; i++) {
+    if (v[i] > max) {
+        max = v[i];
+    }
+}
+printf("%d", max);
+[/KOD]
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este suma elementelor de pe pozițiile pare dintr-un vector de întregi având n elemente, unde n este impar și vectorul este inițializat astfel: [KOD]int v[] = {1, 2, 3, 4, 5, 6, 7};[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următoarei secvențe de cod? [KOD]int v[] = {10, 20, 30, 40}; v[2] = v[0] + v[1];[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce se va afișa după executarea următoarei secvențe de cod? [KOD]int v[] = {8, 6, 7, 5, 3, 0, 9}; for (int i = 6; i >= 0; i -= 2) printf("%d ", v[i]);[/KOD]
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea elementul cu indexul 1 al vectorului după executarea următorului cod?[KOD]int v[] = {3, 7, 2, 8, 5};[NL]int i, n = 5;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]v[i + 1] = v[i] + v[i + 1];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va returna funcția sum după executarea următorului cod?[KOD]int v[] = {2, 4, 6, 8};[NL]int sum(int a[], int n) {[NL][IND]int s = 0;[NL][IND]for (int i = 0; i < n; i += 2) {[NL][IND][IND]s += a[i];[NL][IND]}[NL][IND]return s;[NL]}[NL]int main() {[NL][IND]int result = sum(v, 4);[NL][IND]return result;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea vectorul v după executarea următorului cod?[KOD]int v[] = {5, 10, 15, 20, 25};[NL]int i, n = 5;[NL]for (i = 0; i < n; i++) {[NL][IND]v[i] = v[i] * v[i];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea elementul cu indexul 4 al vectorului după executarea următorului cod? [KOD]int v[] = {1, 2, 3, 4, 5, 6};[NL]int i;[NL]for (i = 0; i < 3; i++) {[NL][IND]v[i + 2] = v[i] * 2;[NL]}[/KOD]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea elementul cu indexul 1 al vectorului după executarea următoarei secvențe de cod? [KOD]int v[] = {5, 10, 15, 20};[NL]int i;[NL]for (i = 3; i > 0; i--) {[NL][IND]v[i - 1] = v[i] - v[i - 1];[NL]}[/KOD]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea primul element al vectorului după executarea următoarei secvențe de cod? [KOD]int v[] = {7, 14, 21, 28};[NL]int i;[NL]for (i = 0; i < 4; i++) {[NL][IND]v[i] = v[i] % 5;[NL]}[/KOD]
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea elementul cu indexul 3 al vectorului după executarea următorului cod?[KOD]int v[] = {2, 4, 6, 8, 10};[NL]int i;[NL]for (i = 0; i < 5; i++) {[NL][IND]v[i] = v[i] + i;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va returna următoarea funcție când este apelată cu parametrii (v, 5)?[KOD]int v[] = {1, 3, 5, 7, 9};[NL]int sum(int a[], int n) {[NL][IND]int s = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (i % 2 == 0) {[NL][IND][IND][IND]s += a[i];[NL][IND][IND]}[NL][IND]}[NL][IND]return s;[NL]}[/KOD]
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea elementul cu indexul 5 al vectorului după executarea următorului cod?[KOD]int v[] = {0, 1, 2, 3, 4, 5, 6, 7};[NL]int i;[NL]for (i = 0; i < 4; i++) {[NL][IND]v[i + 4] = v[i] + 10;[NL]}[/KOD]
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea vectorul v după executarea următorului cod?[KOD]int v[] = {2, 4, 6, 8, 10};[NL]int i, n = 5;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]v[i] = v[i] + v[i + 1];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următorului cod?[KOD]int v[] = {4, 3, 2, 1, 0};[NL]int i, n = 5;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]v[i + 1] = v[i] - v[i + 1];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următorului cod?[KOD]int v[] = {3, 6, 9, 12, 15};[NL]int i, n = 5;[NL]for (i = 1; i < n; i++) {[NL][IND]v[i] = v[i] - v[i - 1];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea ultimul element al vectorului după executarea următorului cod?[KOD]int v[] = {7, 5, 3, 9, 11};[NL]int n = 5;[NL]for (int i = 0; i < n - 1; i++) {[NL][IND]if (v[i] < v[i + 1]) {[NL][IND][IND]v[i + 1] = v[i];[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următorului cod?[KOD]int v[] = {10, 20, 30, 40, 50};[NL]int i, n = 5;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]v[i + 1] = v[i + 1] - v[i];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 3 al vectorului după executarea următorului cod?[KOD]int v[] = {1, 2, 3, 4, 5};[NL]int i;[NL]for (i = 0; i < 5; i++) {[NL][IND]if (i % 2 == 0) {[NL][IND][IND]v[i] *= 2;[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următorului cod?[KOD]int v[] = {9, 8, 7, 6, 5, 4};[NL]int i;[NL]for (i = 1; i < 6; i++) {[NL][IND]v[i] = v[i - 1] - v[i];[NL]}[/KOD]
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea vectorul după executarea următorului cod?[KOD]int v[] = {1, 2, 3, 4, 5, 6};[NL]int i;[NL]for (i = 0; i < 6; i++) {[NL][IND]if (v[i] % 2 == 0) {[NL][IND][IND]v[i] = v[i] * 2;[NL][IND]}[NL]else {[NL][IND][IND]v[i] = v[i] + 1;[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea elementul cu indexul 3 al vectorului după executarea următorului cod?[KOD]int v[] = {2, 1, 4, 3, 6, 5};[NL]int i;[NL]for (i = 0; i < 3; i++) {[NL][IND]v[i + 3] = v[i] * v[i + 3];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va avea al patrulea element al vectorului după executarea următorului cod?[KOD]int v[] = {1, 3, 6, 8, 10, 12};[NL]int i, n = 6;[NL]for (i = n - 1; i > 0; i--) {[NL][IND]v[i - 1] = v[i] - v[i - 1];[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va avea elementul cu indexul 3 al vectorului după executarea următorului cod? [KOD]int v[] = {5, 3, 8, 6, 0};[NL]int n = 5;[NL]int f(int x) {[NL][IND]return x % 2 == 0 ? x / 2 : x * 3 + 1;[NL]}[NL]void g(int a[], int len) {[NL][IND]for (int i = 0; i < len; i++) {[NL][IND][IND]a[i] = f(a[i]);[NL][IND][IND]if (a[i] > a[0]) {[NL][IND][IND][IND]a[i] = f(a[i]);[NL][IND][IND]}[NL][IND]}[NL]}[NL]g(v, n);[/KOD] Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Care este suma elementelor vectorului după executarea următorului cod? [KOD]int v[] = {1, 2, 3, 4, 5, 6};[NL]int n = 6;[NL]void rec(int a[], int start, int end) {[NL][IND]if (start >= end) return;[NL][IND]int mid = (start + end) / 2;[NL][IND]a[mid] = a[start] + a[end];[NL][IND]rec(a, start, mid);[NL][IND]rec(a, mid + 1, end);[NL]}[NL]rec(v, 0, n - 1);[/KOD] Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce se va afișa după execuția următorului cod? [KOD]int v[] = {10, 20, 30, 40};[NL]int n = 4, p = 0;[NL]for (int i = n - 1; i >= 0; i--) {[NL][IND]p += v[i];[NL][IND]if (p > 60) {[NL][IND][IND]p -= v[i];[NL][IND][IND]break;[NL][IND]}[NL]}[NL]printf("%d", p);[/KOD] Alege varianta corectă.
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Ce valori se vor regăsi în vectorul v e. 90
+după executarea următoarei secvențe f. 50
+de cod?
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Valorile memorate în componentele
+întregi ale tabloului v, cu indicii de la 1 la 18. Variabilele x și y sunt tip int. Care dintre
+8, sunt în această ordine: 12 131 0 2 130 expresiile C/C++ de mai jos are
+13 135 56. Se consideră subprogramul valoarea 1 dacă și numai dacă valorile
+afis cu definiția următoare. Ce se va întregi nenule memorate în variabilele x
+afișa în urma apelului afis(8, v)? și y sunt egale?
+a. ( x % y == 0 ) && (y % x == 0) &&
+void afis( int i, int v[] ) { ( x * y > 0 )
+if( i > 0 ) { b. ( x <= y ) && ( y < x )
+if( v [ i ] % 2 == 0 && i % 2 != 0 ) { c. ( x <= y ) || ( y <= x )
+afis( i - 1, v ); d. ( x % y == 0 ) && (y % x == 0)
+cout << v[i] << " "; e. x * x == y * y
+} f. x * y == y * x
+else
+afis( i - 1, v );
+}
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Ce valori se vor regăsi în vectorul v e. 90
+după executarea următoarei secvențe f. 50
+de cod?
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Valorile memorate în componentele
+întregi ale tabloului v, cu indicii de la 1 la 18. Variabilele x și y sunt tip int. Care dintre
+8, sunt în această ordine: 12 131 0 2 130 expresiile C/C++ de mai jos are
+13 135 56. Se consideră subprogramul valoarea 1 dacă și numai dacă valorile
+afis cu definiția următoare. Ce se va întregi nenule memorate în variabilele x
+afișa în urma apelului afis(8, v)? și y sunt egale?
+a. ( x % y == 0 ) && (y % x == 0) &&
+void afis( int i, int v[] ) { ( x * y > 0 )
+if( i > 0 ) { b. ( x <= y ) && ( y < x )
+if( v [ i ] % 2 == 0 && i % 2 != 0 ) { c. ( x <= y ) || ( y <= x )
+afis( i - 1, v ); d. ( x % y == 0 ) && (y % x == 0)
+cout << v[i] << " "; e. x * x == y * y
+} f. x * y == y * x
+else
+afis( i - 1, v );
+}
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va avea elementul cu indexul 3 al vectorului după executarea următorului cod? [KOD]int v[] = {12, 7, 5, 8, 3, 11};[NL]int n = 6;[NL]int special_sum(int a[], int left, int right) {[NL][IND]if (left > right) return 0;[NL][IND]int mid = (left + right) / 2;[NL][IND]return a[mid] + special_sum(a, left, mid - 1) + special_sum(a, mid + 1, right);[NL]}[NL]void transform(int a[], int n) {[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]a[i] = special_sum(a, 0, i);[NL][IND]}[NL]}[NL]transform(v, n);[/KOD] Alege varianta corectă.
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va afișa următorul cod dacă se apelează funcția [KOD]fun[/KOD] cu parametrii [KOD](v, 0, 5)[/KOD]? [KOD]int v[] = {2, 4, 6, 8, 10, 12};[NL]void fun(int a[], int start, int end) {[NL][IND]if (start >= end) return;[NL][IND]int mid = (start + end) / 2;[NL][IND]a[mid] = a[start] * a[end];[NL][IND]fun(a, start, mid);[NL][IND]fun(a, mid + 1, end);[NL]}[NL]fun(v, 0, 5);[NL]for (int i = 0; i < 6; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD] Alege varianta corectă.
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va avea elementul cu indexul 2 al vectorului după executarea următorului cod?[KOD]int v[] = {10, 5, 2, 8, 6};[NL]int n = 5;[NL]for (int i = 0; i < n - 2; i++) {[NL][IND]for (int j = i + 1; j < n - 1; j++) {[NL][IND][IND]v[j] = v[j] + v[i];[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va avea ultimul element al vectorului după executarea următorului cod?[KOD]int v[] = {3, 1, 4, 1, 5, 9};[NL]int n = 6;[NL]for (int i = 0; i < n - 1; i++) {[NL][IND]v[i+1] = v[i] + v[i+1];[NL][IND]if (v[i+1] % 2 == 0) {[NL][IND][IND]v[i+1] = v[i+1] / 2;[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va avea elementul cu indexul 1 al vectorului după executarea următorului cod?[KOD]int v[] = {7, 3, 5, 1, 9};[NL]int n = 5;[NL]for (int i = 0; i < n; i++) {[NL][IND]if (i % 2 == 1) {[NL][IND][IND]v[i] = v[i] * 2;[NL][IND]} else {[NL][IND][IND]v[i] = v[i] - 1;[NL][IND]}[NL]}[/KOD]Alege varianta corectă.

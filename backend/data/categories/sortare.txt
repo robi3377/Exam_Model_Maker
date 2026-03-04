@@ -1,0 +1,263 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce rezultat va afișa următorul program C dacă se utilizează o sortare prin selecție pentru a ordona crescător elementele unui tablou?
+
+```c
+#include <stdio.h>
+
+void sortare_selectie(int v[], int n) {
+    int i, j, min, temp;
+    for (i = 0; i < n-1; i++) {
+        min = i;
+        for (j = i+1; j < n; j++)
+            if (v[j] < v[min])
+                min = j;
+        temp = v[min];
+        v[min] = v[i];
+        v[i] = temp;
+    }
+}
+
+int main() {
+    int v[] = {64, 25, 12, 22, 11};
+    int n = 5;
+    sortare_selectie(v, n);
+    printf("%d %d %d %d %d\n", v[0], v[1], v[2], v[3], v[4]);
+    return 0;
+}
+```
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este rezultatul final al tabloului după execuția următorului program care sortează tabloul prin metoda bulelor?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Având în vedere următorul program C, ce se va afișa după execuția acestuia dacă tabloul este sortat descrescător folosind algoritmul de sortare prin inserție?
+[KOD]
+#include <stdio.h>
+
+void insertionSortDesc(int arr[], int n) {
+    for (int i = 1; i < n; i++) {
+        int key = arr[i];
+        int j = i - 1;
+        while (j >= 0 && arr[j] < key) {
+            arr[j + 1] = arr[j];
+            j = j - 1;
+        }
+        arr[j + 1] = key;
+    }
+}
+
+int main() {
+    int arr[] = {5, 2, 9, 6, 3};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    insertionSortDesc(arr, n);
+    for (int i = 0; i < n; i++)
+        printf("%d ", arr[i]);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care va fi rezultatul final al tabloului după ce următorul cod C sortează tabloul folosind algoritmul de sortare rapidă (quicksort)?
+[KOD]
+#include <stdio.h>
+
+void quicksort(int v[], int st, int dr) {
+    if (st < dr) {
+        int pivot = v[dr];
+        int i = st - 1;
+        for (int j = st; j < dr; j++) {
+            if (v[j] < pivot) {
+                i++;
+                int temp = v[i];
+                v[i] = v[j];
+                v[j] = temp;
+            }
+        }
+        int temp = v[i + 1];
+        v[i + 1] = v[dr];
+        v[dr] = temp;
+        int p = i + 1;
+        quicksort(v, st, p - 1);
+        quicksort(v, p + 1, dr);
+    }
+}
+
+int main() {
+    int v[] = {3, 6, 8, 10, 1, 2, 1};
+    int n = sizeof(v) / sizeof(v[0]);
+    quicksort(v, 0, n - 1);
+    for (int i = 0; i < n; i++) {
+        printf("%d ", v[i]);
+    }
+    return 0;
+}
+[/KOD]
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care va fi ordinea finală a elementelor tabloului după execuția următorului cod C care folosește algoritmul de sortare prin inserție pentru a sorta descrescător?
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce afișează următorul program C după ce sortează un tablou de întregi folosind algoritmul de sortare prin selecție?[KOD]int v[] = {5, 3, 8, 6, 2};[NL]int n = 5;[NL]int i, j, min, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]min = i;[NL][IND]for (j = i + 1; j < n; j++) {[NL][IND][IND]if (v[j] < v[min]) {[NL][IND][IND][IND]min = j;[NL][IND][IND]}[NL][IND]}[NL][IND]temp = v[i];[NL][IND]v[i] = v[min];[NL][IND]v[min] = temp;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Care va fi ordinea finală a elementelor tabloului după execuția următorului cod C care folosește algoritmul de sortare prin selecție pentru a sorta crescător un tablou de întregi?[KOD]int v[] = {7, 4, 5, 2, 9, 1};[NL]int n = 6;[NL]int i, j, min, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]min = i;[NL][IND]for (j = i + 1; j < n; j++) {[NL][IND][IND]if (v[j] < v[min]) {[NL][IND][IND][IND]min = j;[NL][IND][IND]}[NL][IND]}[NL][IND]temp = v[i];[NL][IND]v[i] = v[min];[NL][IND]v[min] = temp;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce rezultat va afișa următorul program C dacă se utilizează o sortare rapidă (quicksort) pentru a ordona descrescător elementele tabloului?[KOD]int v[] = {12, 7, 3, 9, 14, 5};[NL]int n = 6;[NL]void quicksort(int v[], int low, int high) {[NL][IND]if (low < high) {[NL][IND][IND]int pi = partition(v, low, high);[NL][IND][IND]quicksort(v, low, pi - 1);[NL][IND][IND]quicksort(v, pi + 1, high);[NL][IND]}[NL]}[NL]int partition(int v[], int low, int high) {[NL][IND]int pivot = v[high];[NL][IND]int i = (low - 1);[NL][IND]for (int j = low; j <= high - 1; j++) {[NL][IND][IND]if (v[j] > pivot) {[NL][IND][IND][IND]i++;[NL][IND][IND][IND]int temp = v[i];[NL][IND][IND][IND]v[i] = v[j];[NL][IND][IND][IND]v[j] = temp;[NL][IND][IND]}[NL][IND]}[NL][IND]int temp = v[i + 1];[NL][IND]v[i + 1] = v[high];[NL][IND]v[high] = temp;[NL][IND]return (i + 1);[NL]}[NL]int main() {[NL][IND]quicksort(v, 0, n - 1);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]printf("%d ", v[i]);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Considerați următorul algoritm de sortare prin inserție aplicat pe un tablou de întregi:[KOD]int v[] = {10, 3, 5, 2, 8};[NL]int n = 5;[NL]int i, key, j;[NL]for (i = 1; i < n; i++) {[NL][IND]key = v[i];[NL][IND]j = i - 1;[NL][IND]while (j >= 0 && v[j] > key) {[NL][IND][IND]v[j + 1] = v[j];[NL][IND][IND]j = j - 1;[NL][IND]}[NL][IND]v[j + 1] = key;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Ce se va afișa după executarea codului?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care este ordinea finală a elementelor tabloului după execuția următorului cod C care folosește algoritmul de sortare prin bule pentru a sorta descrescător un tablou de întregi?[KOD]int v[] = {3, 9, 2, 5, 6};[NL]int n = 5;[NL]int i, j, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]for (j = 0; j < n - i - 1; j++) {[NL][IND][IND]if (v[j] < v[j + 1]) {[NL][IND][IND][IND]temp = v[j];[NL][IND][IND][IND]v[j] = v[j + 1];[NL][IND][IND][IND]v[j + 1] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa următorul program C după sortarea descrescătoare a elementelor unui tablou folosind algoritmul de sortare prin selecție?[KOD]int v[] = {10, 3, 5, 8, 2};[NL]int n = 5;[NL]int i, j, max, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]max = i;[NL][IND]for (j = i + 1; j < n; j++) {[NL][IND][IND]if (v[j] > v[max]) {[NL][IND][IND][IND]max = j;[NL][IND][IND]}[NL][IND]}[NL][IND]temp = v[i];[NL][IND]v[i] = v[max];[NL][IND]v[max] = temp;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] În timpul execuției unui algoritm de sortare prin interclasare (merge sort) asupra unui tablou de n elemente, care este complexitatea în timp în cel mai nefavorabil caz?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce se va afișa după execuția următorului cod C care sortează un tablou de întregi folosind algoritmul de sortare prin inserție?[KOD]int v[] = {10, 3, 7, 4, 8};[NL]int n = 5;[NL]int i, j, key;[NL]for (i = 1; i < n; i++) {[NL][IND]key = v[i];[NL][IND]j = i - 1;[NL][IND]while (j >= 0 && v[j] > key) {[NL][IND][IND]v[j + 1] = v[j];[NL][IND][IND]j = j - 1;[NL][IND]}[NL][IND]v[j + 1] = key;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce se afișează după executarea următorului program C care sortează un tablou folosind algoritmul de sortare prin bule (bubble sort)?[KOD]int v[] = {10, 3, 7, 5, 8};[NL]int n = 5;[NL]int i, j, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]for (j = 0; j < n - i - 1; j++) {[NL][IND][IND]if (v[j] > v[j + 1]) {[NL][IND][IND][IND]temp = v[j];[NL][IND][IND][IND]v[j] = v[j + 1];[NL][IND][IND][IND]v[j + 1] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce rezultat final va avea tabloul după execuția următorului cod C care utilizează algoritmul de sortare prin bulă pentru a sorta un tablou de întregi în ordine crescătoare?[KOD]int v[] = {4, 1, 3, 5, 2};[NL]int n = 5;[NL]int i, j, temp;[NL]for (i = 0; i < n-1; i++) {[NL][IND]for (j = 0; j < n-i-1; j++) {[NL][IND][IND]if (v[j] > v[j+1]) {[NL][IND][IND][IND]temp = v[j];[NL][IND][IND][IND]v[j] = v[j+1];[NL][IND][IND][IND]v[j+1] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Având în vedere următorul cod C care utilizează algoritmul de sortare cu metoda interclasării (merge sort), ce se va afișa după sortarea tabloului?[KOD]int v[] = {34, 7, 23, 32, 5, 62};[NL]int n = 6;[NL]void merge(int v[], int l, int m, int r) {[NL][IND]int n1 = m - l + 1, n2 = r - m;[NL][IND]int L[n1], R[n2];[NL][IND]for (int i = 0; i < n1; i++) L[i] = v[l + i];[NL][IND]for (int j = 0; j < n2; j++) R[j] = v[m + 1 + j];[NL][IND]int i = 0, j = 0, k = l;[NL][IND]while (i < n1 && j < n2) {[NL][IND][IND]if (L[i] <= R[j]) v[k++] = L[i++];[NL][IND][IND]else v[k++] = R[j++];[NL][IND]}[NL][IND]while (i < n1) v[k++] = L[i++];[NL][IND]while (j < n2) v[k++] = R[j++];[NL]}[NL]void mergeSort(int v[], int l, int r) {[NL][IND]if (l < r) {[NL][IND][IND]int m = l + (r - l) / 2;[NL][IND][IND]mergeSort(v, l, m);[NL][IND][IND]mergeSort(v, m + 1, r);[NL][IND][IND]merge(v, l, m, r);[NL][IND]}[NL]}[NL]int main() {[NL][IND]mergeSort(v, 0, n - 1);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]printf("%d ", v[i]);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Care va fi ordinea finală a elementelor tabloului după execuția următorului cod C care utilizează sortarea prin selecție pentru a sorta descrescător un tablou de întregi?[KOD]int v[] = {15, 4, 7, 20, 10};[NL]int n = 5;[NL]int i, j, max, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]max = i;[NL][IND]for (j = i + 1; j < n; j++) {[NL][IND][IND]if (v[j] > v[max]) {[NL][IND][IND][IND]max = j;[NL][IND][IND]}[NL][IND]}[NL][IND]temp = v[i];[NL][IND]v[i] = v[max];[NL][IND]v[max] = temp;[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care va fi ordinea finală a elementelor tabloului după execuția următorului cod C care folosește algoritmul de sortare prin bule pentru a sorta crescător un tablou de întregi?[KOD]int v[] = {11, 7, 5, 9, 3};[NL]int n = 5;[NL]int i, j, temp;[NL]for (i = 0; i < n - 1; i++) {[NL][IND]for (j = 0; j < n - i - 1; j++) {[NL][IND][IND]if (v[j] > v[j + 1]) {[NL][IND][IND][IND]temp = v[j];[NL][IND][IND][IND]v[j] = v[j + 1];[NL][IND][IND][IND]v[j + 1] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce afișează următorul cod C după ce sortează un tablou de întregi folosind un algoritm personalizat care combină sortarea prin selecție și recursivitate pentru a sorta în ordine crescătoare?[KOD]int v[] = {4, 2, 9, 1, 5};[NL]int n = 5;[NL]void recursiveSelectionSort(int v[], int start, int n) {[NL][IND]if (start >= n - 1) {[NL][IND][IND]return;[NL][IND]}[NL][IND]int minIndex = start;[NL][IND]for (int i = start + 1; i < n; i++) {[NL][IND][IND]if (v[i] < v[minIndex]) {[NL][IND][IND][IND]minIndex = i;[NL][IND][IND]}[NL][IND]}[NL][IND]int temp = v[start];[NL][IND]v[start] = v[minIndex];[NL][IND]v[minIndex] = temp;[NL][IND]recursiveSelectionSort(v, start + 1, n);[NL]}[NL]int main() {[NL][IND]recursiveSelectionSort(v, 0, n);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]printf("%d ", v[i]);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Alege varianta care indică ordinea corectă a elementelor după sortare.
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce se va afișa după executarea următorului program C care sortează un tablou de întregi folosind o variantă modificată a algoritmului de sortare prin inserție, care inserează elementele la începutul secvenței sortate doar dacă sunt mai mici decât toate elementele sortate până în acel moment?[KOD]int v[] = {9, 2, 5, 6, 3};[NL]int n = 5;[NL]int i, j, key;[NL]for (i = 1; i < n; i++) {[NL][IND]key = v[i];[NL][IND]j = i - 1;[NL][IND]if (key < v[0]) {[NL][IND][IND]while (j >= 0) {[NL][IND][IND][IND]v[j + 1] = v[j];[NL][IND][IND][IND]j = j - 1;[NL][IND][IND]}[NL][IND][IND]v[0] = key;[NL][IND]} else {[NL][IND][IND]while (j >= 0 && v[j] > key) {[NL][IND][IND][IND]v[j + 1] = v[j];[NL][IND][IND][IND]j = j - 1;[NL][IND][IND]}[NL][IND][IND]v[j + 1] = key;[NL][IND]}[NL]}[NL]for (i = 0; i < n; i++) {[NL][IND]printf("%d ", v[i]);[NL]}[/KOD]Ce ordinare a elementelor va rezulta?

@@ -1,0 +1,103 @@
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Considerați următorul program în limbajul C. Ce valoare va afișa la execuție?
+[KOD]
+#include <stdio.h>
+
+int suma(int a, int b) {
+    return a + b;
+}
+
+void afisare(int (*f)(int, int), int x, int y) {
+    printf("%d\n", f(x, y));
+}
+
+int main() {
+    afisare(suma, 3, 4);
+    return 0;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C++ dacă se apelează funcția [KOD]f(3, 4)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int f(int x, int y) {[NL][IND]if (x == 0) return y;[NL][IND]return f(x - 1, x + y);[NL]}[NL][NL]int main() {[NL][IND]cout << f(3, 4);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Alegeți valoarea returnată de funcția [KOD]g[/KOD] în urma apelului [KOD]g(5)[/KOD]:[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int h(int x) {[NL][IND]if (x <= 1) return 1;[NL][IND]return x * h(x - 2);[NL]}[NL][NL]int g(int n) {[NL][IND]if (n <= 0) return 1;[NL][IND]return n + h(n - 1);[NL]}[NL][NL]int main() {[NL][IND]cout << g(5);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]calculate(4, 2)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int calculate(int a, int b) {[NL][IND]if (b == 0) return a;[NL][IND]return calculate(b, a % b);[NL]}[NL][NL]int main() {[NL][IND]cout << calculate(4, 2);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]sumDigits[/KOD] la apelul [KOD]sumDigits(1234)[/KOD] în următorul cod C++?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int sumDigits(int n) {[NL][IND]if (n == 0) return 0;[NL][IND]return n % 10 + sumDigits(n / 10);[NL]}[NL][NL]int main() {[NL][IND]cout << sumDigits(1234);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]misteriosa(6, 2)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int misteriosa(int a, int b) {[NL][IND]if (b == 0) return 1;[NL][IND]if (b == 1) return a;[NL][IND]return a * misteriosa(a, b - 1);[NL]}[NL][NL]int main() {[NL][IND]int rezultat = misteriosa(6, 2);[NL][IND]cout << rezultat;[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]compute(5, 3)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int helper(int a, int b) {[NL][IND]if (b == 0) return a;[NL][IND]return helper(b, a % b);[NL]}[NL][NL]int compute(int x, int y) {[NL][IND]if (x < y) return x;[NL][IND]return helper(x, y);[NL]}[NL][NL]int main() {[NL][IND]cout << compute(5, 3);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]calculate(3, 4)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int calculate(int x, int y) {[NL][IND]if (y == 0) return 1;[NL][IND]if (y % 2 == 0) return calculate(x * x, y / 2);[NL][IND]return x * calculate(x, y - 1);[NL]}[NL][NL]int main() {[NL][IND]cout << calculate(3, 4);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]transform(2)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int transform(int n) {[NL][IND]if (n <= 1) return 1;[NL][IND]return n * transform(n - 1) + transform(n - 2);[NL]}[NL][NL]int main() {[NL][IND]cout << transform(2);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]mystery(4, 3)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int mystery(int a, int b) {[NL][IND]if (b == 0) return 1;[NL][IND]if (b % 2 == 0) return mystery(a * a, b / 2);[NL][IND]return a * mystery(a, b - 1);[NL]}[NL][NL]int main() {[NL][IND]cout << mystery(4, 3);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va afișa următorul program C++ la apelul funcției [KOD]mister(5)[/KOD]?[KOD]#include <iostream>[NL]using namespace std;[NL][NL]int helper(int n) {[NL][IND]if (n <= 1) return n;[NL][IND]return helper(n - 1) + helper(n - 2);[NL]}[NL][NL]int mister(int n) {[NL][IND]if (n <= 0) return 0;[NL][IND]return helper(n) + mister(n - 1);[NL]}[NL][NL]int main() {[NL][IND]cout << mister(5);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va afișa următorul program C la apelul funcției [KOD]compute(5, 3)[/KOD]?[KOD]#include <stdio.h>[NL][NL]int helper(int a, int b) {[NL][IND]if (b == 0) return a;[NL][IND]return helper(b, a % b);[NL]}[NL][NL]int compute(int x, int y) {[NL][IND]if (x < y) return x;[NL][IND]return helper(x, y) + compute(x - 1, y - 1);[NL]}[NL][NL]int main() {[NL][IND]printf("%d", compute(5, 3));[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră funcția c de mai jos. Ce se f. 5
+va returna pentru apelul f(9)? 4. Pentru programul de mai jos ce valoare
+se va returna în urma apelului f(2, 20)?
+void f( int x ) {
+cout << x; int f( int x, int y ) {
+if( x > 0 ) { if( x * 2 > y )
+if( x % 2 == 0 ) return x;
+cout << ' * '; return f( x * 2 , y );
+f( x / 2 ); }
+}
+} a. 32
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră funcția c de mai jos. Ce se f. 5
+va returna pentru apelul f(9)? 4. Pentru programul de mai jos ce valoare
+se va returna în urma apelului f(2, 20)?
+void f( int x ) {
+cout << x; int f( int x, int y ) {
+if( x > 0 ) { if( x * 2 > y )
+if( x % 2 == 0 ) return x;
+cout << ' * '; return f( x * 2 , y );
+f( x / 2 ); }
+}
+} a. 32
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va afișa următorul program C la apelul funcției [KOD]calculate(6)[/KOD]?[KOD]#include <stdio.h>[NL][NL]int helper(int n) {[NL][IND]if (n <= 1) return 1;[NL][IND]return n * helper(n - 2);[NL]}[NL][NL]int calculate(int x) {[NL][IND]if (x <= 0) return 0;[NL][IND]return helper(x) + calculate(x - 1);[NL]}[NL][NL]int main() {[NL][IND]printf("%d", calculate(6));[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va afișa următorul program C la apelul funcției [KOD]mystery(5, 2)[/KOD]?[KOD]#include <stdio.h>[NL][NL]int mystery(int a, int b) {[NL][IND]if (b == 0) return 1;[NL][IND]if (b % 2 == 0) return mystery(a * a, b / 2);[NL][IND]return a * mystery(a, b - 1);[NL]}[NL][NL]int main() {[NL][IND]printf("%d", mystery(5, 2));[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va afișa următorul program C la apelul funcției [KOD]weird(3, 4)[/KOD]?[KOD]#include <stdio.h>[NL][NL]int weird(int x, int y) {[NL][IND]if (y == 0) return 1;[NL][IND]if (y % 2 == 0) return x + weird(x, y - 1);[NL][IND]return weird(x, y - 1) * x;[NL]}[NL][NL]int main() {[NL][IND]printf("%d", weird(3, 4));[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va afișa următorul program C la apelul funcției [KOD]recursive(4, 3)[/KOD]?[KOD]#include <stdio.h>[NL][NL]int recursive(int a, int b) {[NL][IND]if (b == 0) return a;[NL][IND]return recursive(b, a % b) + recursive(a - 1, b - 1);[NL]}[NL][NL]int main() {[NL][IND]printf("%d", recursive(4, 3));[NL][IND]return 0;[NL]}[/KOD]

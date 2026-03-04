@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generator Modele de Examen</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <h1>Generator Modele de Examen</h1>
+      <p>Încarcă un PDF de examen → generează N modele noi, echivalente structural, cu răspunsuri și explicații complete.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ═══════════════════════════════════════════════
+         STEP 1 — Upload
+    ════════════════════════════════════════════════════ -->
+    <section id="step-upload" class="card">
+      <div class="step-label">Pasul 1 — Încarcă PDF-ul examenului</div>
+
+      <div
+        id="dropzone"
+        class="dropzone"
+        role="button"
+        tabindex="0"
+        aria-label="Zonă de încărcare fișier. Click sau trage un PDF aici."
+      >
+        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 16.5V9.75m0 0 3 3m-3-3-3 3M6.75 19.5a4.5 4.5 0 0 1-1.41-8.775
+               5.25 5.25 0 0 1 10.338-2.32 5.75 5.75 0 0 1 .975 11.096H6.75z" />
+        </svg>
+        <p class="dropzone-hint">Trage &amp; plasează un PDF aici</p>
+        <p class="dropzone-sub">sau</p>
+        <button class="btn btn-secondary" id="choose-file-btn" type="button">Alege fișier</button>
+        <input type="file" id="file-input" accept=".pdf" hidden />
+      </div>
+
+      <div id="upload-filename" class="file-badge hidden"></div>
+      <div id="upload-error"   class="error-box  hidden"></div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         STEP 2 — Configure generation
+    ════════════════════════════════════════════════════ -->
+    <section id="step-configure" class="card hidden">
+      <div class="step-label">Pasul 2 — Configurează &amp; generează</div>
+
+      <div id="structure-summary" class="structure-grid"></div>
+
+      <!-- Number of models -->
+      <div class="controls-row">
+        <label class="control-label" for="num-models">Număr de modele</label>
+        <input
+          type="number"
+          id="num-models"
+          class="num-input"
+          value="1" min="1" max="20"
+          aria-label="Numărul de modele de examen de generat"
+        />
+      </div>
+
+      <!-- Number of exercises per model -->
+      <div class="controls-row">
+        <label class="control-label" for="num-questions">Exerciții per model</label>
+        <input
+          type="number"
+          id="num-questions"
+          class="num-input"
+          placeholder="auto"
+          min="1" max="100"
+          aria-label="Numărul de exerciții per model (lasă gol pentru a păstra numărul original)"
+        />
+        <span class="control-hint">Lasă gol pentru a păstra numărul original</span>
+      </div>
+
+      <!-- Question type -->
+      <div class="controls-row">
+        <label class="control-label">Tip de exerciții</label>
+        <div class="radio-group" id="question-type-group" role="radiogroup" aria-label="Tipul întrebărilor">
+          <label class="radio-label">
+            <input type="radio" name="question-type" value="auto" checked />
+            Auto (din model)
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="question-type" value="open" />
+            Scrise (deschise)
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="question-type" value="multiple_choice" />
+            Grilă — răspuns unic
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="question-type" value="multiple_select" />
+            Grilă — răspunsuri multiple
+          </label>
+        </div>
+      </div>
+
+      <!-- Options count (visible only for MCQ types) -->
+      <div class="controls-row hidden" id="options-count-row">
+        <label class="control-label" for="options-count">Variante de răspuns</label>
+        <input
+          type="number"
+          id="options-count"
+          class="num-input"
+          value="4" min="2" max="8"
+          aria-label="Numărul de variante de răspuns pentru grilă"
+        />
+        <span class="control-hint">Numărul de opțiuni per întrebare (2–8)</span>
+      </div>
+
+      <!-- Difficulty -->
+      <div class="controls-row">
+        <label class="control-label">Dificultate</label>
+        <div class="radio-group" role="radiogroup" aria-label="Dificultatea întrebărilor">
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="auto" checked />
+            Auto (din model)
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="easy" />
+            Ușor
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="medium" />
+            Mediu
+          </label>
+          <label class="radio-label">
+            <input type="radio" name="difficulty" value="hard" />
+            Greu
+          </label>
+        </div>
+      </div>
+
+      <!-- Coding language -->
+      <div class="controls-row">
+        <label class="control-label" for="coding-lang">Limbaj de programare</label>
+        <select id="coding-lang" class="select-input" aria-label="Limbajul de programare pentru exemplele de cod">
+          <option value="auto">Auto (din model)</option>
+          <option value="C">C</option>
+          <option value="C++">C++</option>
+          <option value="Python">Python</option>
+          <option value="Java">Java</option>
+          <option value="JavaScript">JavaScript</option>
+          <option value="Pascal">Pascal</option>
+        </select>
+      </div>
+
+      <!-- Generate button -->
+      <div class="controls-row">
+        <button class="btn btn-primary" id="generate-btn" type="button">
+          Generează
+        </button>
+      </div>
+
+      <div id="generate-error" class="error-box hidden"></div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         STEP 3 — Loading
+    ════════════════════════════════════════════════════ -->
+    <section id="step-loading" class="card hidden">
+      <div class="loading-inner">
+        <div class="spinner" aria-label="Se încarcă"></div>
+        <p id="loading-msg" class="loading-msg">Se analizează structura examenului…</p>
+        <p class="loading-sub">Aceasta poate dura câteva minute în funcție de numărul de modele și furnizorul AI.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         STEP 4 — Downloads
+    ════════════════════════════════════════════════════ -->
+    <section id="step-downloads" class="card hidden">
+      <div class="step-label">Gata — modelele tale sunt pregătite</div>
+
+      <div id="download-list" class="download-list"></div>
+
+      <div class="actions-row">
+        <button class="btn btn-primary" id="start-over-btn" type="button">
+          ↩ Generează un alt lot
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    <p>Powered by FastAPI + ReportLab + pdfplumber</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

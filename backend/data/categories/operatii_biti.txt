@@ -1,0 +1,832 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care este rezultatul expresiei (x & 0x0F) << 2, dacă x este 0x3C?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Determinați valoarea expresiei ((x | y) ^ 0xFF), unde x = 0x5A și y = 0xA5.
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce valoare finală are variabila z după execuția codului: int z = 0xF0; z = z >> 3; z = z | 0x03;?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care este rezultatul operației x & ~(0xF << 4), dacă x este 0xFF?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce rezultat produce operația de rotire la stânga (circular shift) a valorii 0x9A cu 3 poziții?
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este rezultatul expresiei ((x << 2) & 0xFF), dacă x este 0x3A?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare are expresia ((x >> 3) | 0x0F), dacă x este 0x78?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Dacă x este 0xC3 și y este 0x1E, care este rezultatul expresiei ((x ^ y) & 0xFF)?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este rezultatul expresiei ((~x & 0x7F) | (x & 0x80)), dacă x este 0x92?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare are expresia ((x | 0x0F) ^ y), dacă x este 0xA5 și y este 0x3C?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Dacă x este 0x7B, care este rezultatul expresiei ((x & 0xF0) >> 2)?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este rezultatul operației ((x & 0x3C) | (y >> 2)), dacă x este 0x7E și y este 0xF9?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este valoarea finală a variabilei z după execuția codului: [KOD]int z = 0x5A; z = (z | 0x0F) & ~(0x30);[/KOD]?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare are expresia ((x << 1) & (y ^ 0xFF)), dacă x este 0x4B și y este 0x7A?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este rezultatul expresiei ((x & ~y) | (y << 2)), dacă x este 0xF3 și y este 0x4C?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce rezultat produce expresia ((x >> 2) ^ (y | 0x0F)), dacă x este 0xD2 și y este 0x37?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Dacă x este 0xA7 și y este 0x58, care este rezultatul operației ((x ^ y) & (x | y))?
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este rezultatul expresiei ((x & 0x73) ^ (y << 1)), dacă x este 0xB4 și y este 0x2E?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare are expresia ((x >> 3) & (y | 0x1F)), dacă x este 0x9D și y este 0xA3?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce rezultat produce expresia ((~x | z) ^ (y & 0x3F)), dacă x este 0xF0, y este 0xC7 și z este 0x5A?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este rezultatul expresiei ((x ^ (y >> 2)) & 0xAA), dacă x este 0x7C și y este 0xB9?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare are expresia ((x | 0x55) ^ (z << 3)), dacă x este 0x1C și z este 0x2A?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este rezultatul expresiei ((x << 2) & ~(y | 0x0F)), dacă x este 0x3B și y este 0xC4?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este valoarea finală a variabilei w după execuția codului: [KOD]int w = 0xC3; w = (w & 0x7F) | (~w & 0x80);[/KOD]?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare are expresia ((x | 0x4D) & ~(y >> 1)), dacă x este 0xA6 și y este 0x92?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este rezultatul expresiei ((x & y) ^ (z | 0x3C)), dacă x este 0xF7, y este 0x5A și z este 0x21?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare are expresia ((x ^ 0xF0) | (y & 0x0F)), dacă x este 0x89 și y este 0xC3?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este rezultatul expresiei ((x >> 1) & ~(y << 2)), dacă x este 0x3C și y este 0x0A?
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Care este valoarea finală a variabilei z după execuția codului: [KOD]int x = 0x7D;[NL]int y = 0x23;[NL]int z = (x & y) | (~x & 0xFF);[/KOD]?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce rezultat are expresia ((x ^ y) & (0xFF >> 2)), dacă x este 0xB4 și y este 0x5E?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Determinați rezultatul expresiei ((x & 0x3F) | (y << 1)), unde x este 0x9A și y este 0x55.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce rezultat oferă expresia ((~x | y) & z), dacă x este 0x1C, y este 0xF0 și z este 0x3D?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Care este valoarea finală a variabilei r după execuția codului: [KOD]int a = 0x6F;[NL]int b = 0xC3;[NL]int r = (a << 2) ^ (b >> 3);[/KOD]?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce afișează codul următor: [KOD]int p = 0xF0;[NL]int q = 0x0F;[NL]int result = (p & q) | (p ^ q);[KOD]?
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare are variabila 'result' după execuția următorului cod? [KOD]int a = 0x3C;[NL]int b = 0xA5;[NL]int result = (a | b) & (~b);[/KOD]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce rezultă din evaluarea expresiei ((0xF0 & x) ^ (y >> 2)), unde x este 0xAA și y este 0xFC?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Care este valoarea variabilei 'c' după execuția codului? [KOD]int a = 0x7E;[NL]int b = 0x81;[NL]int c = (a & ~b) | (b << 1);[/KOD]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce rezultat dă expresia ((x << 3) | (y >> 2)), dacă x este 0x1B și y este 0xC4?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Determinați valoarea finală a variabilei 'z' după execuția codului: [KOD]int x = 0x4F;[NL]int y = 0x31;[NL]int z = ((x ^ y) & 0xFF) << 1;[/KOD]
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului? [KOD]int a = 0x2C;[NL]int b = 0xF7;[NL]int result = (b & 0x3F) | (~a);[/KOD]
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Care este valoarea finală a variabilei 'z' după execuția codului: [KOD]int x = 0x3D;[NL]int y = 0xA7;[NL]int z = (x | y) & (~x << 2);[/KOD]?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce rezultat oferă expresia ((x & y) ^ (z >> 3)), dacă x este 0xF3, y este 0x4C și z este 0x98?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Determină valoarea finală a variabilei 'r' după execuția codului: [KOD]int a = 0x7B;[NL]int b = 0xD4;[NL]int r = ((a ^ b) | (b << 1));[/KOD]
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce rezultat dă expresia ((~x & y) | (x >> 1)), dacă x este 0x56 și y este 0x2A?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Care este valoarea variabilei 'result' după execuția codului: [KOD]int x = 0xE1;[NL]int y = 0x1C;[NL]int result = (x ^ y) & (y << 2);[/KOD]?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea variabila 'z' după execuția codului: [KOD]int a = 0x9E;[NL]int b = 0x21;[NL]int z = ((a & ~b) ^ (b << 3));[/KOD]
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0x5C;[NL]int b = 0xA3;[NL]int result = ((a | b) & (~b << 1));[/KOD]?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'c' după execuția codului: [KOD]int x = 0x7E;[NL]int y = 0x19;[NL]int c = ((x & y) ^ (y << 2));[/KOD]
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce rezultat oferă expresia ((x ^ y) | (z >> 4)), dacă x este 0x9F, y este 0x63 și z este 0xD2?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'res' după execuția codului: [KOD]int a = 0x3A;[NL]int b = 0xC7;[NL]int res = ((a << 1) & (b >> 2));[/KOD]
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'output' după execuția codului: [KOD]int x = 0xD4;[NL]int y = 0x26;[NL]int output = ((x >> 2) | (y & 0x0F));[/KOD]?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Determină valoarea variabilei 'finalRes' după execuția codului: [KOD]int a = 0xAF;[NL]int b = 0x72;[NL]int finalRes = ((a & ~b) | (b >> 3));[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0x6B;[NL]int b = 0x94;[NL]int result = (a & b) | (~a >> 2);[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'x' după execuția următorului cod: [KOD]int x = 0xC3;[NL]int y = 0x7F;[NL]x = (x ^ y) & (x >> 2);[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Determină valoarea finală a variabilei 'z' după execuția codului: [KOD]int a = 0xF1;[NL]int b = 0x3C;[NL]int z = ((a | b) ^ (a << 1));[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce rezultat dă expresia ((x & ~y) | (z << 3)), dacă x este 0x5B, y este 0xC2 și z este 0x13?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'r' după execuția codului: [KOD]int a = 0x7E;[NL]int b = 0x89;[NL]int r = ((a << 1) & (b >> 2));[/KOD]
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int x = 0xA5;[NL]int y = 0x4F;[NL]int result = (x | ~y) & (~x << 1);[/KOD]
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int x = 0x3F;[NL]int y = 0xA7;[NL]int result = ((x << 2) ^ (y >> 3));[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Care este valoarea variabilei 'output' după execuția codului: [KOD]int a = 0x4B;[NL]int b = 0xD6;[NL]int output = (~a & b) | (a >> 1);[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce rezultat dă expresia ((x & y) | (~x << 1)), dacă x este 0x7A și y este 0x27?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'c' după execuția codului: [KOD]int x = 0x5D;[NL]int y = 0xC3;[NL]int c = ((x | ~y) & (y << 2));[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int a = 0xF1;[NL]int b = 0x54;[NL]int res = ((a ^ b) & (~b >> 2));[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'result' după execuția codului: [KOD]int x = 0x29;[NL]int y = 0xF6;[NL]int result = ((~x | y) & (x << 3));[/KOD]?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0xB2;[NL]int b = 0x58;[NL]int result = ((a & b) ^ (b << 1));[/KOD]?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Determină valoarea variabilei 'final' după execuția codului: [KOD]int x = 0x4C;[NL]int y = 0x1A;[NL]int final = ((x | y) & (~x >> 2));[/KOD]
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce rezultat va avea expresia [KOD]((x >> 1) & (y | z))[/KOD] dacă [KOD]x = 0xF1[/KOD], [KOD]y = 0x2A[/KOD], și [KOD]z = 0x73[/KOD]?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0x9D;[NL]int b = 0x47;[NL]int result = ((a ^ b) & (a << 2));[/KOD]
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Determină valoarea finală a variabilei 'output' după execuția codului: [KOD]int x = 0xD8;[NL]int y = 0x2F;[NL]int output = ((x & y) | (y >> 2));[/KOD]
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int x = 0x7C;[NL]int y = 0x5F;[NL]int result = ((x << 2) ^ (y & 0x0F));[/KOD]?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int x = 0x3A;[NL]int y = 0x8C;[NL]int res = ((x | y) & (x ^ y));[/KOD]?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0x9D;[NL]int b = 0x47;[NL]int result = ((a & b) | (a >> 2));[/KOD]?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'output' după execuția codului: [KOD]int x = 0x6E;[NL]int y = 0x53;[NL]int output = (~x | y) & (y << 1);[/KOD]?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Determină valoarea variabilei 'finalRes' după execuția codului: [KOD]int a = 0xC4;[NL]int b = 0x3E;[NL]int finalRes = ((a ^ b) | (b >> 1));[/KOD]?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce rezultat dă expresia ((x & ~y) ^ (y << 2)), dacă x este 0xB7 și y este 0x4D?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'r' după execuția codului: [KOD]int x = 0x55;[NL]int y = 0x1C;[NL]int r = ((x << 2) & (~y));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0x3C;[NL]int b = 0xF2;[NL]int result = ((a & ~b) | (b >> 3));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int x = 0x5A;[NL]int y = 0xB3;[NL]int result = ((x | y) ^ (x << 2));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'output' după execuția codului: [KOD]int a = 0xE4;[NL]int b = 0x7D;[NL]int output = ((a >> 2) & (b << 1));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'c' după execuția codului: [KOD]int x = 0x9F;[NL]int y = 0x42;[NL]int c = ((x ^ y) & (y >> 1));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0x79;[NL]int b = 0x86;[NL]int result = ((a & b) | (a >> 4));[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Determină valoarea variabilei 'output' după execuția codului: [KOD]int x = 0xD3;[NL]int y = 0x4A;[NL]int output = ((x << 1) ^ (y >> 2));[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int a = 0xA1;[NL]int b = 0x5C;[NL]int res = ((a & ~b) | (b << 1));[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'output' după execuția codului: [KOD]int x = 0x8E;[NL]int y = 0x3F;[NL]int output = ((x | y) & (x >> 2));[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0x72;[NL]int b = 0xD4;[NL]int result = ((a ^ b) | (a << 1));[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'final' după execuția codului: [KOD]int x = 0xFF;[NL]int y = 0x0A;[NL]int final = ((x & y) ^ (~y >> 1));[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int a = 0x36;[NL]int b = 0x9B;[NL]int res = (~a | b) & (b >> 3);[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția codului: [KOD]int x = 0x6F;[NL]int y = 0xE1;[NL]int output = ((x & ~y) ^ (x << 2));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0xF1;[NL]int b = 0x3C;[NL]int result = ((a | b) & (b << 3));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'output' după execuția codului: [KOD]int x = 0x9A;[NL]int y = 0x27;[NL]int output = ((x >> 2) ^ (y << 1));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Determinați valoarea variabilei 'finalRes' după execuția codului: [KOD]int a = 0xDC;[NL]int b = 0x3A;[NL]int finalRes = ((a & ~b) ^ (a >> 3));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int a = 0xA5;[NL]int b = 0x7F;[NL]int res = ((a ^ b) | (b >> 4));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția codului: [KOD]int x = 0x57;[NL]int y = 0xAC;[NL]int output = ((x | ~y) & (x << 2));[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Determinați valoarea variabilei 'c' după execuția codului: [KOD]int x = 0x81;[NL]int y = 0x7D;[NL]int c = ((x & y) | (x << 1));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int x = 0xAC;[NL]int y = 0x53;[NL]int result = ((x >> 1) | (y << 3));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția codului: [KOD]int a = 0xC3;[NL]int b = 0x7A;[NL]int output = ((a & b) ^ (b >> 2));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Determinați valoarea finală a variabilei 'final' după execuția codului: [KOD]int x = 0x91;[NL]int y = 0xD7;[NL]int final = ((x | ~y) & (x << 1));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0xA5;[NL]int b = 0x6B;[NL]int result = ((a ^ b) & (~a >> 3));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Determină valoarea variabilei 'output' după execuția codului: [KOD]int x = 0x77;[NL]int y = 0xF1;[NL]int output = ((x << 2) ^ (y & ~x));[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0x4B;[NL]int b = 0x93;[NL]int result = ((a | b) ^ (a >> 1));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'result' după execuția codului: [KOD]int a = 0xB4;[NL]int b = 0x2F;[NL]int result = ((a ^ b) & (a << 2));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'output' după execuția codului: [KOD]int x = 0xC3;[NL]int y = 0x5A;[NL]int output = ((x & y) | (y >> 3));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Determină valoarea finală a variabilei 'result' după execuția codului: [KOD]int a = 0x8A;[NL]int b = 0x74;[NL]int result = ((~a | b) & (b << 1));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția codului: [KOD]int x = 0xD1;[NL]int y = 0x3E;[NL]int output = ((x | y) ^ (x >> 3));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'res' după execuția codului: [KOD]int a = 0x97;[NL]int b = 0x6C;[NL]int res = ((a & b) ^ (b >> 2));[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția codului: [KOD]int x = 0xF5;[NL]int y = 0x29;[NL]int result = ((x ^ y) & (x << 3));[/KOD]?
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va avea variabila 'result' după execuția următorului cod?[KOD]int a = 0xAF;[NL]int b = 0x36;[NL]int result = ((a & b) | (a << 1) | (~b >> 2));[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] După execuția următorului cod, care va fi valoarea variabilei 'output'?[KOD]int x = 0x5D;[NL]int y = 0xA3;[NL]int output = ((x | y) & (~x << 2) & (y >> 1));[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va avea variabila 'result' după execuția următorului cod?[KOD]int a = 0xB7;[NL]int b = 0x49;[NL]int result = ((a ^ b) & ((b << 1) | (a >> 3)));[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Determinați valoarea finală a variabilei 'output' după execuția următorului cod:[KOD]int x = 0x8E;[NL]int y = 0x34;[NL]int output = ((x & ~y) | (y << 3) | (~x >> 2));[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Care este valoarea finală a variabilei 'result' după execuția următorului cod?[KOD]int a = 0x9C;[NL]int b = 0x7E;[NL]int result = ((a >> 3) & (b << 2) & ~(a | b));[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] După execuția următorului cod, care va fi valoarea variabilei 'output'?[KOD]int x = 0x6F;[NL]int y = 0xC5;[NL]int output = ((x ^ y) | (~x >> 3) | (y << 1));[/KOD]
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Care dintre expresiile de mai jos este
+echivalentă cu
+! ( ( a <= b && a >= c ) || a <= d )?
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Care dintre expresiile de mai jos este
+echivalentă cu
+! ( ( a <= b && a >= c ) || a <= d )?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va avea variabila 'result' după execuția următorului cod? [KOD]int x = 0xC5;[NL]int y = 0x2A;[NL]int result = ((x & y) | (~x >> 3) & (y << 2));[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția următorului cod? [KOD]int a = 0x7F;[NL]int b = 0x13;[NL]int output = ((a | b) ^ ((a >> 2) & (b << 1)));[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] După execuția următorului cod, care va fi valoarea variabilei 'result'? [KOD]int x = 0xAB;[NL]int y = 0x81;[NL]int result = ((x & ~y) | (y >> 1) ^ (x << 3));[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Care este valoarea finală a variabilei 'output' după execuția următorului cod? [KOD]int a = 0xF2;[NL]int b = 0x3C;[NL]int output = ((a ^ b) & ((~a << 1) | (b >> 2)));[/KOD]
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va avea variabila 'result' după execuția următorului cod? [KOD]int x = 0x8E;[NL]int y = 0x47;[NL]int result = (((x << 2) | (y >> 1)) ^ ((~x >> 3) & (y << 1)));[/KOD]
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Daca˘ x este 10, atunci ce rezultat are expresia }
+6
+(x|1)ˆ(x<<1)? return 0;
+7
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] Conf. dr. ing. OvidiuBANIAS
+,
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Cevaloarearesdupa˘executareaalgoritmuluidemai
+32debiti?
+jos?
+unsigned a=0xA7B;
+1 int s=0;
+1
+unsigned b=371;
+2 for(int i=2025,j=2026; i>0&&j>0; i --,j--){
+2
+3 printf("%x", (~a) ^ (b)); s+=(j-i);
+3
+}
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] ing. RaulSTOIN
+VariantaX|Pagina5din5
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va avea variabila 'result' după execuția următorului cod?[KOD]int a = 0x5A;[NL]int b = 0xC3;[NL]int result = ((a | b) & ((b >> 2) ^ (a << 1)));[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Care va fi valoarea variabilei 'output' după execuția următorului cod?[KOD]int x = 0x9B;[NL]int y = 0x54;[NL]int output = ((x & y) | (~x << 2) & (y >> 3));[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] După execuția următorului cod, care va fi valoarea variabilei 'result'?[KOD]int a = 0x73;[NL]int b = 0x2D;[NL]int result = ((a << 3) ^ (b >> 1)) & (a | ~b);[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va avea variabila 'output' după execuția următorului cod?[KOD]int x = 0x4F;[NL]int y = 0xB6;[NL]int output = ((x ^ y) | (x >> 2)) & ~(y << 1);[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Care va fi valoarea finală a variabilei 'result' după execuția următorului cod?[KOD]int a = 0x8D;[NL]int b = 0x27;[NL]int result = ((a & ~b) << 1) | ((b >> 2) & (a ^ b));[/KOD]

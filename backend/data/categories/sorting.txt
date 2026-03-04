@@ -1,0 +1,147 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentrualgoritmuldesortareprininterclasareadoua˘
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentrualgoritmuldesortareprininterclasareadoua˘
+F. x%10==y%10 tablouri de numere întregi, ordonate cresca˘tor, având m si re-
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Daca˘ se considera˘ algortimul de sortare prin inter- Andreiareobalanta˘cudoua˘talereegale. Elofera˘Marieiposibil-
+,
+clasare(înimplementarestandard)avectorilorv1=(2, 7, 10, itateadeacânta˘rica˘rtilepentruadescopericareestemaigrea,
+,
+15, 21) si v2=(1, 3, 8, 9, 21), în câte dintre comparatii darpercepeotaxa˘de5leipentrufiecarecânta˘rire.
+, ,
+esteimplicatelementulelementulcuvaloarea10? Careestebugetulminimnecesarpecaretrebuiesa˘-laiba˘Maria
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentruprogramuldemaijos,cevaloaresereturneaza˘ ¸sitreiîntrerupa˘toare. Fiecarebecesteasociatcuunîntrerupa˘tor
+dinfunctiabubble? specific. Becurilesuntplasateîntr-ocamera˘,întimpceîntrerupa˘-
+,
+toarelesega˘sescîncealalta˘camera˘.
+int bubble(int t[], int n){
+1
+Stefan se ga˘seste la început în camera cu întrerupa˘toare si are
+2 int nSw=0; , , ,
+voie sa˘ stea maxim 5 minute în camera cu întrerupa˘toare de
+int eSortat=0;
+3
+fiecaredatacândseîntoarcedincameracubecuri. Acestedoua˘
+while (!eSortat){
+4
+camerenuauvizibilitatedirecta˘întreele. Stefanarelibertatea
+5 eSortat=1; ,
+sa˘ apese întrerupa˘toarele cât de des doreste si în orice ordine
+6 for (int i=0; i<n-1; i++){ , ,
+considerata˘necesara˘. Ajuta˘-lpeStefansa˘asociezecorectîntre-
+7 if (t[i]>t[i+1]){ ,
+rupa˘toarelecubecurile.
+nSw++;
+8
+DecâteorivafaceStefantraseulcameraîntrerupa˘toare-camera˘
+9 eSortat=0; ,
+becuri, pentru a asocia corect care întrerupa˘tor este asociat cu
+int aux=t[i];
+10
+fiecarebec?
+t[i]=t[i+1];
+11
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Daca˘seutilizeza˘metodabacktrackingpentruagen-
+F. 0
+eratoatepermutarilea4elementes , iprimele5permuta˘rivorfi 30. (3+5p.) Maria are o colectie de 15 cărti identice ca di-
+(4,3,2,1),(4,3,1,2),(4,2,3,1),(4,2,1,3),(4,1,3,2), , ,
+mensiune,darunadintreeleestemaigreadecâtcelelalteca˘rti.
+atunciultimasolutiegenerata˘este: ,
+, Andreiareobalanta˘cudoua˘talereegale. Elofera˘Marieiposibil-
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentruprogramuldemaijos,cevaloaresereturneaza˘ ¸sitreiîntrerupa˘toare. Fiecarebecesteasociatcuunîntrerupa˘tor
+dinfunctiabubble? specific. Becurilesuntplasateîntr-ocamera˘,întimpceîntrerupa˘-
+,
+toarelesega˘sescîncealalta˘camera˘.
+int bubble(int t[], int n){
+1
+Stefan se ga˘seste la început în camera cu întrerupa˘toare si are
+2 int nSw=0; , , ,
+voie sa˘ stea maxim 5 minute în camera cu întrerupa˘toare de
+int eSortat=0;
+3
+fiecaredatacândseîntoarcedincameracubecuri. Acestedoua˘
+while (!eSortat){
+4
+camerenuauvizibilitatedirecta˘întreele. Stefanarelibertatea
+5 eSortat=1; ,
+sa˘ apese întrerupa˘toarele cât de des doreste si în orice ordine
+6 for (int i=0; i<n-1; i++){ , ,
+considerata˘necesara˘. Ajuta˘-lpeStefansa˘asociezecorectîntre-
+7 if (t[i]>t[i+1]){ ,
+rupa˘toarelecubecurile.
+nSw++;
+8
+DecâteorivafaceStefantraseulcameraîntrerupa˘toare-camera˘
+9 eSortat=0; ,
+becuri, pentru a asocia corect care întrerupa˘tor este asociat cu
+int aux=t[i];
+10
+fiecarebec?
+t[i]=t[i+1];
+11
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] You have an array of integers, some of which are negative. Which of the following sorting algorithms would be most efficient in terms of time complexity when sorting this array in ascending order?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Consider an array of n distinct integers. Which of the following statements is correct regarding the performance of the QuickSort algorithm?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care dintre următorii algoritmi de sortare are complexitatea timpului de execuție O(n log n) în cel mai bun caz?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care este principala caracteristică a algoritmului de sortare QuickSort care îi permite să fie eficient pe date mari?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care dintre următoarele afirmații este adevărată despre algoritmul de sortare prin selecție?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce caracteristică a algoritmului de sortare QuickSort poate duce la un timp de execuție mai slab în cazul cel mai rău?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Precizaticareestesumamaxima˘aelementelorcare
+si Y=[6, 7, 10, 14, 17]. Cate comparatii se vor face intre ,
+apar într-un tablou unidimensional vector de tati, asociat unui
+elementul10 dinvectorul Ysielemente dinvectorul Xdaca se ,
+arborecura˘da˘cina˘formatdin15noduri,etichetatecunumere
+aplica algoritmul de sortare prin interclasare, in ordine cresca-
+dela1la15.
+toare.
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care dintre următoarele algoritmi de sortare folosește tehnica 'divide et impera' și are complexitatea timpului mediu de O(n log n)?
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce algoritm de sortare este stabil și are o complexitate a timpului de O(n^2) în cel mai rău caz?

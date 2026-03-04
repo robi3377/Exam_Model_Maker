@@ -1,0 +1,1116 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa în urma executării următorului cod C?
+
+int x = 5;
+int y = x++ + ++x;
+printf("%d", y);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce rezultat va produce următoarea secvență de cod C?
+
+int a = 10, b = 20;
+a = a ^ b;
+b = a ^ b;
+a = a ^ b;
+printf("%d %d", a, b);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa după executarea următorului cod C?
+
+int a = 3;
+int b = 4;
+int c = a & b;
+printf("%d", c);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care va fi valoarea variabilei x după executarea acestui cod C?
+
+int x = 10;
+x <<= 2;
+printf("%d", x);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce valoare va avea variabila z după executarea următorului cod C?
+
+int x = 5, y = 3;
+int z = x | y;
+printf("%d", z);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa după executarea următorului cod C?
+
+int a = 8;
+int b = 2;
+int result = a >> b;
+printf("%d", result);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa după rularea următoarei secvențe de cod C?
+
+int i = 0;
+do {
+    i++;
+} while (i < 3);
+printf("%d", i);
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa în urma executării următorului cod C?
+
+int a = 10;
+if (a = 0) {
+    printf("Zero");
+} else {
+    printf("Non-zero");
+}
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este valoarea variabilei 'y' după executarea următorului cod C?
+[KOD]
+int x = 4, y = 10;
+if (x > 2) {
+    y = x + 3;
+    if (y > 7) {
+        y = y - 2;
+    } else {
+        y = y + 2;
+    }
+} else {
+    y = y + 5;
+}
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare va avea variabila 'z' după executarea următorului cod C?
+[KOD]
+int a = 5, b = 12, z;
+z = (a * b > 60) ? (a - b) : (b - a);
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este ieșirea programului următor?
+[KOD]
+int a = 2, b = 3, c = 4;
+a = b++ + --c;
+printf("%d", a);
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce rezultă după executarea acestui cod C?
+[KOD]
+int n = 5, sum = 0;
+for (int i = 0; i < n; i++) {
+    if (i % 2 == 0) continue;
+    sum += i;
+}
+printf("%d", sum);
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce se va afișa în urma executării acestui cod C?
+[KOD]
+int x = 3, y = 6;
+while (x < y) {
+    x += 2;
+}
+printf("%d", x);
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare va avea variabila 'result' după executarea acestui cod C?
+[KOD]
+int a = 8, b = 3;
+int result = (a % b == 2) ? a / b : a * b;
+[/KOD]
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care va fi output-ul următorului cod?
+[KOD]
+int a = 5, b = 10;
+do {
+    a += 3;
+    b -= 2;
+} while (a < b);
+printf("%d", a);
+[/KOD]
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va avea variabila 'sum' după executarea următorului cod C?
+[KOD]
+int sum = 0;
+for(int i = 1; i <= 5; i++) {
+    sum += i * 2;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care va fi valoarea expresiei 'result' după evaluarea următorului cod C?
+[KOD]
+int a = 4, b = 5;
+int result = a++ * --b;
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce se va afișa în urma executării următorului cod C?
+[KOD]
+int x = 3;
+int y = x++ + ++x;
+printf("%d", y);
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce va afișa următorul program C?
+[KOD]
+int x = 5;
+int y = x++ + x;
+printf("%d", y);
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce va conține matricea 'a' după executarea următorului cod C?
+[KOD]
+int a[2][2] = {{1, 2}, {3, 4}};
+for(int i = 0; i < 2; i++)
+    for(int j = 0; j < 2; j++)
+        a[i][j] *= 2;
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va avea variabila 'n' după executarea următorului cod C?
+[KOD]
+int n = 1;
+for(int i = 1; i <= 3; i++) {
+    n *= i;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este valoarea finală a variabilei 'product' după execuția următorului cod C?
+[KOD]
+int product = 1;
+for(int i = 2; i <= 4; i++) {
+    product *= i;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare va afișa următorul program C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int a = 5, b = 10, c = 15;
+    a = b++ + --c;
+    printf("%d", a);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare va avea variabila 'x' după executarea următorului cod C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int x = 1;
+    x = x << 2;
+    x = x | 3;
+    printf("%d", x);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce se va afișa în urma executării următorului cod C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int v[] = {1, 2, 3, 4, 5};
+    int *p = v;
+    printf("%d", *(p + 3));
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care va fi valoarea lui 'result' după evaluarea următorului cod C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int a = 6, b = 2;
+    int result = a / b * b + a % b;
+    printf("%d", result);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce va afișa următorul program C?
+[KOD]
+#include <stdio.h>
+
+void func(int *p) {
+    *p += 5;
+}
+
+int main() {
+    int x = 10;
+    func(&x);
+    printf("%d", x);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare va avea variabila 'z' după executarea acestui cod C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int x = 3, y = 5, z;
+    z = (x > y) ? x : y;
+    printf("%d", z);
+    return 0;
+}
+[/KOD]
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care va fi rezultatul final al variabilei 'sum' după execuția următorului cod C?
+[KOD]
+#include <stdio.h>
+
+int main() {
+    int sum = 0;
+    for(int i = 0; i < 5; i++) {
+        if(i % 2 == 0) {
+            sum += i;
+        }
+    }
+    printf("%d", sum);
+    return 0;
+}
+[/KOD]
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Care dintre urma˘toarele expresii C are valoarea 1
+int x=20, y=5; daca˘ si numai daca˘ valoarea reala˘ memorata˘ de variabila y nu
+1 ,
+x=x+y; apartine intervalului deschis determinat de valorile reale dis-
+2 ,
+y=x-2⁎y; tinctememoratedevariabilelexsizcu x <z?
+3 ,
+x=y+x; A. x<=y<=z
+4
+VariantaX|Pagina3din5
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care va fi valoarea variabilei 'y' după executarea următorului cod C?
+[KOD]
+int x = 10;
+int y = 5;
+y = x++ + ++y;
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va afișa următorul cod C?
+[KOD]
+int main() {
+    int a = 5, b = 3;
+    int c = a * b - b / a;
+    printf("%d", c);
+    return 0;
+}
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce se va afișa în urma executării următorului cod C?
+[KOD]
+int a = 3, b = 4;
+if (a > b) {
+    printf("%d", a - b);
+} else {
+    printf("%d", b - a);
+}
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C?
+[KOD]
+int x = 8, y = 12;
+int z = (x > y) ? x : y;
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este rezultatul final al variabilei 'sum' după execuția următorului cod C?
+[KOD]
+int sum = 0;
+for(int i = 1; i <= 5; i++) {
+    sum += i;
+}
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va avea variabila 'result' după executarea următorului cod C?
+[KOD]
+int a = 7, b = 2;
+int result = a % b;
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce se va afișa la executarea următorului cod C?
+[KOD]
+int x = 2;
+int y = 3;
+int z = x++ + ++y;
+printf("%d", z);
+[/KOD]
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care va fi valoarea variabilei 'n' după execuția următorului cod C?
+[KOD]
+int a = 5;
+int n = a << 2;
+[/KOD]
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Care va fi valoarea variabilei 'a' după executarea următorului cod C?[KOD]int a = 5;[NL]for (int i = 0; i < 3; i++) {[NL][IND]a += i;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea variabila 'b' după executarea următorului cod C?[KOD]int b = 1;[NL]for (int i = 1; i <= 3; i++) {[NL][IND]b *= i;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea variabila 'c' după execuția următorului cod C?[KOD]int c = 10;[NL]c = c / 2 + c * 3 - c % 4;[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce afișează următorul fragment de cod C?[KOD]int n = 4, m = 5;[NL]if (n > m) {[NL][IND]printf("%d", n);[NL]} else {[NL][IND]printf("%d", m);[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea variabila 'x' după execuția următorului cod C?[KOD]int x = 2;[NL]x = x << 1;[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va avea variabila 'd' după următorul cod C?[KOD]int d = 7;[NL]d += (d -= 2) * 3;[/KOD]Alege varianta corectă.
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Care va fi valoarea variabilei 'e' după executarea următorului cod C?[KOD]int e = 3;[NL]e = (e + 2) * (e - 1) / (e % 2);[/KOD]Alege varianta corectă.
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea variabila 'y' după execuția următorului cod C?[KOD]int y = 2;[NL]for (int i = 0; i < 4; i++) {[NL][IND]y *= 2;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce afișează următorul fragment de cod C?[KOD]int a = 5, b = 10;[NL]if (a < b) {[NL][IND]b = a;[NL]}[NL]printf("%d", b);[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C?[KOD]int z = 1;[NL]for (int i = 1; i <= 3; i++) {[NL][IND]z *= i;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce se va afișa la executarea următorului cod C?[KOD]int x = 0;[NL]for (int i = 0; i < 5; i++) {[NL][IND]x += i;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Care va fi valoarea lui 'n' după execuția următorului cod C?[KOD]int n = 10;[NL]n = n / 2 + n * 3;[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va avea variabila 't' după executarea următorului cod C?[KOD]int t = 7;[NL]t = t + t / 3 - t % 2;[/KOD]Alege varianta corectă.
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Care va fi valoarea lui 'm' după execuția următorului cod C?[KOD]int m = 4;[NL]m = m * m - m / 2;[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea variabila 'a' după execuția următorului cod C?[KOD]int a = 5;[NL]a = a + (a % 3) * 2 - a / 2;[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce afișează următorul cod C dacă se execută?[KOD]int x = 10;[NL]if (x > 5) {[NL][IND]x -= 3;[NL]}[NL]else {[NL][IND]x += 2;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Care este valoarea finală a variabilei 'b' după executarea codului?[KOD]int b = 3;[NL]b = b * 2 + 4 / 2 - 1;[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce va afișa următorul cod C?[KOD]int c = 8;[NL]while (c > 0) {[NL][IND]c -= 3;[NL]}[NL]printf("%d", c);[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Care va fi valoarea lui 'd' după executarea următorului cod C?[KOD]int d = 6;[NL]d = d / 2 + d % 2 * 3;[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea variabila 'e' după execuția codului următor?[KOD]int e = 7;[NL]if (e % 2 == 0) {[NL][IND]e = e / 2;[NL]}[NL]else {[NL][IND]e = e * 3 - 1;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va avea variabila 'f' după execuția următorului cod C?[KOD]int f = 9;[NL]for (int i = 0; i < 3; i++) {[NL][IND]f /= 3;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'x' după execuția următorului cod C?[KOD]int x = 10;[NL]x = x / 2 + x % 4 * 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int y = 5;[NL]if (y % 2 == 0) {[NL][IND]y *= 2;[NL]} else {[NL][IND]y += 3;[NL]}[NL]printf("%d", y);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C?[KOD]int z = 15;[NL]z = z - (z % 4) + 2 * 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 8;[NL]while (a > 0) {[NL][IND]a -= 3;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Care va fi valoarea variabilei 'b' după execuția următorului cod C?[KOD]int b = 7;[NL]b = b + (b % 3) * 4 - b / 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'n' după execuția următorului cod C?[KOD]int n = 12;[NL]n = n / 3 + n % 5 * 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int m = 6;[NL]for (int i = 0; i < 2; i++) {[NL][IND]m += i;[NL]}[NL]printf("%d", m);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'g' după execuția următorului cod C?[KOD]int g = 12;[NL]g = g / 4 + g % 5 * 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'h' după execuția următorului cod C?[KOD]int h = 15;[NL]h = h - 3 * (h / 5) + h % 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'i' după execuția următorului cod C?[KOD]int i = 18;[NL]i = i % 7 + i / 3 * 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int j = 20;[NL]if (j % 4 == 0) {[NL][IND]j += 5;[NL]}[NL]else {[NL][IND]j -= 2;[NL]}[NL]printf("%d", j);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'k' după execuția următorului cod C?[KOD]int k = 25;[NL]k = k - k % 6 + k / 5;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int l = 30;[NL]for (int i = 0; i < 3; i++) {[NL][IND]l -= i;[NL]}[NL]printf("%d", l);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'm' după execuția următorului cod C?[KOD]int m = 35;[NL]m = m / 7 + m % 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 7;[NL]if (a % 2 == 0) {[NL][IND]a += 5;[NL]} else {[NL][IND]a *= 2;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'b' după execuția următorului cod C?[KOD]int b = 20;[NL]b = b / 4 + b % 6 * 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int x = 3;[NL]for (int i = 0; i < 3; i++) {[NL][IND]x += i;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'y' după execuția următorului cod C?[KOD]int y = 10;[NL]y = y - y % 3 + 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int z = 9;[NL]while (z > 0) {[NL][IND]z -= 2;[NL]}[NL]printf("%d", z);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'w' după execuția următorului cod C?[KOD]int w = 8;[NL]w = w / 2 + w % 3 * 5;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int u = 5;[NL]if (u > 3) {[NL][IND]u = u * 2;[NL]}[NL]if (u > 10) {[NL][IND]u = u - 4;[NL]}[NL]printf("%d", u);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int x = 10;[NL]for (int i = 0; i < 3; i++) {[NL][IND]x = x / 2 + 1;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'y' după execuția următorului cod C?[KOD]int y = 9;[NL]y = y + (y % 4) * 2 - y / 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int z = 14;[NL]if (z % 5 == 0) {[NL][IND]z *= 3;[NL]} else {[NL][IND]z -= 4;[NL]}[NL]printf("%d", z);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'a' după execuția următorului cod C?[KOD]int a = 16;[NL]a = a / 4 * (a % 2 + 3);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int b = 5;[NL]for (int i = 0; i < 2; i++) {[NL][IND]b = b * 2 - 1;[NL]}[NL]printf("%d", b);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'c' după execuția următorului cod C?[KOD]int c = 11;[NL]c = c % 3 + c / 4 * 5;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int d = 8;[NL]d = (d + 3) % 4 * 2;[NL]printf("%d", d);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'n' după execuția următorului cod C?[KOD]int n = 28;[NL]n = n / 3 + n % 5 * 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int p = 14;[NL]if (p % 4 == 2) {[NL][IND]p += 5;[NL]} else {[NL][IND]p -= 3;[NL]}[NL]printf("%d", p);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'q' după execuția următorului cod C?[KOD]int q = 45;[NL]q = q - 7 + q % 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int r = 50;[NL]for (int i = 1; i <= 2; i++) {[NL][IND]r -= i;[NL]}[NL]printf("%d", r);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 's' după execuția următorului cod C?[KOD]int s = 33;[NL]s = s / 5 + s % 6;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int t = 5;[NL]while (t < 10) {[NL][IND]t += 2;[NL]}[NL]printf("%d", t);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'u' după execuția următorului cod C?[KOD]int u = 12;[NL]u = u / 2 - u % 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'r' după execuția următorului cod C?[KOD]int r = 7;[NL]r = r * 2 - r / 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int k = 8;[NL]while (k > 1) {[NL][IND]k -= 3;[NL]}[NL]printf("%d", k);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'm' după execuția următorului cod C?[KOD]int m = 10;[NL]m = (m % 4) * (m / 2);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 3;[NL]for (int i = 0; i < 4; i++) {[NL][IND]a = a + 2;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 't' după execuția următorului cod C?[KOD]int t = 6;[NL]t = t + t % 4 * 2 - 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int x = 5;[NL]for (int i = 0; i < 3; i++) {[NL][IND]x = x * 2 - i;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'q' după execuția următorului cod C?[KOD]int q = 15;[NL]q = q / 3 * (q % 5);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'x' după execuția următorului cod C? [KOD]int x = 10;[NL]x = x - (x / 2) + (x % 3) * 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C? [KOD]int a = 3;[NL]for (int i = 0; i < 3; i++) {[NL][IND]a *= 2;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'k' după execuția următorului cod C? [KOD]int k = 15;[NL]k = k % 4 + k / 5 * 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C? [KOD]int m = 20;[NL]while (m > 0) {[NL][IND]m -= 5;[NL]}[NL]printf("%d", m);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'n' după execuția următorului cod C? [KOD]int n = 25;[NL]n = n / 5 - n % 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C? [KOD]int y = 18;[NL]if (y % 6 == 0) {[NL][IND]y /= 3;[NL]} else {[NL][IND]y *= 2;[NL]}[NL]printf("%d", y);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C? [KOD]int z = 40;[NL]z = z / 8 + (z % 5) * 2 - 1;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int n = 20;[NL]for (int i = 0; i < 3; i++) {[NL][IND]n = n / 2;[NL][IND]n = n + i;[NL]}[NL]printf("%d", n);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'y' după execuția următorului cod C?[KOD]int y = 30;[NL]y = y / 3 + y % 4 * 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int p = 16;[NL]while (p > 0) {[NL][IND]p -= 5;[NL]}[NL]printf("%d", p);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C?[KOD]int z = 14;[NL]z = z * 2 - z % 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 9;[NL]do {[NL][IND]a -= 3;[NL]} while (a > 2);[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'x' după execuția următorului cod C?[KOD]int x = 15;[NL]x = (x / 3) * (x % 4) + 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int b = 10;[NL]for (int i = 1; i <= 3; i++) {[NL][IND]b = b - i;[NL]}[NL]printf("%d", b);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int n = 5;[NL]for (int i = 0; i < n; i++) {[NL][IND]if (i % 2 == 0) {[NL][IND][IND]n += 1;[NL][IND]}[NL]}[NL]printf("%d", n);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'r' după execuția următorului cod C?[KOD]int r = 10;[NL]r = r / 2 + r % 3 * 4;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 7;[NL]for (int i = 1; i <= 3; i++) {[NL][IND]a = a - i;[NL][IND]a = a * 2;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'm' după execuția următorului cod C?[KOD]int m = 12;[NL]m = m / 3 * 4 + m % 5;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int x = 3;[NL]while (x < 10) {[NL][IND]x += 2;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'z' după execuția următorului cod C?[KOD]int z = 16;[NL]z = z - z / 4 + z % 2;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int y = 4;[NL]for (int i = 0; i < 3; i++) {[NL][IND]y = y * 3 - i;[NL]}[NL]printf("%d", y);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int a = 5;[NL]for (int i = 0; i < 4; i++) {[NL][IND]a += i;[NL]}[NL]printf("%d", a);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care este suma valorilor afișate de următorul cod C?[KOD]int s = 0;[NL]for (int i = 1; i <= 3; i++) {[NL][IND]s += i * 2;[NL]}[NL]printf("%d", s);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int x = 8;[NL]while (x > 0) {[NL][IND]x -= 3;[NL]}[NL]printf("%d", x);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care va fi valoarea finală a variabilei 'b' după execuția următorului cod C?[KOD]int b = 7;[NL]b = b * 2 - b % 3;[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int n = 3;[NL]for (int i = 1; i <= 4; i++) {[NL][IND]n *= i;[NL]}[NL]printf("%d", n);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va avea variabila 'y' după execuția următorului cod C?[KOD]int y = 6;[NL]y = (y + 5) / 2 * (y % 3);[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa următorul cod C?[KOD]int z = 15;[NL]while (z > 1) {[NL][IND]z /= 4;[NL]}[NL]printf("%d", z);[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa următorul cod C, având în vedere că folosește recursivitate și prelucrarea vectorilor?[KOD]#include <stdio.h>[NL]int procesare(int v[], int n, int index) {[NL][IND]if (index >= n) return 0;[NL][IND]return v[index] + ((index % 2 == 0) ? procesare(v, n, index + 1) : -procesare(v, n, index + 1));[NL]}[NL]int main() {[NL][IND]int v[] = {3, 1, 4, 1, 5};[NL][IND]int rezultat = procesare(v, 5, 0);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa următorul cod C, care îmbină utilizarea stivelor și manipularea șirurilor?[KOD]#include <stdio.h>[NL][IND]#include <string.h>[NL]void inversare(char *s, int n) {[NL][IND]if (n <= 0) return;[NL][IND]char c = s[0];[NL][IND]memmove(s, s + 1, n - 1);[NL][IND]s[n - 1] = c;[NL][IND]inversare(s, n - 1);[NL]}[NL]int main() {[NL][IND]char s[] = "abcd";[NL][IND]inversare(s, strlen(s));[NL][IND]printf("%s", s);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Având în vedere următorul cod C care implementează un algoritm de backtracking pentru generarea permutărilor, ce va afișa acesta?[KOD]#include <stdio.h>[NL]void permutare(char *str, int l, int r) {[NL][IND]if (l == r) {[NL][IND][IND]printf("%s\n", str);[NL][IND]} else {[NL][IND][IND]for (int i = l; i <= r; i++) {[NL][IND][IND][IND]char temp = str[l];[NL][IND][IND][IND]str[l] = str[i];[NL][IND][IND][IND]str[i] = temp;[NL][IND][IND][IND]permutare(str, l + 1, r);[NL][IND][IND][IND]str[i] = str[l];[NL][IND][IND][IND]str[l] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[NL]int main() {[NL][IND]char str[] = "abc";[NL][IND]permutare(str, 0, 2);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce rezultă în urma execuției următorului cod C, care utilizează un algoritm de sortare cu complexitate neașteptată?[KOD]#include <stdio.h>[NL]void sortare(int v[], int n) {[NL][IND]int i, j, min_idx;[NL][IND]for (i = 0; i < n-1; i++) {[NL][IND][IND]min_idx = i;[NL][IND][IND]for (j = i+1; j < n; j++)[NL][IND][IND][IND]if (v[j] < v[min_idx])[NL][IND][IND][IND][IND]min_idx = j;[NL][IND][IND]int temp = v[min_idx];[NL][IND][IND]v[min_idx] = v[i];[NL][IND][IND]v[i] = temp;[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[] = {64, 25, 12, 22, 11};[NL][IND]int n = sizeof(v)/sizeof(v[0]);[NL][IND]sortare(v, n);[NL][IND]for (int i=0; i < n; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa următorul cod C, care combină recursivitatea și manipularea șirurilor?[KOD]#include <stdio.h>[NL]void procesare(char *s, int n) {[NL][IND]if (n == 0) return;[NL][IND]if (s[0] >= 'a' && s[0] <= 'z') {[NL][IND][IND]s[0] -= 32;[NL][IND]}[NL][IND]procesare(s + 1, n - 1);[NL]}[NL]int main() {[NL][IND]char s[] = "aBcDe";[NL][IND]procesare(s, 5);[NL][IND]printf("%s", s);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa următorul cod C, care utilizează o recursivitate adâncă și manipularea vectorilor?[KOD]#include <stdio.h>[NL]int calcul(int v[], int n, int index) {[NL][IND]if (index >= n) return 1;[NL][IND]if (v[index] % 2 == 0) {[NL][IND][IND]int valoare = calcul(v, n, index + 1);[NL][IND][IND]return valoare * v[index];[NL][IND]} else {[NL][IND][IND]return calcul(v, n, index + 1);[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[] = {2, 3, 4, 5, 6};[NL][IND]int rezultat = calcul(v, 5, 0);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Analizând următorul cod C, care implică modificarea unui vector și cicluri de tip while, ce va afișa acesta?[KOD]#include <stdio.h>[NL]void modificare(int *v, int n) {[NL][IND]int i = 0;[NL][IND]while (i < n) {[NL][IND][IND]if (v[i] % 2 == 0) {[NL][IND][IND][IND]v[i] /= 2;[NL][IND][IND]}[NL][IND][IND]i++;[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[] = {8, 3, 6, 1, 4};[NL][IND]int n = sizeof(v)/sizeof(v[0]);[NL][IND]modificare(v, n);[NL][IND]for (int i = 0; i < n; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[EASY] Doctorul îţi prescrie să iei trei pastile în
+fiecare seară, câte una la fiecare
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[EASY] Un fișier Excel conține n înregistrări
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[EASY] Doctorul îţi prescrie să iei trei pastile în
+fiecare seară, câte una la fiecare
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[EASY] Un fișier Excel conține n înregistrări
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va afișa următorul cod C, care utilizează o recursivitate adâncă și combină manipularea vectorilor cu condiții complexe?[KOD]#include <stdio.h>[NL]int procesare(int v[], int n, int index, int suma) {[NL][IND]if (index == n) return suma;[NL][IND]if (v[index] % 2 == 0) {[NL][IND][IND]return procesare(v, n, index + 1, suma + v[index]);[NL][IND]} else if (v[index] % 3 == 0) {[NL][IND][IND]return procesare(v, n, index + 1, suma - v[index]);[NL][IND]} else {[NL][IND][IND]return procesare(v, n, index + 1, suma);[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[] = {2, 3, 5, 6, 7};[NL][IND]int rezultat = procesare(v, 5, 0, 0);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce rezultat va produce următorul cod C, care implementează un algoritm de backtracking pentru generarea combinațiilor și utilizează o funcție auxiliară pentru verificarea unei condiții?[KOD]#include <stdio.h>[NL]#include <string.h>[NL]void combinații(char *str, int start, int depth, int k, char *result) {[NL][IND]if (depth == k) {[NL][IND][IND]result[depth] = '\0';[NL][IND][IND]printf("%s\n", result);[NL][IND][IND]return;[NL][IND]}[NL][IND]for (int i = start; i < strlen(str); i++) {[NL][IND][IND]result[depth] = str[i];[NL][IND][IND]combinații(str, i + 1, depth + 1, k, result);[NL][IND]}[NL]}[NL]int main() {[NL][IND]char str[] = "abc";[NL][IND]char result[3];[NL][IND]combinații(str, 0, 0, 2, result);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va afișa următorul cod C, care utilizează recursivitatea pentru a modifica elementele unui vector conform unei reguli specifice?[KOD]#include <stdio.h>[NL]void modifica(int v[], int n, int index) {[NL][IND]if (index >= n) return;[NL][IND]if (index % 2 == 0) {[NL][IND][IND]v[index] *= 2;[NL][IND]} else {[NL][IND][IND]v[index] += 1;[NL][IND]}[NL][IND]modifica(v, n, index + 1);[NL]}[NL]int main() {[NL][IND]int v[] = {1, 2, 3, 4, 5};[NL][IND]modifica(v, 5, 0);[NL][IND]for (int i = 0; i < 5; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce rezultă în urma execuției următorului cod C care implementează o funcție de sortare cu un algoritm de complexitate neașteptată și utilizează o funcție auxiliară pentru a modifica elementele sortate?[KOD]#include <stdio.h>[NL]void modificare(int v[], int n) {[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]v[i] += (i % 2 == 0) ? 1 : -1;[NL][IND]}[NL]}[NL]void sortare(int v[], int n) {[NL][IND]for (int i = 0; i < n-1; i++) {[NL][IND][IND]for (int j = 0; j < n-i-1; j++) {[NL][IND][IND][IND]if (v[j] > v[j+1]) {[NL][IND][IND][IND][IND]int temp = v[j];[NL][IND][IND][IND][IND]v[j] = v[j+1];[NL][IND][IND][IND][IND]v[j+1] = temp;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[] = {5, 3, 8, 6, 2};[NL][IND]int n = sizeof(v)/sizeof(v[0]);[NL][IND]sortare(v, n);[NL][IND]modificare(v, n);[NL][IND]for (int i = 0; i < n; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[EASY] (3p.) Ce se afiseaza ca urmare a executarii urmatoarei F. 0 0 0 0 0 0 0 0
+secvente de cod C daca consideram unsigned reprezentat pe
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[EASY] Conf. dr. ing. AlexandruIOVANOVICI
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) CeseafiseazacaurmareaexecutariisecventeiCde
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Ce valoare va retine variabila X dupa executarea F. dcaefsidcafe
+secventeiCdemaijos?
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Cevaloarearevariabilasdupaexecutareasecventei? 29. (3+5p.) Oformatiemuzicala˘formata˘din4membritrebuie
+,
+1 int x=20252025, s=0; sa˘traversezeunpodîngust,petimpdenoapte. Auladispozit , ie
+while(x){ osingura˘lanterna˘, necesara˘pentrutraversare. Podulesteatât
+2
+s=s+x/10%10; deîngustîncâtpottrecemaximumdoua˘persoaneodata˘. Fiecare
+3
+x/=10; membruareuntimpdiferitdetraversare:
+4
+} • MembrulA:1minut
+5
+• MembrulB:2minute
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Cesevaafisacaurmareaexecutariisecventeidepro- D. 23
+gramCdemaijos?
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care utilizează recursivitatea și manipularea șirurilor?[KOD]#include <stdio.h>[NL]void transformare(char *s, int n) {[NL][IND]if (n <= 0) return;[NL][IND]s[n - 1] = (s[n - 1] >= 'a' && s[n - 1] <= 'z') ? s[n - 1] - 32 : s[n - 1];[NL][IND]transformare(s, n - 1);[NL]}[NL]int main() {[NL][IND]char s[] = "heLLo";[NL][IND]transformare(s, 5);[NL][IND]printf("%s", s);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care implementează un algoritm de sortare și adăugare condiționată?[KOD]#include <stdio.h>[NL]void sortare(int v[], int n) {[NL][IND]for (int i = 0; i < n-1; i++) {[NL][IND][IND]for (int j = 0; j < n-i-1; j++) {[NL][IND][IND][IND]if (v[j] > v[j+1]) {[NL][IND][IND][IND][IND]int temp = v[j];[NL][IND][IND][IND][IND]v[j] = v[j+1];[NL][IND][IND][IND][IND]v[j+1] = temp;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL]}[NL]int suma(int v[], int n) {[NL][IND]int sum = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (v[i] % 2 == 0) sum += v[i];[NL][IND]}[NL][IND]return sum;[NL]}[NL]int main() {[NL][IND]int v[] = {5, 2, 9, 1, 4};[NL][IND]int n = sizeof(v)/sizeof(v[0]);[NL][IND]sortare(v, n);[NL][IND]int rezultat = suma(v, n);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care combină recursivitatea și manipularea vectorilor?[KOD]#include <stdio.h>[NL]int procesare(int v[], int n, int index) {[NL][IND]if (index >= n) return 0;[NL][IND]if (v[index] % 3 == 0) return procesare(v, n, index + 1) + v[index];[NL][IND]else return procesare(v, n, index + 1);[NL]}[NL]int main() {[NL][IND]int v[] = {3, 5, 9, 12, 7};[NL][IND]int rezultat = procesare(v, 5, 0);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care utilizează o combinație de recursivitate și bucle pentru a procesa un vector?[KOD]#include <stdio.h>[NL]void procesare(int v[], int n) {[NL][IND]if (n <= 0) return;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]v[i] += i;[NL][IND]}[NL][IND]procesare(v, n - 1);[NL]}[NL]int main() {[NL][IND]int v[] = {1, 2, 3, 4, 5};[NL][IND]procesare(v, 5);[NL][IND]for (int i = 0; i < 5; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care implementează un algoritm de căutare binară pe un vector sortat?[KOD]#include <stdio.h>[NL]int cautareBinara(int v[], int st, int dr, int x) {[NL][IND]if (dr >= st) {[NL][IND][IND]int mij = st + (dr - st) / 2;[NL][IND][IND]if (v[mij] == x) return mij;[NL][IND][IND]if (v[mij] > x) return cautareBinara(v, st, mij - 1, x);[NL][IND][IND]return cautareBinara(v, mij + 1, dr, x);[NL][IND]}[NL][IND]return -1;[NL]}[NL]int main() {[NL][IND]int v[] = {1, 2, 3, 4, 5};[NL][IND]int n = sizeof(v)/sizeof(v[0]);[NL][IND]int rezultat = cautareBinara(v, 0, n-1, 3);[NL][IND]printf("%d", rezultat);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa următorul cod C, care combină recursivitatea cu manipularea indicilor vectorilor?[KOD]#include <stdio.h>[NL]void inversare(int v[], int st, int dr) {[NL][IND]if (st >= dr) return;[NL][IND]int temp = v[st];[NL][IND]v[st] = v[dr];[NL][IND]v[dr] = temp;[NL][IND]inversare(v, st + 1, dr - 1);[NL]}[NL]int main() {[NL][IND]int v[] = {1, 2, 3, 4, 5};[NL][IND]inversare(v, 0, 4);[NL][IND]for (int i = 0; i < 5; i++)[NL][IND][IND]printf("%d ", v[i]);[NL][IND]return 0;[NL]}[/KOD]Alege varianta corectă.

@@ -1,0 +1,174 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentruprogramuldemaijos,cevaloaresereturneaza˘
+avândcomplexitateadetimp:
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Cevalorisevorrega˘siînvectorul v,dupa˘executarea
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Precizaticâtegrafuriorientatedistinctecunnoduri, , , ,
+,
+voie sa˘ stea maxim 5 minute în camera cu întrerupa˘toare de
+dintrecareunsingurnodesteizolat,sepotconstrui.
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Cevalorisevorrega˘siînvectorul v,dupa˘executarea
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Consider an array of integers 'arr' initialized as {3, 7, 2, 9, 1}. What will be the result after performing the following operation: sort the array in ascending order and then reverse it?
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] What will be the output of the following pseudocode?
+
+int[] arr = {10, 20, 30, 40, 50};
+int sum = 0;
+for (int i = 0; i < arr.length; i++) {
+  if (arr[i] % 20 == 0) {
+    sum += arr[i];
+  }
+}
+print(sum);
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Which of the following statements about arrays is true?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] In a programming language where array indices start at 0, what is the output of the following code snippet?
+
+int[] numbers = {1, 2, 3, 4, 5};
+int sum = 0;
+for (int i = 0; i < numbers.length; i++) {
+    if (i % 2 == 0) {
+        sum += numbers[i];
+    }
+}
+System.out.println(sum);
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Which of the following correctly describes the result of attempting to access an index that is out of bounds (e.g., index 10 in an array of size 5) in a typical statically-typed language like Java?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Given an integer array 'arr' initialized as {10, 20, 30, 40}, what will be the result after executing the following operation: arr[1] = arr[1] + arr[3]; ?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Ce se întâmplă dacă în C++ accesați un index care depășește dimensiunea unui array declarat static?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] În Python, ce se întâmplă atunci când încercați să accesați un element la un index negativ într-o listă?
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Cum se comportă un array în Java atunci când este inițializat, dar nu este populat explicit cu valori?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Ce valoare va fi afișată după executarea următorului cod: int arr[] = {5, 12, 8, 3}; int sum = 0; for(int i = 0; i < 4; i++) { sum += arr[i]; } System.out.println(sum);
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Având un vector de întregi numit 'numere' cu elementele {4, 2, 9, 6, 1}, care va fi ordinea elementelor după aplicarea unui algoritm de sortare descrescător?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Dacă avem un array de întregi 'A' de dimensiune 5, inițializat cu valorile {2, 4, 6, 8, 10}, ce valoare va avea A[2] după executarea operației A[2] = A[2] * A[4]?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[EASY] (3p.) Se considera tablourile X=[1, 5, 8, 9, 15, 20]
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care este rezultatul după executarea următorului cod în C?
+int arr[] = {1, 2, 3, 4, 5};
+int *p = arr;
+p += 2;
+printf("%d", *p);
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce se va afișa după rularea următorului cod?
+int values[5] = {10};
+for(int i = 0; i < 5; i++) {
+  printf("%d ", values[i]);
+}
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Ce se întâmplă dacă încercăm să accesăm un element dintr-un array din C folosind un index negativ?

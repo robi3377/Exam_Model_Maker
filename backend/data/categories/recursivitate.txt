@@ -1,0 +1,1270 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[HARD] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce va afișa funcția f(3) definită mai jos?
+
+int f(int n) {
+  if (n <= 1) return 1;
+  else return n + f(n - 1);
+}
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce valoare va returna apelul f(5) pentru funcția recursivă definită astfel?
+
+int f(int n) {
+  if (n == 0) return 1;
+  else return n * f(n - 1);
+}
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce se va afișa după apelul g(4) pentru următoarea funcție?
+
+void g(int n) {
+  if (n > 0) {
+    printf("%d ", n);
+    g(n - 2);
+  }
+}
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Pentru ce valoare a lui n funcția h(n) va returna 0?
+
+int h(int n) {
+  if (n == 0) return 0;
+  else return n % 2 + h(n / 2);
+}
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce va afișa apelul funcției rec(5) pentru funcția dată mai jos?
+
+void rec(int n) {
+  if (n > 0) {
+    rec(n - 1);
+    printf("%d ", n);
+  }
+}
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este valoarea returnată de funcția [KOD]int f(int n) {
+    if (n <= 1) return 1;
+    return n * f(n - 1);
+}[/KOD] la apelul f(5)?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce va afișa apelul funcției [KOD]void print(int n) {
+    if (n > 0) {
+        printf("%d ", n);
+        print(n - 2);
+    }
+}[/KOD] cu n = 5?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce se întâmplă în cazul apelului funcției [KOD]int sum(int n) {
+    if (n == 0) return 0;
+    return n + sum(n / 2);
+}[/KOD] cu n = 8?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare va returna funcția [KOD]int mystery(int n) {
+    if (n <= 1) return n;
+    return mystery(n - 1) + mystery(n - 2);
+}[/KOD] la apelul mystery(6)?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce va returna funcția [KOD]int g(int n) {
+    if (n == 0) return 1;
+    return 2 * g(n - 1);
+}[/KOD] pentru g(4)?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce se va afișa după apelul funcției [KOD]void h(int n) {
+    if (n > 0) {
+        h(n - 1);
+        printf("%d ", n);
+    }
+}[/KOD] cu n = 3?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce valoare va returna funcția [KOD]int max(int n) {
+    if (n < 10) return n;
+    int m = max(n / 10);
+    return (n % 10 > m) ? n % 10 : m;
+}[/KOD] pentru max(7583)?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va returna funcția [KOD]int factorial(int n) { if (n == 0) return 1; else return n * factorial(n - 1); }[/KOD] când este apelată cu argumentul 5?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va returna apelul [KOD]sumDigits(123)[/KOD] pentru funcția recursivă: [KOD]int sumDigits(int n) { if (n == 0) return 0; else return n % 10 + sumDigits(n / 10); }[/KOD]?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care va fi rezultatul apelului [KOD]fibo(6)[/KOD] pentru următoarea funcție: [KOD]int fibo(int n) { if (n <= 1) return n; else return fibo(n - 1) + fibo(n - 2); }[/KOD]?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce va returna apelul funcției [KOD]power(2, 3)[/KOD] pentru funcția: [KOD]int power(int base, int exp) { if (exp == 0) return 1; else return base * power(base, exp - 1); }[/KOD]?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce valoare va returna funcția apelată ca [KOD]count(12345)[/KOD] pentru funcția: [KOD]int count(int n) { if (n == 0) return 0; else return 1 + count(n / 10); }[/KOD]?
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este valoarea returnată de funcția [KOD]int compute(int n) { if (n == 0) return 2; else return 2 * compute(n - 1); }[/KOD] când este apelată cu argumentul 3?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce va returna funcția [KOD]int mystery(int a, int b) { if (b == 0) return a; else return mystery(b, a % b); }[/KOD] când este apelată cu argumentele 48 și 18?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care va fi rezultatul apelului [KOD]countZeros(10020)[/KOD] pentru funcția recursivă: [KOD]int countZeros(int n) { if (n == 0) return 0; if (n % 10 == 0) return 1 + countZeros(n / 10); else return countZeros(n / 10); }[/KOD]?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce valoare va returna funcția [KOD]int sumEvenDigits(int n) { if (n == 0) return 0; int digit = n % 10; if (digit % 2 == 0) return digit + sumEvenDigits(n / 10); else return sumEvenDigits(n / 10); }[/KOD] când este apelată cu argumentul 2468?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce va afișa apelul funcției [KOD]void printEven(int n) { if (n > 0) { printEven(n - 2); printf("%d ", n); } }[/KOD] când este apelată cu argumentul 10?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va returna apelul funcției [KOD]productOfElements(arr, 5)[/KOD] pentru următoarea funcție: [KOD]int productOfElements(int arr[], int n) { if (n == 0) return 1; else return arr[n - 1] * productOfElements(arr, n - 1); }[/KOD] având în vedere că [KOD]int arr[] = {2, 3, 4, 5, 6};[/KOD]?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce valoare va returna funcția [KOD]sumEvenDigits(2468)[/KOD] pentru funcția: [KOD]int sumEvenDigits(int n) { if (n == 0) return 0; if ((n % 10) % 2 == 0) return n % 10 + sumEvenDigits(n / 10); else return sumEvenDigits(n / 10); }[/KOD]?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Ce va afișa apelul funcției [KOD]reversePrint(123)[/KOD] pentru funcția: [KOD]void reversePrint(int n) { if (n == 0) return; printf("%d", n % 10); reversePrint(n / 10); }[/KOD]?
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[HARD] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va returna funcția [KOD]int factorial(int n) {[NL]if (n == 0) return 1;[NL]else return n * factorial(n - 1);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va returna funcția [KOD]int fibonacci(int n) {[NL]if (n <= 1) return n;[NL]else return fibonacci(n - 1) + fibonacci(n - 2);[NL]}[/KOD] când este apelată cu argumentul 6?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va returna funcția [KOD]int power(int base, int exp) {[NL]if (exp == 0) return 1;[NL]else return base * power(base, exp - 1);[NL]}[/KOD] când este apelată cu argumentele 2 și 3?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce va returna funcția [KOD]int sumOfDigits(int n) {[NL]if (n == 0) return 0;[NL]else return n % 10 + sumOfDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul 1234?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce valoare va returna funcția [KOD]int gcd(int a, int b) {[NL]if (b == 0) return a;[NL]else return gcd(b, a % b);[NL]}[/KOD] când este apelată cu argumentele 48 și 18?
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va returna apelul funcției [KOD]findMax(arr, 5)[/KOD] pentru următoarea funcție: [KOD]int findMax(int arr[], int n) {[NL]if (n == 1) return arr[0];[NL]int max = findMax(arr, n - 1);[NL]return (arr[n - 1] > max) ? arr[n - 1] : max;[NL]}[/KOD] având în vedere că [KOD]int arr[] = {7, 2, 8, 3, 5};[/KOD]?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce va afișa apelul funcției [KOD]printStars(3)[/KOD] pentru următoarea funcție: [KOD]void printStars(int n) {[NL]if (n == 0) return;[NL]printStars(n - 1);[NL]for (int i = 0; i < n; i++) printf("*");[NL]printf("\n");[NL]}[/KOD]?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va returna funcția [KOD]int countOccurrences(int arr[], int n, int x) {[NL]if (n == 0) return 0;[NL]return (arr[n - 1] == x) + countOccurrences(arr, n - 1, x);[NL]}[/KOD] când este apelată cu argumentele [KOD]arr = {1, 2, 3, 2, 4}, n = 5, x = 2[/KOD]?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce va returna apelul funcției [KOD]sumArray(arr, 4)[/KOD] pentru următoarea funcție: [KOD]int sumArray(int arr[], int n) {[NL]if (n == 0) return 0;[NL]return arr[n - 1] + sumArray(arr, n - 1);[NL]}[/KOD] având în vedere că [KOD]int arr[] = {1, 3, 5, 7};[/KOD]?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce valoare va returna apelul funcției [KOD]gcd(48, 18)[/KOD] pentru următoarea funcție: [KOD]int gcd(int a, int b) {[NL]if (b == 0) return a;[NL]return gcd(b, a % b);[NL]}[/KOD]?
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va returna funcția [KOD]int mystery(int n) {[NL]if (n <= 1) return n;[NL]else return mystery(n - 1) + mystery(n - 2) + 1;[NL]}[/KOD] când este apelată cu argumentul 4?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce va afișa apelul funcției [KOD]void printPattern(int n) {[NL]if (n == 0) return;[NL]printPattern(n - 1);[NL]for (int i = 0; i < n; i++) printf("%d ", n);[NL]printf("\n");[NL]}[/KOD] cu argumentul 3?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce va returna funcția [KOD]int sumEven(int n) {[NL]if (n <= 0) return 0;[NL]if (n % 2 == 0) return n + sumEven(n - 2);[NL]else return sumEven(n - 1);[NL]}[/KOD] când este apelată cu argumentul 6?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce va afișa apelul funcției [KOD]void printReverse(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]printReverse(n - 1);[NL]}[/KOD] cu argumentul 3?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce valoare va returna funcția [KOD]int doubleFactorial(int n) {[NL]if (n <= 0) return 1;[NL]return n * doubleFactorial(n - 2);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Cevaloriseafiseazadupaexecutareasecventeidepro- F. [0 1 2 9 10 25 26 49 50 80]
+gramCdemaijos? 7. (3p.) Cevaloaresevareturnapentruapelulf(16)dacase
+int main() { considerafunctiarecursivadefinitaastfel:
+1
+int v[] = {1,2,0,4,2,0,2,5}; int f(int x)
+2 1
+for(int i=0;i<8;i++){ {
+3 2
+v[i]^=(v[i]>>1); putchar('-');
+4 3
+printf("%d ",v[i]); if(x>12)
+5 4
+1
+return f(f(x-3))+5; merotate de la 1 la 10, reprezentat prin matricea de adiacenta
+5
+else demaijos.
+6
+return x;
+7  
+} 0 1 1 0 1 0 0 0 0 0
+8
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] ing. RainerRETZLER
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va returna apelul funcției [KOD]fibonacci(6)[/KOD] pentru următoarea funcție: [KOD]int fibonacci(int n) {[NL]if (n <= 0) return 0;[NL]if (n == 1) return 1;[NL]return fibonacci(n - 1) + fibonacci(n - 2);[NL]}[/KOD]?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int power(int base, int exp) {[NL]if (exp == 0) return 1;[NL]return base * power(base, exp - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]power(2, 3)[/KOD]?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]printNumbers(3)[/KOD] pentru următoarea funcție: [KOD]void printNumbers(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]printNumbers(n - 1);[NL]printf("%d ", n);[NL]}[/KOD]?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int factorial(int n) {[NL]if (n <= 1) return 1;[NL]return n * factorial(n - 1);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int sumDigits(int n) {[NL]if (n == 0) return 0;[NL]return n % 10 + sumDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul 1234?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int findMin(int arr[], int n) {[NL]if (n == 1) return arr[0];[NL]int min = findMin(arr, n - 1);[NL]return (arr[n - 1] < min) ? arr[n - 1] : min;[NL]}[/KOD] când este apelată cu [KOD]int arr[] = {4, 2, 8, 6, 3};[/KOD] și [KOD]n = 5[/KOD]?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int compute(int n) {[NL]if (n <= 1) return 1;[NL]if (n % 2 == 0) return compute(n / 2) + 1;[NL]else return compute(3 * n + 1);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void display(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]display(n / 2);[NL]}[/KOD] cu argumentul 9?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int sumSquares(int n) {[NL]if (n <= 0) return 0;[NL]return n * n + sumSquares(n - 1);[NL]}[/KOD] când este apelată cu argumentul 3?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printDigits(int n) {[NL]if (n == 0) return;[NL]printDigits(n / 10);[NL]printf("%d ", n % 10);[NL]}[/KOD] cu argumentul 321?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int mystery(int a, int b) {[NL]if (b == 0) return a;[NL]return mystery(b, a % b);[NL]}[/KOD] când este apelată cu argumentele 48 și 18?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printSeries(int n) {[NL]if (n == 0) return;[NL]printSeries(n - 1);[NL]printf("%d ", n);[NL]printSeries(n - 1);[NL]}[/KOD] cu argumentul 2?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int gcd(int a, int b) {[NL]if (b == 0) return a;[NL]return gcd(b, a % b);[NL]}[/KOD] când este apelată cu argumentele [KOD]gcd(48, 18)[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int mysterious(int n) {[NL]if (n < 10) return n;[NL]return mysterious(n / 10 + n % 10);[NL]}[/KOD] când este apelată cu argumentul [KOD]mysterious(987)[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printPattern(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]printPattern(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]printPattern(2)[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int sumArray(int arr[], int n) {[NL]if (n == 0) return 0;[NL]return arr[n - 1] + sumArray(arr, n - 1);[NL]}[/KOD] când este apelată cu [KOD]int arr[] = {1, 2, 3, 4, 5};[/KOD] și [KOD]n = 5[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int countDigits(int n) {[NL]if (n == 0) return 0;[NL]return 1 + countDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul [KOD]countDigits(1000)[/KOD]?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int multiply(int a, int b) {[NL]if (b == 0) return 0;[NL]else if (b > 0) return a + multiply(a, b - 1);[NL]else return -multiply(a, -b);[NL]}[/KOD] când este apelată cu argumentele [KOD]multiply(3, -4)[/KOD]?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int compute(int n) {[NL]if (n <= 1) return n;[NL]return n + compute(n - 2);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printPattern(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]printPattern(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul 3?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int product(int a, int b) {[NL]if (b == 0) return 0;[NL]return a + product(a, b - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]product(4, 3)[/KOD]?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int sumEven(int n) {[NL]if (n <= 0) return 0;[NL]if (n % 2 == 0) return n + sumEven(n - 1);[NL]else return sumEven(n - 1);[NL]}[/KOD] când este apelată cu argumentul 4?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void reversePrint(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]reversePrint(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul 2?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int nestedRecursion(int n) {[NL]if (n > 100) return n - 10;[NL]return nestedRecursion(nestedRecursion(n + 11));[NL]}[/KOD] când este apelată cu argumentul 95?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int factorial(int n) {[NL]if (n == 0) return 1;[NL]return n * factorial(n - 1);[NL]}[/KOD] când este apelată cu argumentul 5?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int fibonacci(int n) {[NL]if (n <= 1) return n;[NL]return fibonacci(n - 1) + fibonacci(n - 2);[NL]}[/KOD] când este apelată cu argumentul 6?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printReverse(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n % 10);[NL]printReverse(n / 10);[NL]}[/KOD] cu argumentul 3210?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int power(int base, int exp) {[NL]if (exp == 0) return 1;[NL]return base * power(base, exp - 1);[NL]}[/KOD] când este apelată cu argumentele 2 și 4?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int sumOfDigits(int n) {[NL]if (n == 0) return 0;[NL]return n % 10 + sumOfDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul 2048?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int maxElement(int arr[], int n) {[NL]if (n == 1) return arr[0];[NL]int max = maxElement(arr, n - 1);[NL]return (arr[n - 1] > max) ? arr[n - 1] : max;[NL]}[/KOD] când este apelată cu [KOD]int arr[] = {7, 2, 10, 5};[/KOD] și [KOD]n = 4[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int power(int x, int n) {[NL]if (n == 0) return 1;[NL]if (n % 2 == 0) return power(x, n / 2) * power(x, n / 2);[NL]return x * power(x, n - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]power(2, 3)[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int fibonacci(int n) {[NL]if (n <= 1) return n;[NL]return fibonacci(n - 1) + fibonacci(n - 2);[NL]}[/KOD] când este apelată cu argumentul [KOD]fibonacci(5)[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printReverse(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]printReverse(n - 1);[NL]}[/KOD] cu argumentul [KOD]printReverse(3)[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int maxElement(int arr[], int n) {[NL]if (n == 1) return arr[0];[NL]int max = maxElement(arr, n - 1);[NL]return (arr[n - 1] > max) ? arr[n - 1] : max;[NL]}[/KOD] când este apelată cu [KOD]int arr[] = {3, 1, 4, 1, 5};[/KOD] și [KOD]n = 5[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void drawStars(int n) {[NL]if (n == 0) return;[NL]drawStars(n - 1);[NL]for (int i = 0; i < n; i++) printf("*");[NL]printf("\n");[NL]}[/KOD] cu argumentul [KOD]drawStars(3)[/KOD]?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int recursiveSum(int n) {[NL]if (n <= 0) return 0;[NL]return n + recursiveSum(n - 2);[NL]}[/KOD] când este apelată cu argumentul [KOD]recursiveSum(6)[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int weirdSum(int n) {[NL]if (n <= 0) return 0;[NL]return n + weirdSum(n - 2);[NL]}[/KOD] când este apelată cu argumentul 8?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void mysteryPrint(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]mysteryPrint(n / 2);[NL]}[/KOD] cu argumentul 10?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int recursiveMultiply(int a, int b) {[NL]if (b == 0) return 0;[NL]if (b > 0) return a + recursiveMultiply(a, b - 1);[NL]else return -recursiveMultiply(a, -b);[NL]}[/KOD] când este apelată cu argumentele [KOD]recursiveMultiply(5, -3)[/KOD]?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int countDownSum(int n) {[NL]if (n <= 0) return 0;[NL]return n + countDownSum(n - 1);[NL]}[/KOD] când este apelată cu argumentul 4?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int exponentialGrowth(int n) {[NL]if (n == 0) return 1;[NL]return 2 * exponentialGrowth(n - 1);[NL]}[/KOD] când este apelată cu argumentul 3?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void zigzagPrint(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]zigzagPrint(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul 2?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int gcd(int a, int b) {[NL]if (b == 0) return a;[NL]return gcd(b, a % b);[NL]}[/KOD] când este apelată cu argumentele [KOD]gcd(48, 18)[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printPattern(int n) {[NL]if (n <= 0) return;[NL]printf("%d ", n);[NL]printPattern(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]printPattern(2)[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int sum(int arr[], int n) {[NL]if (n <= 0) return 0;[NL]return arr[n-1] + sum(arr, n-1);[NL]}[/KOD] când este apelată cu [KOD]int arr[] = {2, 4, 6, 8};[/KOD] și [KOD]n = 4[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int multiply(int a, int b) {[NL]if (b == 0) return 0;[NL]if (b > 0) return a + multiply(a, b - 1);[NL]return -multiply(a, -b);[NL]}[/KOD] când este apelată cu argumentele [KOD]multiply(3, -4)[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int countDigits(int n) {[NL]if (n == 0) return 0;[NL]return 1 + countDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul [KOD]countDigits(12345)[/KOD]?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void pattern(int n) {[NL]if (n == 0) return;[NL]pattern(n / 2);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]pattern(8)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int computeFactorial(int n) {[NL]if (n <= 1) return 1;[NL]return n * computeFactorial(n - 1);[NL]}[/KOD] când este apelată cu argumentul [KOD]computeFactorial(5)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int sumOddNumbers(int n) {[NL]if (n <= 0) return 0;[NL]if (n % 2 == 1) return n + sumOddNumbers(n - 2);[NL]else return sumOddNumbers(n - 1);[NL]}[/KOD] când este apelată cu argumentul [KOD]sumOddNumbers(7)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printIncreasing(int n) {[NL]if (n == 0) return;[NL]printIncreasing(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]printIncreasing(4)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int countDigits(int n) {[NL]if (n == 0) return 0;[NL]return 1 + countDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul [KOD]countDigits(12345)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int sumEvenNumbers(int n) {[NL]if (n <= 0) return 0;[NL]if (n % 2 == 0) return n + sumEvenNumbers(n - 2);[NL]else return sumEvenNumbers(n - 1);[NL]}[/KOD] când este apelată cu argumentul [KOD]sumEvenNumbers(8)[/KOD]?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int sumOfSquares(int n) {[NL]if (n <= 0) return 0;[NL]return n * n + sumOfSquares(n - 1);[NL]}[/KOD] când este apelată cu argumentul [KOD]sumOfSquares(3)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int power(int base, int exp) {[NL]if (exp == 0) return 1;[NL]return base * power(base, exp - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]power(2, 4)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void reversePrint(int n) {[NL]if (n == 0) return;[NL]printf("%d ", n);[NL]reversePrint(n - 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]reversePrint(3)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va returna funcția [KOD]int fibonacci(int n) {[NL]if (n <= 1) return n;[NL]return fibonacci(n - 1) + fibonacci(n - 2);[NL]}[/KOD] când este apelată cu argumentul [KOD]fibonacci(5)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printEven(int n) {[NL]if (n <= 0) return;[NL]if (n % 2 == 0) printf("%d ", n);[NL]printEven(n - 1);[NL]}[/KOD] cu argumentul [KOD]printEven(4)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce valoare va returna funcția [KOD]int sumOfDigits(int n) {[NL]if (n == 0) return 0;[NL]return n % 10 + sumOfDigits(n / 10);[NL]}[/KOD] când este apelată cu argumentul [KOD]sumOfDigits(1234)[/KOD]?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Ce va afișa apelul funcției [KOD]void printOdds(int n) {[NL]if (n == 0) return;[NL]printOdds(n - 1);[NL]if (n % 2 != 0) printf("%d ", n);[NL]}[/KOD] cu argumentul [KOD]printOdds(5)[/KOD]?
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va returna funcția [KOD]int complexRecursion(int n, int a) {[NL]if (n <= 0) return a;[NL]return complexRecursion(n - 1, a + 2) + complexRecursion(n - 2, a + 3);[NL]}[/KOD] când este apelată cu argumentele [KOD]complexRecursion(3, 1)[/KOD]?
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa apelul funcției [KOD]void trickyPattern(int n, int m) {[NL]if (n == 0 || m == 0) return;[NL]printf("%d ", n);[NL]trickyPattern(n - 1, m - 1);[NL]printf("%d ", m);[NL]trickyPattern(n - 1, m - 2);[NL]}[/KOD] cu argumentele [KOD]trickyPattern(3, 3)[/KOD]?
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce valoare va returna funcția [KOD]int recursiveSumProduct(int n, int m) {[NL]if (n <= 0 || m <= 0) return 1;[NL]if (n % 2 == 0) return n * recursiveSumProduct(n - 1, m - 1);[NL]else return n + recursiveSumProduct(n - 1, m - 2);[NL]}[/KOD] când este apelată cu argumentele [KOD]recursiveSumProduct(4, 3)[/KOD]?
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Ce se v-a afișa după executarea d. 4
+următoarei secvențe de cod? e. 5
+f. 6
+int mystery(int n) { 10. Care este valoarea variabilei k, după
+if (n == 0) return 1; execuția următoarei secvențe de cod C?
+return (n & 1) * 2 + mystery(n >> 1);
+} int n=10, k=0;
+for ( int i=0 ; i < n ; i++ ) {
+int main() { for ( int j=i+1 ; j < n ; j++ ) {
+printf("%d\n", mystery(6)); if( k % 2 == 0 )
+return 0; k+=3;
+} else
+k-=1;
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră funcția de mai jos. Ce se
+int v[] = { 1 , 2 , 3 , 4 , 5 , 6 }; afișează la apelul f(12345, 0)?
+do {
+for( int i = 1 ; i <= 5 ; i++ ) { void f( long n, int i ) {
+v[i] = 2 + v[i-1]; if ( i < n % 10) {
+} cout << n % 10;
+v[0] = v[5]; f( n / 10, i + 1 );
+} while ( v[5] < 23 ); }
+}
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră funcția C de mai jos. Ce se 14. Ce se v-a afișa după executarea
+afișează pentru apelul f(26)? următoarei secvențe de cod?
+void f ( int x ) { int foo(int n) {
+if( x > 0 ) if (n == 0) return 0;
+if( x % 4 == 0 ) { return (n & (-n)) + foo(n - (n & (-n)));
+cout << 'x'; }
+f( x - 1 );
+} int main() {
+else { printf("%d\n", foo(12));
+f( x / 3 ); return 0;
+cout << 'y'; }
+}
+} a. 2
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră subprogramul C definit C?
+mai jos. Ce se va afișa în urma apelului
+f(12345)? int num = 2025, r = 0, x = num;
+while (x != 0) {
+void f ( int x ) { int y = x % 10;
+cout << ’*’; r = r + y ⁎ y ⁎ y;
+if( x > 0 ) { x = x / 10;
+cout << x; }
+f( x / 100 ); a. 134
+cout << ’*’; b. 123
+} c. 140
+} d. 141
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Ce se v-a afișa după executarea d. 4
+următoarei secvențe de cod? e. 5
+f. 6
+int mystery(int n) { 10. Care este valoarea variabilei k, după
+if (n == 0) return 1; execuția următoarei secvențe de cod C?
+return (n & 1) * 2 + mystery(n >> 1);
+} int n=10, k=0;
+for ( int i=0 ; i < n ; i++ ) {
+int main() { for ( int j=i+1 ; j < n ; j++ ) {
+printf("%d\n", mystery(6)); if( k % 2 == 0 )
+return 0; k+=3;
+} else
+k-=1;
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră funcția de mai jos. Ce se
+int v[] = { 1 , 2 , 3 , 4 , 5 , 6 }; afișează la apelul f(12345, 0)?
+do {
+for( int i = 1 ; i <= 5 ; i++ ) { void f( long n, int i ) {
+v[i] = 2 + v[i-1]; if ( i < n % 10) {
+} cout << n % 10;
+v[0] = v[5]; f( n / 10, i + 1 );
+} while ( v[5] < 23 ); }
+}
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră funcția C de mai jos. Ce se 14. Ce se v-a afișa după executarea
+afișează pentru apelul f(26)? următoarei secvențe de cod?
+void f ( int x ) { int foo(int n) {
+if( x > 0 ) if (n == 0) return 0;
+if( x % 4 == 0 ) { return (n & (-n)) + foo(n - (n & (-n)));
+cout << 'x'; }
+f( x - 1 );
+} int main() {
+else { printf("%d\n", foo(12));
+f( x / 3 ); return 0;
+cout << 'y'; }
+}
+} a. 2
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră subprogramul C definit C?
+mai jos. Ce se va afișa în urma apelului
+f(12345)? int num = 2025, r = 0, x = num;
+while (x != 0) {
+void f ( int x ) { int y = x % 10;
+cout << ’*’; r = r + y ⁎ y ⁎ y;
+if( x > 0 ) { x = x / 10;
+cout << x; }
+f( x / 100 ); a. 134
+cout << ’*’; b. 123
+} c. 140
+} d. 141
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va afișa apelul funcției [KOD]void complexPrint(int n, int m) {[NL]if (n <= 0 && m <= 0) return;[NL]if (n > 0) printf("%d ", n);[NL]if (m > 0) printf("%d ", m);[NL]complexPrint(n - 2, m - 1);[NL]printf("%d ", n + m);[NL]}[/KOD] cu argumentele [KOD]complexPrint(3, 2)[/KOD]?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce valoare va returna funcția [KOD]int trickyFunction(int n, int k) {[NL]if (n == 0) return 1;[NL]if (k == 0) return n;[NL]return trickyFunction(n - 1, k) + trickyFunction(n, k - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]trickyFunction(3, 2)[/KOD]?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va returna funcția [KOD]int complexCalc(int n, int* arr) {[NL]if (n <= 0) return 0;[NL]if (arr[n-1] % 2 == 0) return arr[n-1] + complexCalc(n-2, arr);[NL]else return arr[n-1] - complexCalc(n-1, arr);[NL]}[/KOD] pentru vectorul [KOD]int arr[] = {1, 2, 3, 4, 5};[/KOD] și apelul [KOD]complexCalc(5, arr)[/KOD]?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce va afișa funcția [KOD]void recursiveArrayPrint(int arr[], int n, int index) {[NL]if (index >= n) return;[NL]recursiveArrayPrint(arr, n, index + 2);[NL]printf("%d ", arr[index]);[NL]if (index + 1 < n) printf("%d ", arr[index + 1]);[NL]}[/KOD] când este apelată cu vectorul [KOD]int arr[] = {10, 20, 30, 40, 50};[/KOD] și apelul [KOD]recursiveArrayPrint(arr, 5, 0)[/KOD]?
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Catevaloriimpareseafiseazacaurmareaexecutarii E. 1
+secventeideprogramC,demaijos F. 2025
+void f(int x){ 6. (3p.) Cevalorivacontinetabloulvdupaexecutareasecven-
+1
+if(x){ teidemaijos?
+2
+x=(x>>1)/10; int v[10]={0};
+3 1
+printf("%d ",x); for (int i=1; i<10; i++){
+4 2
+f(x); v[i]=i;
+5 3
+6
+}
+4
+if (i%2){
+} v[i]=i⁎i;
+7 5
+int main(){ }
+8 6
+f(12042025); else{
+9 7
+return 0; v[i]=v[i-1]+1;
+10 8
+} }
+11 9
+}
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] S.L.dr. ing. StelianNICOLA
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Ceseafiseazacaurmareaapeluluif(7)pentrufunctia  0 0 0 0 0 0 0 0 0 1  
+definitamaijos? 0 0 0 0 0 0 0 0 1 0
+int f(int n){ Care dintre listele ordonate de mai jos reprezinta ordinea viz-
+1
+if (n<=5) { itariinodurilorgrafuluilaaplicareaagloritmuluideparcugerein
+2
+printf("%d/",n); latime,cuplecaredinnodul3? Nodurileadiacenteunuianumit
+3
+return n; nodsevorvizitainordinecrescatoareavaloriiindicilor.
+4
+} A. [3,1,2,5,4,7,6,8]
+5
+else{ B. [3,2,7,1,4,5,6,8,9,10]
+6
+printf("%d", n); C. [3,2,1,5,7,6,8,9,10]
+7
+8 int b=f(f(n-1)); D. [3,2,1,5,7,6,8]
+9 printf("%d", n); E. [3,1,2,5,4,7,6,8,9,10]
+10 return b; F. [9,10,4,2,7,1,3,5,6,8]
+}
+11 12. (3p.) Seconsideraarborelebinar,descrisprinvectorulde
+}
+12 tati [5, 6, 6, 5, 7, 8, 0, 7, 8] (elementele fiind index-
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Ce valoare se va returna ca urmare a apelului
+f(20252025, 0)considerandfunctiaCdemaijos? B. 1
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va returna funcția [KOD]int recursiveDiff(int n, int m) {[NL]if (n == 0) return m;[NL]if (m == 0) return n;[NL]return recursiveDiff(n - 1, m) - recursiveDiff(n, m - 1);[NL]}[/KOD] când este apelată cu argumentele [KOD]recursiveDiff(3, 2)[/KOD]?
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa apelul funcției [KOD]void printSequence(int n) {[NL]if (n <= 0) return;[NL]printSequence(n - 2);[NL]printf("%d ", n);[NL]printSequence(n - 3);[NL]}[/KOD] cu argumentul [KOD]printSequence(4)[/KOD]?
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va returna funcția [KOD]int sumOddLevels(int n) {[NL]if (n <= 0) return 0;[NL]if (n % 2 == 0) return sumOddLevels(n - 1);[NL]return n + sumOddLevels(n - 2);[NL]}[/KOD] când este apelată cu argumentul [KOD]sumOddLevels(5)[/KOD]?
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce va afișa apelul funcției [KOD]void printInterleaved(int n, int step) {[NL]if (n <= 0) return;[NL]printf("%d ", n);[NL]printInterleaved(n - step, step + 1);[NL]printf("%d ", n);[NL]}[/KOD] cu argumentele [KOD]printInterleaved(5, 1)[/KOD]?

@@ -1,0 +1,267 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care este complexitatea de timp a algoritmului de căutare liniară în cel mai nefavorabil caz într-un vector nesortat de n elemente?
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care va fi rezultatul funcției de căutare binară aplicată pe vectorul sortat [2, 4, 6, 8, 10, 12, 14] pentru a găsi elementul 10?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este valoarea returnată de funcția de mai jos dacă se apelează cu argumentele '7' și '4'? 
+[KOD]
+#include <stdio.h>
+
+int cautare(int a, int b) {
+    if (a == b)
+        return a;
+    if (a > b)
+        return cautare(a - b, b);
+    return cautare(a, b - a);
+}
+
+int main() {
+    printf("%d", cautare(7, 4));
+    return 0;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care dintre următoarele afirmații este corectă în contextul utilizării funcției de căutare liniară într-un vector nesortat în C?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Având în vedere funcția de căutare binară implementată mai jos, ce valoare va returna aceasta atunci când este apelată cu vectorul sortat [3, 5, 7, 9, 11, 13, 15] și ținta 8?
+[KOD]
+int binarySearch(int arr[], int left, int right, int x) {
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+        if (arr[mid] == x)
+            return mid;
+        if (arr[mid] < x)
+            left = mid + 1;
+        else
+            right = mid - 1;
+    }
+    return -1;
+}
+[/KOD]
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Având în vedere funcția de căutare liniară implementată mai jos, ce valoare va returna aceasta atunci când este apelată cu vectorul [5, 3, 8, 6, 2] și ținta 6?[KOD]int cautareLiniara(int v[], int n, int x) {[NL][IND]int i;[NL][IND]for (i = 0; i < n; i++) {[NL][IND][IND]if (v[i] == x) {[NL][IND][IND][IND]return i;[NL][IND][IND]}[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Având un vector sortat crescător [1, 3, 5, 7, 9, 11, 13, 15, 17], ce index va returna funcția de căutare binară implementată mai jos dacă este apelată cu ținta 7?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Având în vedere funcția de căutare binară implementată mai jos, ce valoare va returna aceasta atunci când este apelată cu vectorul sortat [2, 4, 6, 8, 10, 12, 14] și ținta 5?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Având în vedere vectorul sortat crescător [3, 6, 8, 12, 14, 18, 20, 25, 30], ce index va returna funcția de căutare binară implementată mai jos dacă este apelată cu ținta 15?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Având un vector sortat crescător [3, 5, 7, 9, 11, 13, 15, 17, 19], ce index va returna funcția de căutare binară implementată mai jos dacă este apelată cu ținta 14?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Ce va returna funcția de căutare binară implementată mai jos dacă este apelată cu vectorul sortat [2, 4, 6, 8, 10, 12, 14, 16] și ținta 15?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Ce se întâmplă dacă se aplică un algoritm de căutare binară pe un vector nesortat?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Considerând un algoritm de căutare liniară care parcurge un vector de n elemente, care este complexitatea de timp în cel mai rău caz?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Având în vedere funcția de căutare binară implementată mai jos, ce index va returna aceasta atunci când este apelată cu vectorul sortat [1, 2, 4, 6, 7, 9, 11, 13] și ținta 5?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Considerați funcția de căutare binară implementată mai jos. Care va fi ultimul interval de căutare (stânga, dreapta) înainte de a returna rezultatul pentru vectorul sortat [2, 4, 6, 8, 10, 12, 14] și ținta 11?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Având în vedere funcția de căutare binară implementată mai jos, care este complexitatea sa temporală în cel mai rău caz pentru un vector de dimensiune n?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Având în vedere următorul cod care implementează o căutare binară, ce valoare va returna funcția când este apelată cu vectorul sortat [1, 2, 3, 4, 5, 6, 7, 8, 9] și ținta 10?[KOD]int cautareBinara(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Având în vedere funcția de căutare liniară implementată mai jos, ce valoare va returna aceasta atunci când este apelată cu vectorul [7, 4, 9, 1, 5, 2] și ținta 10?[KOD]int cautareLiniara(int v[], int n, int x) {[NL][IND]int i;[NL][IND]for (i = 0; i < n; i++) {[NL][IND][IND]if (v[i] == x) {[NL][IND][IND][IND]return i;[NL][IND][IND]}[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Având în vedere funcția de căutare binară recursivă implementată mai jos, ce valoare va returna aceasta atunci când este apelată cu vectorul sortat [2, 4, 6, 8, 10] și ținta 6?[KOD]int cautareBinaraRecursiva(int v[], int stanga, int dreapta, int x) {[NL][IND]if (dreapta >= stanga) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] > x)[NL][IND][IND][IND]return cautareBinaraRecursiva(v, stanga, mijloc - 1, x);[NL][IND][IND]return cautareBinaraRecursiva(v, mijloc + 1, dreapta, x);[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Funcția este apelată astfel: [KOD]int index = cautareBinaraRecursiva(v, 0, 4, 6);[/KOD]Alege varianta corectă.
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[EASY] Pentru algoritmul de căutare binară
+într-un vector unidimensional de n
+elemente se cunoaște un algoritm
+optim de rezolvare, având
+complexitatea de timp:
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[EASY] Pentru algoritmul de căutare binară
+într-un vector unidimensional de n
+elemente se cunoaște un algoritm
+optim de rezolvare, având
+complexitatea de timp:
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Având în vedere următoarea funcție, ce valoare va returna aceasta când este apelată cu vectorul [5, 3, 8, 6, 2, 7, 4] și ținta 7?[KOD]int cautareRecursiva(int v[], int stanga, int dreapta, int x) {[NL][IND]if (dreapta < stanga) [NL][IND][IND]return -1;[NL][IND]int mijloc = (stanga + dreapta) / 2;[NL][IND]if (v[mijloc] == x) [NL][IND][IND]return mijloc;[NL][IND]if (v[mijloc] > x) [NL][IND][IND]return cautareRecursiva(v, stanga, mijloc - 1, x);[NL][IND]else [NL][IND][IND]return cautareRecursiva(v, mijloc + 1, dreapta, x);[NL]}[/KOD]Alege varianta.
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Care este complexitatea în timp a funcției următoare, atunci când se apelează cu un vector de dimensiune n și ținta este absentă?[KOD]int cautareFibonacci(int v[], int n, int x) {[NL][IND]int fibM2 = 0;[NL][IND]int fibM1 = 1;[NL][IND]int fibM = fibM2 + fibM1;[NL][IND]while (fibM < n) {[NL][IND][IND]fibM2 = fibM1;[NL][IND][IND]fibM1 = fibM;[NL][IND][IND]fibM = fibM2 + fibM1;[NL][IND]}[NL][IND]int offset = -1;[NL][IND]while (fibM > 1) {[NL][IND][IND]int i = min(offset + fibM2, n - 1);[NL][IND][IND]if (v[i] < x) {[NL][IND][IND][IND]fibM = fibM1;[NL][IND][IND][IND]fibM1 = fibM2;[NL][IND][IND][IND]fibM2 = fibM - fibM1;[NL][IND][IND][IND]offset = i;[NL][IND][IND]} else if (v[i] > x) {[NL][IND][IND][IND]fibM = fibM2;[NL][IND][IND][IND]fibM1 = fibM1 - fibM2;[NL][IND][IND][IND]fibM2 = fibM - fibM1;[NL][IND][IND]} else [NL][IND][IND][IND]return i;[NL][IND]}[NL][IND]if (fibM1 && v[offset + 1] == x) [NL][IND][IND]return offset + 1;[NL][IND]return -1;[NL]}[/KOD]Alege varianta.
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va returna funcția de căutare implementată mai jos când este apelată cu vectorul [1, 3, 5, 7, 9, 11] și ținta 8?[KOD]int cautareCombinata(int v[], int n, int x) {[NL][IND]int stanga = 0, dreapta = n - 1;[NL][IND]while (stanga <= dreapta) {[NL][IND][IND]int mijloc = stanga + (dreapta - stanga) / 2;[NL][IND][IND]if (v[mijloc] == x)[NL][IND][IND][IND]return mijloc;[NL][IND][IND]if (v[mijloc] < x)[NL][IND][IND][IND]stanga = mijloc + 1;[NL][IND][IND]else[NL][IND][IND][IND]dreapta = mijloc - 1;[NL][IND]}[NL][IND]for (int i = stanga; i <= dreapta; i++) {[NL][IND][IND]if (v[i] == x)[NL][IND][IND][IND]return i;[NL][IND]}[NL][IND]return -1;[NL]}[/KOD]Alege varianta corectă.

@@ -1,0 +1,18 @@
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Subprogramul suma este definit mai 23. Câte noduri are un arbore cu rădăcină
+jos. Ce se afișează pentru suma(5, 4)? în care numărul de muchii este egal cu
+numărul de muchii ale unui graf
+int suma (int a,int b){ neorientat complet cu n noduri?
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Subprogramul suma este definit mai 23. Câte noduri are un arbore cu rădăcină
+jos. Ce se afișează pentru suma(5, 4)? în care numărul de muchii este egal cu
+numărul de muchii ale unui graf
+int suma (int a,int b){ neorientat complet cu n noduri?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Considerați următorul cod care lucrează cu arbori binari de căutare și care încearcă să calculeze suma tuturor valorilor nodurilor din arbore:[KOD]typedef struct Nod {[NL][IND]int valoare;[NL][IND]struct Nod *stanga, *dreapta;[NL]} Nod;[NL][NL]int suma(Nod *r) {[NL][IND]if (r == NULL) {[NL][IND][IND]return 0;[NL][IND]}[NL][IND]int suma_stanga = suma(r->stanga);[NL][IND]int suma_dreapta = suma(r->dreapta);[NL][IND]return r->valoare + suma_stanga + suma_dreapta;[NL]}[/KOD]Ce problemă majoră poate apărea în codul de mai sus în contextul unei stive mici?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Considerați un arbore binar neechilibrat unde fiecare nod are un singur copil stâng, și o funcție care încearcă să determine adâncimea maximă a arborelui:[KOD]int adancime_maxima(Nod *r) {[NL][IND]if (r == NULL) {[NL][IND][IND]return 0;[NL][IND]}[NL][IND]int adancime_stanga = adancime_maxima(r->stanga);[NL][IND]int adancime_dreapta = adancime_maxima(r->dreapta);[NL][IND]return 1 + (adancime_stanga > adancime_dreapta ? adancime_stanga : adancime_dreapta);[NL]}[/KOD]Care este complexitatea de timp a acestei funcții în cel mai prost caz?

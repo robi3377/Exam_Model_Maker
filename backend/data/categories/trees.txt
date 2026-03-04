@@ -1,0 +1,11 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Se considera˘ un graf neorientat cu 50 noduri¸si 32 fiecarebec?
+muchii. Careestenuma˘rulmaximdevarfuricugradul0pecare A. 1
+lepoateaveagraful? B. 4
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Câtefrunzearearboreledatprinvectoruldetati(6,
+, DecâteorivafaceStefantraseulcameraîntrerupa˘toare-camera˘
+2, 3, 4, 6, 0)? ,
+becuri, pentru a asocia corect care întrerupa˘tor este asociat cu

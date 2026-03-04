@@ -1,0 +1,42 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Seconsidera˘variabilele x si y detipint. Caredin- asociata˘unuiarborecunnodurieste:
+treexpresiiledemaijosarevaloarene , nula˘daca˘sinumaidaca˘ A. n2+1
+,
+numa˘rulobtinutprinînsumareavalorilorvariabilelorareultima B. n2−n−2
+,
+cifra˘0? C. n(n−1)−n
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Considerând ca˘ un octet este format din 8 biti si ca˘
+, ,
+tipul de date uint16_t reprezinta˘ un întreg fa˘ra˘ semn, pe o E. 24
+dimensiune de 16 biti, câti octeti ocupa˘ în memorie urma˘torul F. 6
+, , ,
+tablou,declaratcasiuint16_t v[10]? 24. (3p.) Se utilizeaza˘ metoda backtracking pentru a genera
+,
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘pen-
+, E. 16 12 13 14 15 16
+truapelulf(2,9)?
+F. 21 17 18 19 20 21
+void f(unsigned x, unsigned y){
+1 27. (3p.) Se utilizeaza˘ metoda backtracking pentru a gen-
+if (x<y){
+2 era toate anagramele (permuta˘ri ale caracterelor) cuvantului
+x=x-y;
+3 scolar. Câte dintre solutii vor avea primul si ultimul carac-
+y=x+y; , ,
+4 ter o vocala˘. Se considera˘ vocale caracterele din multimea
+x=y-x; ,
+5 (a,e,i,o,u).
+}
+6 A. 6
+while (x>=y){
+7
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Care este valoarea variabilei a, dupa˘ executarea ur- tablou,declaratcas , iuint16_t v[10]?
+ma˘toareisecventedecod? A. 40
+,

@@ -1,0 +1,348 @@
+/* =========================================================
+   Exam Model Generator — Global Styles
+   ========================================================= */
+
+:root {
+  --accent:       #4f46e5;
+  --accent-hover: #4338ca;
+  --accent-light: #ede9fe;
+  --danger:       #dc2626;
+  --danger-light: #fee2e2;
+  --success:      #16a34a;
+  --success-light:#dcfce7;
+  --border:       #e5e7eb;
+  --muted:        #6b7280;
+  --bg:           #f9fafb;
+  --card-bg:      #ffffff;
+  --text:         #111827;
+  --radius:       12px;
+  --shadow:       0 1px 3px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06);
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ─────────────────────────────────────────────── */
+.app-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 2rem 1rem 1.6rem;
+  text-align: center;
+}
+.header-inner { max-width: 680px; margin: 0 auto; }
+.app-header h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -.5px; }
+.app-header p  { margin-top: .35rem; opacity: .87; font-size: .95rem; }
+
+/* ── Layout ─────────────────────────────────────────────── */
+.container {
+  flex: 1;
+  max-width: 720px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ── Card ────────────────────────────────────────────────── */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+}
+
+.step-label {
+  font-size: .78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--muted);
+  margin-bottom: 1.1rem;
+}
+
+/* ── Dropzone ────────────────────────────────────────────── */
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  padding: 2.25rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color .18s, background .18s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+}
+.dropzone:hover,
+.dropzone.drag-over {
+  border-color: var(--accent);
+  background: var(--accent-light);
+}
+.upload-icon  { width: 2.5rem; height: 2.5rem; color: var(--accent); }
+.dropzone-hint { font-size: 1rem; font-weight: 500; color: var(--text); }
+.dropzone-sub  { font-size: .85rem; color: var(--muted); }
+
+/* ── File badge ─────────────────────────────────────────── */
+.file-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: 1rem;
+  padding: .45rem .9rem;
+  background: var(--success-light);
+  color: var(--success);
+  border-radius: 6px;
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+/* ── Structure grid ─────────────────────────────────────── */
+.structure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: .75rem;
+  margin-bottom: 1.5rem;
+}
+.stat-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .85rem 1rem;
+}
+.stat-card .stat-value {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.stat-card .stat-label {
+  font-size: .78rem;
+  color: var(--muted);
+  margin-top: .15rem;
+}
+.category-list {
+  grid-column: 1 / -1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .85rem 1rem;
+}
+.category-list .stat-label { margin-bottom: .5rem; }
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .4rem;
+}
+.cat-tag {
+  padding: .22rem .65rem;
+  background: var(--accent-light);
+  color: var(--accent);
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 500;
+}
+
+/* ── Per-category count overrides ───────────────────────── */
+.category-overrides {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: .35rem;
+}
+.cat-override-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .35rem 0;
+  border-bottom: 1px solid var(--border);
+  gap: .75rem;
+}
+.cat-override-row:last-child { border-bottom: none; }
+.cat-name {
+  flex: 1;
+  font-size: .875rem;
+  color: var(--text);
+}
+.cat-count-input {
+  width: 62px;
+  padding: .3rem .5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: .9rem;
+  text-align: center;
+  outline: none;
+  transition: border-color .15s;
+}
+.cat-count-input:focus { border-color: var(--accent); }
+
+/* ── Controls ───────────────────────────────────────────── */
+.controls-row {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  flex-wrap: wrap;
+  margin-bottom: .75rem;
+}
+.controls-row:last-of-type { margin-bottom: 0; }
+
+.control-hint {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+/* Radio group for question type */
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem .9rem;
+}
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+  font-size: .88rem;
+  cursor: pointer;
+  color: var(--text);
+}
+.radio-label input[type="radio"] {
+  accent-color: var(--accent);
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+.control-label {
+  font-size: .9rem;
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+}
+.num-input {
+  width: 80px;
+  padding: .5rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+  transition: border-color .15s;
+}
+.num-input:focus { border-color: var(--accent); }
+
+.select-input {
+  padding: .5rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: .9rem;
+  color: var(--text);
+  background: #fff;
+  outline: none;
+  cursor: pointer;
+  transition: border-color .15s;
+}
+.select-input:focus { border-color: var(--accent); }
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .55rem 1.3rem;
+  border: none;
+  border-radius: 8px;
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s, opacity .15s;
+}
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+.btn-primary  { background: var(--accent); color: #fff; }
+.btn-primary:not(:disabled):hover { background: var(--accent-hover); }
+.btn-secondary {
+  background: #fff;
+  color: var(--accent);
+  border: 1.5px solid var(--accent);
+}
+.btn-secondary:not(:disabled):hover { background: var(--accent-light); }
+
+/* ── Loading ─────────────────────────────────────────────── */
+.loading-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+.spinner {
+  width: 44px; height: 44px;
+  border: 4px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin .75s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-msg { font-size: 1rem; font-weight: 500; }
+.loading-sub  { font-size: .85rem; color: var(--muted); text-align: center; }
+
+/* ── Download list ───────────────────────────────────────── */
+.download-list { display: flex; flex-direction: column; gap: .6rem; margin-bottom: 1.25rem; }
+.dl-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+.dl-item-label { font-size: .9rem; font-weight: 500; }
+.dl-item-sub   { font-size: .78rem; color: var(--muted); }
+.btn-dl {
+  padding: .4rem .9rem;
+  font-size: .82rem;
+  font-weight: 600;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn-dl:hover { background: var(--accent-hover); }
+.zip-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: .5rem;
+}
+.actions-row { display: flex; justify-content: flex-start; }
+
+/* ── Error / hidden ──────────────────────────────────────── */
+.error-box {
+  margin-top: .85rem;
+  padding: .7rem 1rem;
+  background: var(--danger-light);
+  color: var(--danger);
+  border-radius: 8px;
+  font-size: .875rem;
+}
+.hidden { display: none !important; }
+
+/* ── Footer ─────────────────────────────────────────────── */
+.app-footer {
+  text-align: center;
+  padding: 1.25rem;
+  font-size: .8rem;
+  color: var(--muted);
+}

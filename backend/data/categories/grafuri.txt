@@ -1,0 +1,480 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Se consideră un graf orientat cu n noduri numerotate de la 1 la n. Care este numărul maxim de arce pe care le poate avea graful?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care este complexitatea algoritmului de parcurgere în lățime (Breadth-First Search) aplicat unui graf cu n noduri și m muchii, utilizând reprezentarea prin liste de adiacență?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, ce reprezintă un arbore parțial de acoperire?
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Un graf neorientat are un număr de noduri și muchii astfel încât fiecare nod este conectat la exact două noduri. Ce structură reprezintă acest graf?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care algoritm găsește arborele parțial de acoperire de cost minim într-un graf ponderat?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce condiție trebuie să îndeplinească un graf orientat pentru a putea fi sortat topologic?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, cum se poate determina dacă graful este conex?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este complexitatea de timp a algoritmului de parcurgere în adâncime (DFS) aplicat unui graf cu n noduri și m muchii, utilizând reprezentarea prin liste de adiacență?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Care este condiția ca un graf orientat să aibă un circuit hamiltonian?
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Se consideră un graf orientat cu n noduri și m arce. Care este complexitatea algoritmului de parcurgere în adâncime (Depth-First Search) aplicat acestui graf, utilizând reprezentarea prin matrice de adiacență?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Ce metodă poate fi utilizată pentru a verifica dacă un graf neorientat reprezentat prin liste de adiacență este bipartit?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Într-un graf neorientat, ce condiție trebuie să îndeplinească un ciclu pentru a fi considerat ciclu eulerian?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] În cadrul unui graf neorientat reprezentat prin liste de adiacență în limbajul C, ce structură de date este cel mai eficient utilizată pentru a verifica rapid existența unei muchii între două noduri u și v?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este complexitatea de timp pentru a adăuga o muchie între două noduri într-un graf neorientat reprezentat prin matrice de adiacență, utilizând limbajul C?
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Într-un graf orientat reprezentat prin liste de adiacență, cum poate fi determinată existența unei căi de la nodul sursă la un alt nod utilizând algoritmul BFS (Breadth-First Search) în limbajul C?
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, care este numărul maxim de componente conexe pe care le poate avea graful?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Care este numărul minim de muchii necesare pentru ca un graf neorientat cu n noduri să fie conex?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Având un graf orientat cu n noduri și m arce, care este complexitatea de timp a algoritmului de determinare a componentelor tare conexe utilizând algoritmul lui Tarjan?
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Într-un graf orientat aciclic (DAG), care dintre următoarele afirmații este adevărată cu privire la sortarea topologică?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce metodă poate fi utilizată pentru a detecta ciclurile într-un graf neorientat folosind parcurgerea în adâncime (DFS) în limbajul C?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Într-un graf neorientat reprezentat prin matrice de adiacență, cum poate fi determinat numărul de noduri izolate?
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Care este complexitatea de timp pentru a verifica existența unei muchii între două noduri într-un graf neorientat reprezentat prin liste de adiacență, utilizând limbajul C?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Într-un graf orientat aciclic (DAG), care este complexitatea de timp pentru a aplica algoritmul de sortare topologică utilizând o căutare în adâncime (DFS) în limbajul C?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Într-un graf neorientat reprezentat prin matrice de adiacență, care este complexitatea de timp pentru a determina gradul unui nod dat, utilizând limbajul C?
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, care este complexitatea de timp pentru determinarea tuturor componentelor conexe folosind parcurgerea în adâncime (DFS)?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Care dintre următoarele afirmații este adevărată despre ciclul Eulerian într-un graf neorientat?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Într-un graf orientat reprezentat prin liste de adiacență, care este complexitatea de timp pentru a efectua o parcurgere în lățime (BFS) de la un nod sursă?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care este complexitatea de timp a algoritmului Floyd-Warshall pentru determinarea tuturor celor mai scurte drumuri într-un graf ponderat cu n noduri?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, care este complexitatea de timp pentru a verifica dacă graful este bipartit folosind o parcurgere BFS?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care este numărul minim de muchii care trebuie eliminate dintr-un graf neorientat cu n noduri și m muchii pentru a-l face un arbore?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Care este numărul minim de muchii necesare pentru ca un graf neorientat cu 6 noduri să fie conex?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri, care este proprietatea esențială a unui arbore?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Cum se poate verifica dacă un graf neorientat dat este un arbore?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Într-un graf neorientat reprezentat prin liste de adiacență, cum putem determina dacă graful este bipartit?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Care este complexitatea algoritmului Prim pentru găsirea arborelui de acoperire minim într-un graf ponderat cu n noduri și m muchii, utilizând o coadă de priorități?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Cum poate fi detectat un circuit Hamiltonian într-un graf complet neorientat cu n noduri?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Într-un graf neorientat reprezentat prin liste de adiacență, care este complexitatea de timp pentru a calcula gradul mediu al nodurilor?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Care este complexitatea de timp pentru a verifica dacă un graf orientat conține un ciclu, folosind algoritmul de căutare în adâncime (DFS)?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, care este complexitatea de timp a algoritmului Prim pentru construirea unui arbore de acoperire minim?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, care este complexitatea de timp pentru a determina dacă graful este un arbore?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Care este complexitatea de timp pentru a determina dacă un graf neorientat conține un ciclu folosind parcurgerea în adâncime (DFS)?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Într-un graf orientat, care este complexitatea de timp pentru a detecta prezența unui ciclu folosind algoritmul DFS?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri, ce condiție trebuie să fie îndeplinită pentru a exista un ciclu Eulerian?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Care este complexitatea de timp a algoritmului Dijkstra pentru determinarea celui mai scurt drum de la un nod sursă într-un graf cu n noduri și m muchii, utilizând o coadă de priorități implementată cu un heap binar?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Ce proprietate trebuie să îndeplinească un graf orientat pentru a avea un circuit Hamiltonian?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, câte componente conexe are graful dacă știm că numărul de componente conexe este maxim posibil?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Care este numărul minim de muchii necesare într-un graf neorientat pentru a asigura că graful este conex?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Într-un graf orientat, care dintre următoarele este o metodă corectă pentru a detecta prezența unui ciclu?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Care este numărul maxim de muchii într-un graf neorientat simplu cu n noduri?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce algoritm este cel mai eficient pentru a găsi toate componentele conexe dintr-un graf neorientat?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Într-un graf ponderat cu n noduri și m muchii, care este complexitatea de timp a algoritmului Kruskal pentru găsirea arborelui de acoperire minim?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Într-un graf neorientat cu n noduri și m muchii, cum putem determina dacă graful este conex?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care este complexitatea de timp pentru a determina dacă un graf neorientat este bipartit folosind o parcurgere BFS?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Într-un graf orientat, cum putem determina toate nodurile care se află pe un ciclu folosind algoritmul DFS?
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Într-un graf neorientat, dorim să determinăm dacă există un ciclu folosind un algoritm de parcurgere în adâncime (DFS). Codul de mai jos conține o eroare subtilă care face ca unele cicluri să nu fie detectate. Identifică eroarea și alege varianta corectă de rezolvare.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]bool graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]bool dfs(int node, int parent, int n) {[NL][IND]visited[node] = true;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (graph[node][i]) {[NL][IND][IND][IND]if (!visited[i]) {[NL][IND][IND][IND][IND]if (dfs(i, node, n)) {[NL][IND][IND][IND][IND][IND]return true;[NL][IND][IND][IND][IND]}[NL][IND][IND][IND]} else if (i != parent) {[NL][IND][IND][IND][IND]return true;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL][IND]return false;[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = graph[v][u] = true;[NL][IND]}[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]if (dfs(0, -1, n)) {[NL][IND][IND]printf("Ciclu gasit\n");[NL][IND]} else {[NL][IND][IND]printf("Nu exista ciclu\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ai un graf orientat reprezentat printr-o matrice de adiacență. Vrei să găsești toate drumurile de la un nod sursă la un nod destinație folosind un algoritm recursiv. Codul de mai jos nu funcționează corect. Care este problema și cum poate fi rezolvată?[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]int graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]void findPaths(int src, int dest, int n, int path[], int pathIndex) {[NL][IND]visited[src] = true;[NL][IND]path[pathIndex] = src;[NL][IND]pathIndex++;[NL][IND]if (src == dest) {[NL][IND][IND]for (int i = 0; i < pathIndex; i++) {[NL][IND][IND][IND]printf("%d ", path[i]);[NL][IND][IND]}[NL][IND][IND]printf("\n");[NL][IND]} else {[NL][IND][IND]for (int i = 0; i < n; i++) {[NL][IND][IND][IND]if (graph[src][i] && !visited[i]) {[NL][IND][IND][IND][IND]findPaths(i, dest, n, path, pathIndex);[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL][IND]visited[src] = false;[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = 1;[NL][IND]}[NL][IND]int src, dest;[NL][IND]scanf("%d %d", &src, &dest);[NL][IND]int path[MAX_NODES];[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]findPaths(src, dest, n, path, 0);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Considerăm un graf neorientat cu n noduri. Dorim să calculăm numărul de componente conexe folosind o parcurgere în lățime (BFS). Codul conține o eroare subtilă. Identifică eroarea și alege varianta corectă de remediere.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]bool graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]void bfs(int start, int n) {[NL][IND]int queue[MAX_NODES], front = 0, rear = 0;[NL][IND]queue[rear++] = start;[NL][IND]visited[start] = true;[NL][IND]while (front < rear) {[NL][IND][IND]int node = queue[front++];[NL][IND][IND]for (int i = 0; i < n; i++) {[NL][IND][IND][IND]if (graph[node][i] && !visited[i]) {[NL][IND][IND][IND][IND]visited[i] = true;[NL][IND][IND][IND][IND]queue[rear++] = i;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL]}[NL][NL]int main() {[NL][IND]int n, m, components = 0;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = graph[v][u] = true;[NL][IND]}[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (!visited[i]) {[NL][IND][IND][IND]bfs(i, n);[NL][IND][IND][IND]components++;[NL][IND][IND]}[NL][IND]}[NL][IND]printf("Numar de componente: %d\n", components);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Avem următorul număr scris în baza 2 3. Pentru ca graful orientat cu 5 vârfuri și
+1111111100100001111000110101011, care arcele (2, 4), (4, 3), (4, 5), (5, 1) să
+este forma lui în baza 16? devină graf tare conex, numărul minim
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Câți arbori acoperitori diferiți are un 9. Un graf neorientat are 10 noduri și
+graf complet cu 4 noduri? muchiile [1,4], [1,10], [2,3], [2,6], [2,9],
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Fie un graf neorientat cu 10 noduri și 25
+cout<<a; muchii. Care este gradul mediu al
+nodurilor?
+} a. 3
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Pentru reprezentarea unui graf orientat jumătate de oră. Tu respecți prescripția
+G se utilizează matricea de adiacență. doctorului și iei la exact jumătate de oră
+Precizați care este suma elementelor pastilele una față de cealaltă. În câte
+din această matrice dacă graful are 20 minute le iei pe toate trei?
+de noduri și 30 de arce. a. 30
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră un graf neorientat cu 60 numerotate de la 1 la n. Aceste
+noduri și 37 muchii. Care este numărul înregistrări trebuie copiate într-un fișier
+maxim de vârfuri cu gradul 0 pe care le Word în care înregistrările se vor aranja
+poate avea graful? în câte r rânduri și c coloane pe fiecare
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Câte grafuri neorientate distincte cu n
+are numărul de ordine i, înregistrarea cu
+noduri, dintre care două noduri sunt
+numărul de ordine (i + 1) va fi
+izolate, se pot construi?
+prezentată sub ea, iar înregistrarea cu
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Avem următorul număr scris în baza 2 3. Pentru ca graful orientat cu 5 vârfuri și
+1111111100100001111000110101011, care arcele (2, 4), (4, 3), (4, 5), (5, 1) să
+este forma lui în baza 16? devină graf tare conex, numărul minim
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Câți arbori acoperitori diferiți are un 9. Un graf neorientat are 10 noduri și
+graf complet cu 4 noduri? muchiile [1,4], [1,10], [2,3], [2,6], [2,9],
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Fie un graf neorientat cu 10 noduri și 25
+cout<<a; muchii. Care este gradul mediu al
+nodurilor?
+} a. 3
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Pentru reprezentarea unui graf orientat jumătate de oră. Tu respecți prescripția
+G se utilizează matricea de adiacență. doctorului și iei la exact jumătate de oră
+Precizați care este suma elementelor pastilele una față de cealaltă. În câte
+din această matrice dacă graful are 20 minute le iei pe toate trei?
+de noduri și 30 de arce. a. 30
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră un graf neorientat cu 60 numerotate de la 1 la n. Aceste
+noduri și 37 muchii. Care este numărul înregistrări trebuie copiate într-un fișier
+maxim de vârfuri cu gradul 0 pe care le Word în care înregistrările se vor aranja
+poate avea graful? în câte r rânduri și c coloane pe fiecare
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Câte grafuri neorientate distincte cu n
+are numărul de ordine i, înregistrarea cu
+noduri, dintre care două noduri sunt
+numărul de ordine (i + 1) va fi
+izolate, se pot construi?
+prezentată sub ea, iar înregistrarea cu
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Într-un graf neorientat, dorim să găsim drumul minim între două noduri utilizând algoritmul Dijkstra. Codul de mai jos are o eroare subtilă care afectează rezultatul final. Identificați eroarea și alegeți varianta corectă de remediere.[KOD]#include <stdio.h>[NL]#include <limits.h>[NL][NL]#define MAX_NODES 100[NL][NL]int graph[MAX_NODES][MAX_NODES];[NL]int dist[MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]int minDistance(int n) {[NL][IND]int min = INT_MAX, min_index;[NL][IND]for (int v = 0; v < n; v++) {[NL][IND][IND]if (!visited[v] && dist[v] <= min) {[NL][IND][IND][IND]min = dist[v];[NL][IND][IND][IND]min_index = v;[NL][IND][IND]}[NL][IND]}[NL][IND]return min_index;[NL]}[NL][NL]void dijkstra(int src, int n) {[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]dist[i] = INT_MAX;[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]dist[src] = 0;[NL][IND]for (int count = 0; count < n - 1; count++) {[NL][IND][IND]int u = minDistance(n);[NL][IND][IND]visited[u] = true;[NL][IND][IND]for (int v = 0; v < n; v++) {[NL][IND][IND][IND]if (!visited[v] && graph[u][v] && dist[u] != INT_MAX && dist[u] + graph[u][v] < dist[v]) {[NL][IND][IND][IND][IND]dist[v] = dist[u] + graph[u][v];[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v, w;[NL][IND][IND]scanf("%d %d %d", &u, &v, &w);[NL][IND][IND]graph[u][v] = w;[NL][IND][IND]graph[v][u] = w;[NL][IND]}[NL][IND]int src;[NL][IND]scanf("%d", &src);[NL][IND]dijkstra(src, n);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]printf("%d ", dist[i]);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Care este eroarea?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Avem un graf orientat reprezentat prin liste de adiacență. Dorim să determinăm dacă graful conține cicluri folosind un algoritm DFS modificat. Codul are o eroare subtilă care face ca unele cicluri să nu fie detectate. Identificați eroarea și alegeți varianta corectă de rezolvare.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]int adj[MAX_NODES][MAX_NODES];[NL]int visited[MAX_NODES];[NL][NL]bool dfs(int node, int n) {[NL][IND]if (visited[node] == 2) return false;[NL][IND]if (visited[node] == 1) return true;[NL][IND]visited[node] = 1;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (adj[node][i] && dfs(i, n)) {[NL][IND][IND][IND]return true;[NL][IND][IND]}[NL][IND]}[NL][IND]visited[node] = 2;[NL][IND]return false;[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]adj[u][v] = 1;[NL][IND]}[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = 0;[NL][IND]}[NL][IND]bool hasCycle = false;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (!visited[i] && dfs(i, n)) {[NL][IND][IND][IND]hasCycle = true;[NL][IND][IND][IND]break;[NL][IND][IND]}[NL][IND]}[NL][IND]if (hasCycle) {[NL][IND][IND]printf("Ciclu gasit\n");[NL][IND]} else {[NL][IND][IND]printf("Nu exista ciclu\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Care este eroarea?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Se consideră un graf neorientat cu 7 noduri și 9 muchii. Dorim să verificăm dacă acesta este un arbore. Codul de mai jos verifică condițiile necesare, dar conține o eroare care afectează rezultatul. Identificați eroarea și alegeți varianta corectă de remediere.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]bool graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]bool dfs(int node, int parent, int n) {[NL][IND]visited[node] = true;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (graph[node][i]) {[NL][IND][IND][IND]if (!visited[i]) {[NL][IND][IND][IND][IND]if (!dfs(i, node, n)) {[NL][IND][IND][IND][IND][IND]return false;[NL][IND][IND][IND][IND]}[NL][IND][IND][IND]} else if (i != parent) {[NL][IND][IND][IND][IND]return false;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL][IND]return true;[NL]}[NL][NL]bool isTree(int n) {[NL][IND]if (!dfs(0, -1, n)) return false;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (!visited[i]) return false;[NL][IND]}[NL][IND]int edges = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]for (int j = i + 1; j < n; j++) {[NL][IND][IND][IND]if (graph[i][j]) edges++;[NL][IND][IND]}[NL][IND]}[NL][IND]return (edges == n - 1);[NL]}[NL][NL]int main() {[NL][IND]int n = 7, m = 9;[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = graph[v][u] = true;[NL][IND]}[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]if (isTree(n)) {[NL][IND][IND]printf("Graful este un arbore\n");[NL][IND]} else {[NL][IND][IND]printf("Graful nu este un arbore\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Care este eroarea?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Considerăm un graf orientat reprezentat printr-o matrice de adiacență. Dorim să determinăm toate nodurile accesibile dintr-un nod sursă folosind un algoritm BFS. Codul de mai jos este incomplet și conține o eroare care afectează corectitudinea. Găsiți problema și selectați varianta corectă de rezolvare.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]int graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]void bfs(int src, int n) {[NL][IND]int queue[MAX_NODES], front = 0, rear = 0;[NL][IND]queue[rear++] = src;[NL][IND]visited[src] = true;[NL][IND]while (front < rear) {[NL][IND][IND]int node = queue[front++];[NL][IND][IND]for (int i = 0; i < n; i++) {[NL][IND][IND][IND]if (graph[node][i] && !visited[i]) {[NL][IND][IND][IND][IND]visited[i] = true;[NL][IND][IND][IND][IND]queue[rear++] = i;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = 1;[NL][IND]}[NL][IND]int src;[NL][IND]scanf("%d", &src);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]bfs(src, n);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (visited[i]) printf("%d ", i);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]Care este eroarea?
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Se considera un graf neorientat cu 10 noduri, nu-
+VariantaX|Pagina2din5
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Careestenumarulmaximdemuchiiintr-ungrafne- ,
+cei4membrisa˘ajunga˘peparteacealalta˘apodului?
+orientatceare16nodurisi7componenteconexe?
+Observatie: maxim5dincele8puncteaferenteitemuluise
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Careestesumaelementelordinmatriceadeadiacenta 11
+}
+folositapentrureprezentareaunuigraforientatcu100denoduri 12
+int main() {
+si200dearce? 13
+int n = 50, m = 30;
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Considerăm un graf neorientat reprezentat prin matrice de adiacență și dorim să determinăm dacă graful este bipartit folosind o parcurgere BFS. Avem următorul cod C. Ce eroare conține acesta?[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]int graph[MAX_NODES][MAX_NODES];[NL]int color[MAX_NODES];[NL][NL]bool isBipartite(int n) {[NL][IND]int queue[MAX_NODES], front = 0, rear = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]color[i] = -1;[NL][IND]}[NL][IND]color[0] = 0;[NL][IND]queue[rear++] = 0;[NL][IND]while (front < rear) {[NL][IND][IND]int node = queue[front++];[NL][IND][IND]for (int i = 0; i < n; i++) {[NL][IND][IND][IND]if (graph[node][i]) {[NL][IND][IND][IND][IND]if (color[i] == -1) {[NL][IND][IND][IND][IND][IND]color[i] = 1 - color[node];[NL][IND][IND][IND][IND][IND]queue[rear++] = i;[NL][IND][IND][IND][IND]} else if (color[i] == color[node]) {[NL][IND][IND][IND][IND][IND]return false;[NL][IND][IND][IND][IND]}[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL][IND]return true;[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = graph[v][u] = 1;[NL][IND]}[NL][IND]if (isBipartite(n)) {[NL][IND][IND]printf("Graful este bipartit\n");[NL][IND]} else {[NL][IND][IND]printf("Graful nu este bipartit\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Fie un graf neorientat cu n noduri și m muchii reprezentat printr-o listă de adiacență. Dorim să determinăm numărul de noduri izolate (noduri fără muchii incidente). Care este complexitatea temporală a algoritmului următor pentru a calcula numărul de noduri izolate?[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]typedef struct { [NL][IND]int nodes[MAX_NODES];[NL][IND]int size;[NL]} List;[NL][NL]List adj[MAX_NODES];[NL][NL]int countIsolatedNodes(int n) {[NL][IND]int isolated = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (adj[i].size == 0) {[NL][IND][IND][IND]isolated++;[NL][IND][IND]}[NL][IND]}[NL][IND]return isolated;[NL]}[NL][NL]int main() {[NL][IND]int n, m;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]adj[i].size = 0;[NL][IND]}[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]adj[u].nodes[adj[u].size++] = v;[NL][IND][IND]adj[v].nodes[adj[v].size++] = u;[NL][IND]}[NL][IND]int isolated = countIsolatedNodes(n);[NL][IND]printf("%d noduri izolate\n", isolated);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Considerăm un graf orientat reprezentat prin matrice de adiacență. Dorim să implementăm un algoritm DFS pentru a determina dacă există un drum de la un nod sursă la un nod destinație specificat. Codul de mai jos conține o eroare. Identificați corect eroarea și alegeți varianta corectă de remediere.[KOD]#include <stdio.h>[NL]#include <stdbool.h>[NL][NL]#define MAX_NODES 100[NL][NL]int graph[MAX_NODES][MAX_NODES];[NL]bool visited[MAX_NODES];[NL][NL]bool dfs(int node, int dest, int n) {[NL][IND]if (node == dest) return true;[NL][IND]visited[node] = true;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]if (graph[node][i] && !visited[i]) {[NL][IND][IND][IND]if (dfs(i, dest, n)) {[NL][IND][IND][IND][IND]return true;[NL][IND][IND][IND]}[NL][IND][IND]}[NL][IND]}[NL][IND]return false;[NL]}[NL][NL]int main() {[NL][IND]int n, m, src, dest;[NL][IND]scanf("%d %d", &n, &m);[NL][IND]for (int i = 0; i < m; i++) {[NL][IND][IND]int u, v;[NL][IND][IND]scanf("%d %d", &u, &v);[NL][IND][IND]graph[u][v] = 1;[NL][IND]}[NL][IND]scanf("%d %d", &src, &dest);[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]visited[i] = false;[NL][IND]}[NL][IND]if (dfs(src, dest, n)) {[NL][IND][IND]printf("Drum gasit\n");[NL][IND]} else {[NL][IND][IND]printf("Nu exista drum\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]

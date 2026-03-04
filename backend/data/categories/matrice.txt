@@ -1,0 +1,17 @@
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se consideră următoarea cerință:
+}
+“ Se dă o matrice A de dimensiune m×n
+formată din numere întregi. Pentru
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se consideră următoarea cerință:
+}
+“ Se dă o matrice A de dimensiune m×n
+formată din numere întregi. Pentru
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] În matricea pătratică de dimensiune n x n, se dorește găsirea celei mai lungi secvențe crescătoare de elemente consecutive, care poate fi parcursă doar în sus, jos, stânga sau dreapta. Elementele consecutive trebuie să fie strict crescătoare. Considerați următoarea matrice și analizați codul de mai jos pentru a determina lungimea celei mai lungi astfel de secvențe:
+
+[KOD]int matrice[3][3] = { {10, 13, 12}, [NL][IND]{9, 8, 11}, [NL][IND]{7, 6, 5} };[NL]int n = 3; [NL]int findLongestIncreasingPath(int x, int y, int prevValue) {[NL][IND]if (x < 0 || x >= n || y < 0 || y >= n || matrice[x][y] <= prevValue) return 0;[NL][IND]int currentValue = matrice[x][y];[NL][IND]int up = findLongestIncreasingPath(x - 1, y, currentValue);[NL][IND]int down = findLongestIncreasingPath(x + 1, y, currentValue);[NL][IND]int left = findLongestIncreasingPath(x, y - 1, currentValue);[NL][IND]int right = findLongestIncreasingPath(x, y + 1, currentValue);[NL][IND]return 1 + max(max(up, down), max(left, right));[NL]}[NL]int longestPath = 0;[NL]for (int i = 0; i < n; i++) {[NL][IND]for (int j = 0; j < n; j++) {[NL][IND][IND]int path = findLongestIncreasingPath(i, j, -1);[NL][IND][IND]if (path > longestPath) longestPath = path;[NL][IND]}[NL]}[NL]printf("%d", longestPath);[/KOD]

@@ -1,0 +1,787 @@
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:e38cf5e3-b2fc-4d46-a413-e5b40a555411 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce problemă poate fi eficient rezolvată utilizând metoda backtracking?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Care dintre următoarele probleme nu este potrivită pentru a fi rezolvată prin backtracking?
+
+=== source:e38cf5e3-m01-ccd4141b ===
+[HARD] Ce complexitate temporală are în general o soluție de backtracking pentru problema N-regine?
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:a1b9348c-8d54-43cc-a0fe-d278b5c83e2b ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Care este scopul principal al funcției de backtracking într-un algoritm de rezolvare a problemei N-regine?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] În cadrul unui algoritm de backtracking aplicat pentru a găsi toate soluțiile unui puzzle Sudoku, ce reprezintă o 'stare validă' a jocului?
+
+=== source:a1b9348c-m01-7185f9cb ===
+[HARD] Ce reprezintă 'pasul de revenire' într-un algoritm de backtracking?
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:5d39557c-58b6-4bbd-a233-0577df9041e5 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Cum determinăm dacă o soluție parțială este acceptabilă în cadrul unui algoritm de backtracking?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce condiție trebuie îndeplinită pentru a putea aplica backtracking la rezolvarea unei probleme?
+
+=== source:5d39557c-m01-ac063010 ===
+[HARD] Ce se întâmplă într-un algoritm de backtracking atunci când o soluție parțială nu mai poate fi extinsă spre o soluție completă validă?
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:1d93f6a8-de5a-4d50-b3bb-e72ec83d0a8a ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Care este scopul funcției de validare într-un algoritm de backtracking?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] În algoritmul de backtracking, ce reprezintă 'ramurile tăiate'?
+
+=== source:1d93f6a8-m01-467a77fa ===
+[HARD] Cum determină un algoritm de backtracking momentul potrivit pentru a face 'backtrack'?
+
+=== source:b65143e3-d8bd-479e-884d-c4d11258ba5d ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:b65143e3-m01-d778988f ===
+[HARD] Care este valoarea returnată de funcția `solve()` pentru următoarea implementare de backtracking care găsește toate permutările unui șir de caractere distincte?
+[KOD]
+#include <stdio.h>
+#include <string.h>
+
+void permute(char *str, int l, int r, int *count) {
+    if (l == r) {
+        (*count)++;
+    } else {
+        for (int i = l; i <= r; i++) {
+            char temp = str[l];
+            str[l] = str[i];
+            str[i] = temp;
+
+            permute(str, l + 1, r, count);
+
+            temp = str[l];
+            str[l] = str[i];
+            str[i] = temp;
+        }
+    }
+}
+
+int solve(char *str) {
+    int count = 0;
+    int n = strlen(str);
+    permute(str, 0, n - 1, &count);
+    return count;
+}
+
+int main() {
+    char str[] = "ABC";
+    printf("%d", solve(str));
+    return 0;
+}
+[/KOD]
+Alege varianta corectă.
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:23255e2a-41fd-4384-a842-0b942cbbbf02 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:f7209952-fd5c-48c4-a047-fc7cc7f2f5dd ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] În contextul unui algoritm de backtracking pentru generarea tuturor permutărilor unui șir de caractere, care este complexitatea în timp a soluției?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Într-un algoritm de backtracking aplicat pentru rezolvarea problemei N-regine, care dintre următoarele este o condiție necesară pentru a plasa o regină pe tablă?
+
+=== source:f7209952-m01-929f9f69 ===
+[HARD] Ce strategie ar trebui adoptată într-un algoritm de backtracking pentru a optimiza căutarea soluțiilor și a reduce timpul de execuție?
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:04977836-19f9-4035-9749-d5b235f8e257 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Ce rol are funcția de validare într-un algoritm de backtracking aplicat pentru generarea tuturor aranjamentelor de n elemente?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Într-un algoritm de backtracking, când este momentul potrivit pentru a reveni asupra unei decizii (backtrack) pentru a explora alte opțiuni?
+
+=== source:04977836-m01-5bebcb75 ===
+[HARD] Considerând un algoritm de backtracking ce generează toate combinațiile de k elemente dintr-un set de n elemente distincte, care este complexitatea sa temporală în cel mai rău caz?
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:f6f9f47b-0577-41d7-af67-c80f71cd09c9 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Într-un algoritm de backtracking pentru rezolvarea problemei N-regine, care este motivul principal pentru care se folosește o funcție de validare pentru poziționarea unei regine pe tablă?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] Ce rol are funcția de 'backtrack' într-un algoritm de backtracking, atunci când se caută soluții pentru o problemă combinatorială?
+
+=== source:f6f9f47b-m01-5f66d277 ===
+[HARD] În cadrul unui algoritm de backtracking, ce se întâmplă dacă nu există nicio soluție validă în nodul curent și în cele care succedă acest nod?
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:cde22bdc-f36d-47c8-9a5d-8823fb4df34c ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking care rezolvă problema Sudoku, ce condiție trebuie îndeplinită pentru a plasa un număr într-o celulă goală?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] În rezolvarea problemei N-regine utilizând backtracking, care dintre următoarele strategii poate reduce semnificativ numărul de soluții posibile verificate?
+
+=== source:cde22bdc-m01-35b7a1ab ===
+[HARD] Care este scopul principal al unei funcții de backtracking într-un algoritm care generează toate submulțimile unui set de n elemente?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] În contextul algoritmilor de backtracking, care dintre următoarele probleme este cel mai potrivit rezolvată prin această metodă?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Care dintre următorii pași este esențial pentru optimizarea unui algoritm de backtracking?
+
+=== source:cde22bdc-m02-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking care rezolvă problema labirintului, ce se întâmplă dacă ajungem într-o celulă fără ieșire validă?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] În problema colorării grafurilor cu ajutorul algoritmului de backtracking, care dintre următoarele este o strategie eficientă pentru a reduce numărul de soluții candidate verificate?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] În contextul backtracking-ului aplicat la problema rucsacului (Knapsack), ce rol are funcția de validare?
+
+=== source:cde22bdc-m03-35b7a1ab ===
+[HARD] Care este complexitatea temporală în cel mai rău caz pentru un algoritm de backtracking ce generează toate permutările unui set de n elemente distincte?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Care este complexitatea temporală în cel mai rău caz a unui algoritm de backtracking care generează toate permutările unui set de n elemente?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking pentru problema N-regine, ce se întâmplă dacă se ajunge la o poziție în care nu se poate plasa nicio regină fără a încălca regulile jocului?
+
+=== source:cde22bdc-m04-35b7a1ab ===
+[HARD] Care dintre următoarele probleme este optim rezolvată printr-un algoritm de backtracking?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] În problema turnului din Hanoi, cum poate fi folosită metoda de backtracking pentru a găsi o soluție optimă?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Care este rolul unei funcții de validare într-un algoritm de backtracking care rezolvă problema labirintului?
+
+=== source:cde22bdc-m05-35b7a1ab ===
+[HARD] Care dintre următoarele probleme este cel mai potrivit rezolvată printr-un algoritm de backtracking?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] În contextul unui algoritm de backtracking, ce se întâmplă atunci când o soluție parțială nu îndeplinește condițiile problemei?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Care dintre următoarele probleme este cel mai probabil să fie rezolvată eficient folosind algoritmi de backtracking?
+
+=== source:cde22bdc-m06-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking, cum poate fi redusă eficient complexitatea de timp a soluției?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking pentru generarea tuturor combinațiilor de k elemente dintr-un set de n elemente, care dintre următoarele descrie corect pasul de backtracking?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] În contextul algoritmilor de backtracking, care dintre următoarele structuri de date este cel mai adesea folosită pentru a gestiona revenirea asupra deciziilor?
+
+=== source:cde22bdc-m07-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking care încearcă să rezolve problema N-regine, cum poate fi îmbunătățită eficiența prin utilizarea unei strategii de selecție a variabilelor?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] În contextul unui algoritm de backtracking care rezolvă problema sudoku, ce se întâmplă atunci când ajungem la o celulă care nu poate fi completată cu un număr valid?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] În algoritmul de backtracking aplicat pentru generarea tuturor combinațiilor de k elemente dintr-un set de n elemente, care este rolul funcției de validare?
+
+=== source:cde22bdc-m08-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking pentru problema colorării unui graf, ce se întâmplă dacă pentru un nod nu există nicio culoare validă disponibilă?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] În contextul unui algoritm de backtracking aplicat la problema Sudoku, care dintre următoarele strategii poate reduce semnificativ numărul de căutări inutile?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Pentru a rezolva problema 8-regine folosind backtracking, care dintre următorii pași contribuie cel mai mult la eficientizarea căutării soluției?
+
+=== source:cde22bdc-m09-35b7a1ab ===
+[HARD] Ce metodă de optimizare poate fi aplicată unui algoritm de backtracking care rezolvă problema generării tuturor submulțimilor unui set de n elemente pentru a îmbunătăți performanța?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] În contextul unui algoritm de backtracking pentru generarea tuturor submulțimilor unui set de n elemente distincte, ce reprezintă condiția de oprire?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Într-un algoritm de backtracking aplicat la problema colorării grafurilor, ce se întâmplă dacă ajungem la un nod pentru care nu există nicio culoare disponibilă?
+
+=== source:cde22bdc-m10-35b7a1ab ===
+[HARD] Care dintre următoarele strategii poate fi utilizată pentru a optimiza eficiența unui algoritm de backtracking în rezolvarea problemei N-regine?
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:93eb3a9a-1022-4ac9-b216-30a0cba4b7a1 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Ce va afișa următorul cod C care utilizează backtracking pentru a genera toate șirurile de caractere binare de lungime 3, dar cu o condiție suplimentară: numărul de 1 trebuie să fie mai mare decât numărul de 0?[KOD]#include <stdio.h>[NL]#define N 3[NL]void backtrack(char *sol, int pos, int ones, int zeroes) {[NL][IND]if (pos == N) {[NL][IND][IND]if (ones > zeroes) {[NL][IND][IND][IND]sol[pos] = '\0';[NL][IND][IND][IND]printf("%s\n", sol);[NL][IND][IND]}[NL][IND][IND]return;[NL][IND]}[NL][IND]sol[pos] = '1';[NL][IND]backtrack(sol, pos + 1, ones + 1, zeroes);[NL][IND]sol[pos] = '0';[NL][IND]backtrack(sol, pos + 1, ones, zeroes + 1);[NL]}[NL]int main() {[NL][IND]char sol[N + 1];[NL][IND]backtrack(sol, 0, 0, 0);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] În contextul algoritmilor de backtracking, analizați următorul cod care rezolvă problema labirintului cu o capcană subtilă. Care este greșeala și cum afectează soluția finală?[KOD]#include <stdio.h>[NL]#define N 4[NL]int labirint[N][N] = {{1, 0, 0, 0},[NL][IND][IND] {1, 1, 0, 1},[NL][IND][IND] {0, 1, 0, 0},[NL][IND][IND] {1, 1, 1, 1}};[NL]int sol[N][N];[NL]int isSafe(int x, int y) {[NL][IND]return (x >= 0 && x < N && y >= 0 && y < N && labirint[x][y] == 1);[NL]}[NL]int solveLabirint(int x, int y) {[NL][IND]if (x == N - 1 && y == N - 1) {[NL][IND][IND]sol[x][y] = 1;[NL][IND][IND]return 1;[NL][IND]}[NL][IND]if (isSafe(x, y)) {[NL][IND][IND]sol[x][y] = 1;[NL][IND][IND]if (solveLabirint(x + 1, y) == 1) [NL][IND][IND][IND]return 1;[NL][IND][IND]if (solveLabirint(x, y + 1) == 1) [NL][IND][IND][IND]return 1;[NL][IND][IND]sol[x][y] = 0;[NL][IND]}[NL][IND]return 0;[NL]}[NL]int main() {[NL][IND]solveLabirint(0, 0);[NL][IND]for (int i = 0; i < N; i++) {[NL][IND][IND]for (int j = 0; j < N; j++) {[NL][IND][IND][IND]printf("%d ", sol[i][j]);[NL][IND][IND]}[NL][IND][IND]printf("\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Considerând un algoritm de backtracking care rezolvă problema colorării unui graf, ce se întâmplă atunci când se întâlnește un nod pentru care nu există nicio culoare validă disponibilă? Presupuneți un graf cu 4 noduri și 3 culori disponibile. Iată reprezentarea codului pentru această problemă:[KOD]#include <stdio.h>[NL]#define V 4[NL]int grafic[V][V] = {[NL][IND]{0, 1, 1, 1},[NL][IND]{1, 0, 1, 0},[NL][IND]{1, 1, 0, 1},[NL][IND]{1, 0, 1, 0}};[NL]int culori[V];[NL]int isSafe(int v, int c) {[NL][IND]for (int i = 0; i < V; i++)[NL][IND][IND]if (grafic[v][i] && c == culori[i])[NL][IND][IND][IND]return 0;[NL][IND]return 1;[NL]}[NL]int colorare(int v, int m) {[NL][IND]if (v == V)[NL][IND][IND]return 1;[NL][IND]for (int c = 1; c <= m; c++) {[NL][IND][IND]if (isSafe(v, c)) {[NL][IND][IND][IND]culori[v] = c;[NL][IND][IND][IND]if (colorare(v + 1, m) == 1)[NL][IND][IND][IND][IND]return 1;[NL][IND][IND][IND]culori[v] = 0;[NL][IND][IND]}[NL][IND]}[NL][IND]return 0;[NL]}[NL]int main() {[NL][IND]int m = 3;[NL][IND]if (colorare(0, m) == 0)[NL][IND][IND]printf("Nu există soluție.");[NL][IND]else {[NL][IND][IND]for (int i = 0; i < V; i++)[NL][IND][IND][IND]printf("%d ", culori[i]);[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:93eb3a9a-m01-8552b0e4 ===
+[HARD] Într-un algoritm de backtracking pentru generarea permutărilor unui șir de numere, un elev a implementat următoarea funcție, dar a întâlnit o eroare de ordine a permutărilor generate. Care este problema și cum poate fi corectată?[KOD]#include <stdio.h>[NL]#define N 3[NL]void permutare(int *v, int start, int end) {[NL][IND]if (start == end) {[NL][IND][IND]for (int i = 0; i <= end; i++)[NL][IND][IND][IND]printf("%d ", v[i]);[NL][IND][IND]printf("\n");[NL][IND]} else {[NL][IND][IND]for (int i = start; i <= end; i++) {[NL][IND][IND][IND]int temp = v[start];[NL][IND][IND][IND]v[start] = v[i];[NL][IND][IND][IND]v[i] = temp;[NL][IND][IND][IND]permutare(v, start + 1, end);[NL][IND][IND][IND]temp = v[start];[NL][IND][IND][IND]v[start] = v[i];[NL][IND][IND][IND]v[i] = temp;[NL][IND][IND]}[NL][IND]}[NL]}[NL]int main() {[NL][IND]int v[N] = {1, 2, 3};[NL][IND]permutare(v, 0, N - 1);[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Utilizând metoda backtracking se
+
+=== source:e15dcb03-1d0d-49c1-bc54-858d29eade1b ===
+[MEDIUM] Se utilizează metoda backtracking
+}
+pentru a genera toate anagramele
+( permutări ale caractereor ) cuvântului
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Utilizând metoda backtracking se
+
+=== source:cf5128b2-188e-4925-b392-5bcdfeb4acba ===
+[MEDIUM] Se utilizează metoda backtracking
+}
+pentru a genera toate anagramele
+( permutări ale caractereor ) cuvântului
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Ce rezultat va afișa următorul cod C care utilizează backtracking pentru a găsi toate permutările unui șir de caractere, ținând cont de o condiție suplimentară: permutările trebuie să conțină litera 'a' în poziția finală?[KOD]#include <stdio.h>[NL]#include <string.h>[NL]void swap(char *x, char *y) {[NL][IND]char temp = *x;[NL][IND]*x = *y;[NL][IND]*y = temp;[NL]}[NL]void permute(char *str, int l, int r) {[NL][IND]if (l == r) {[NL][IND][IND]if (str[r] == 'a')[NL][IND][IND][IND]printf("%s\n", str);[NL][IND]} else {[NL][IND][IND]for (int i = l; i <= r; i++) {[NL][IND][IND][IND]swap((str+l), (str+i));[NL][IND][IND][IND]permute(str, l+1, r);[NL][IND][IND][IND]swap((str+l), (str+i));[NL][IND][IND]}[NL][IND]}[NL]}[NL]int main() {[NL][IND]char str[] = "abc";[NL][IND]int n = strlen(str);[NL][IND]permute(str, 0, n-1);[NL][IND]return 0;[NL]}[/KOD]Ce se va afișa?
+
+=== source:cf5128b2-m01-0d3bcd5d ===
+[HARD] Analizați codul C de mai jos care aplică backtracking pentru a rezolva problema labirintului. Există o eroare subtilă care poate duce la un rezultat incorect. Care este problema și ce efect are asupra rezultatelor?[KOD]#include <stdio.h>[NL]#define N 4[NL]int labirint[N][N] = {{1, 0, 0, 0},[NL][IND][IND] {1, 1, 0, 1},[NL][IND][IND] {0, 1, 0, 0},[NL][IND][IND] {1, 1, 1, 1}};[NL]int sol[N][N];[NL]int isSafe(int x, int y) {[NL][IND]return (x >= 0 && x < N && y >= 0 && y < N && labirint[x][y] == 1);[NL]}[NL]int solveLabirint(int x, int y) {[NL][IND]if (x == N - 1 && y == N - 1) {[NL][IND][IND]sol[x][y] = 1;[NL][IND][IND]return 1;[NL][IND]}[NL][IND]if (isSafe(x, y)) {[NL][IND][IND]sol[x][y] = 1;[NL][IND][IND]if (solveLabirint(x + 1, y) == 1) [NL][IND][IND][IND]return 1;[NL][IND][IND]if (solveLabirint(x, y + 1) == 0) [NL][IND][IND][IND]return 0;[NL][IND][IND]sol[x][y] = 0;[NL][IND]}[NL][IND]return 0;[NL]}[NL]int main() {[NL][IND]solveLabirint(0, 0);[NL][IND]for (int i = 0; i < N; i++) {[NL][IND][IND]for (int j = 0; j < N; j++) {[NL][IND][IND][IND]printf("%d ", sol[i][j]);[NL][IND][IND]}[NL][IND][IND]printf("\n");[NL][IND]}[NL][IND]return 0;[NL]}[/KOD]
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Utilizând metoda backtracking se genereaza˘ toate
+
+=== source:e0487b99-2cb9-47e7-a23c-f1e31982e506 ===
+[MEDIUM] (3p.) Utilizândmetodabacktrackingsegenereaza˘toateper- B. O(n2·m)
+muta˘rilemultimii[1,2,3,4]. Daca˘primeletreipermuta˘rigen- C. O(n3)
+,
+eratesunt,înaceasta˘ordine: 1234, 1243, 1324,precizaticare D. O(n·m)
+,
+estepermutareagenerata˘imediatdupa˘3412. E. O(n2+m)
+A. 3421 F. O(n2·m2)
+VariantaX|Pagina4din5
+UNIVERSITATEA POLITEHNICA TIMISOARA
+,
+SESIUNEA: APRILIE 2025, DATA: 12.04.2025
+PROBA: Concursul de Informatica "ALEXANDRU ROGOJAN"
+Varianta: X
+Question Key
+1 A
+2 D
+3 C
+4 D
+5 F
+6 C
+7 B
+8 E
+9 D
+10 F
+11 A
+12 E
+13 E
+14 B
+15 A
+16 F
+17 D
+18 D
+19 D
+20 A
+21 B
+22 D
+23 D
+24 F
+25 A
+26 D
+27 E
+28 A
+29 E
+30 F
+Membricomisieideelaborareasubiectelor:
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Ce valoare va returna funcția principală după execuția următorului cod care folosește backtracking pentru a găsi suma tuturor submulțimilor unui set care conțin cel puțin două elemente și sunt divizibile cu 5?[KOD]#include <stdio.h>[NL]#define N 4[NL]int sol[N];[NL]int sumaSubmultimi(int *v, int n, int k, int suma) {[NL][IND]if (k >= 2 && suma % 5 == 0)[NL][IND][IND]return suma;[NL][IND]int total = 0;[NL][IND]for (int i = 0; i < n; i++) {[NL][IND][IND]sol[k] = v[i];[NL][IND][IND]total += sumaSubmultimi(v + i + 1, n - i - 1, k + 1, suma + v[i]);[NL][IND]}[NL][IND]return total;[NL]}[NL]int main() {[NL][IND]int v[N] = {1, 5, 10, 15};[NL][IND]int total = sumaSubmultimi(v, N, 0, 0);[NL][IND]printf("%d", total);[NL][IND]return total;[NL]}[/KOD]Alege varianta corectă.
+
+=== source:e0487b99-m01-7682b934 ===
+[MEDIUM] Analizați următorul cod C care utilizează backtracking pentru a determina numărul de moduri în care se poate umple un tablou de dimensiune n cu numere de la 1 la m astfel încât să nu existe două numere alăturate egale. Care va fi valoarea returnată de funcția principală pentru n=3 și m=2?[KOD]#include <stdio.h>[NL]int countWays(int n, int m, int prev) {[NL][IND]if (n == 0)[NL][IND][IND]return 1;[NL][IND]int count = 0;[NL][IND]for (int i = 1; i <= m; i++) {[NL][IND][IND]if (i != prev)[NL][IND][IND][IND]count += countWays(n - 1, m, i);[NL][IND]}[NL][IND]return count;[NL]}[NL]int main() {[NL][IND]int n = 3, m = 2;[NL][IND]int result = countWays(n, m, 0);[NL][IND]printf("%d", result);[NL][IND]return result;[NL]}[/KOD]

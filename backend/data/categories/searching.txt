@@ -1,0 +1,118 @@
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Considerândca˘unoctetesteformatdin8bitisica˘tipul while (!eSortat){
+, , 3
+de date uint16_t reprezinta˘ un întreg fa˘ra˘ semn, pe o dimen- eSortat=1;
+4
+siunede16biti,câtioctetiocupa˘înmemorieurma˘torultablou, for (int i=0; i<n-1; i++){
+, , , 5
+declaratcasiuint16_t v[10]? if (t[i]>t[i+1]){
+, 6
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Seconsidera˘cerintaurmatoare: C. 4950
+,
+Se dă un şir x format din n numere naturale D. 5000
+nenule. Pentru fiecare element x i din şir să se E. 9900
+verifice dacă există un număr k astfel încât
+F. 9000
+elementul x să fie egal cu suma primelor k elemente
+i 5. (3p.) Seconsidera˘functiademaijos. Ceseafiseazalaapelul
+din şir. ,
+f(5)?
+Pentru aceasta˘ cerinta˘ exista˘ un algoritm optim de rezolvare
+,
+avândcomplexitateadetimp: 1 void f(int x) {
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Caredintreurma˘toareleexpresiiarevaloareadeade- 4. (3p.) Seconsidera˘functiademaijos. Ceseafiseazalaapelul
+,
+va˘rAdevaratdaca˘sinumaidaca˘valoareavariabileiîntregifa˘ra˘ f(5)?
+,
+semnneunnumarputerealui2?
+void f(int x) {
+1
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[EASY] (3p.) Pentru a verifica daca˘ în tabloul unidimensional }
+6
+(6,7,11,15,16,25,30)exista˘elementulcuvaloareax=11,se
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Caredintreurma˘toareleexpresiiarevaloareadeade- tablouri de numere întregi, ordonate cresca˘tor, având m si re-
+,
+va˘rAdevaratdaca˘sinumaidaca˘valoareavariabileiîntregifa˘ra˘ spectivnelemente,secunoasteunalgoritmoptimderezolvare,
+, ,
+semnneunnumarputerealui2? avândcomplexitateadetimp:
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Pentru a verifica daca˘ în tabloul unidimensional
+
+=== source:ad961685-c299-4c15-8ad0-4883d6c08b13 ===
+[MEDIUM] (3p.) Seconsidera˘cerintaurmatoare: A. 64
+,
+Se dă un şir x format din n numere naturale B. 120
+nenule. Pentru fiecare element x din şir să se C. 24
+i
+verifice dacă există un număr k astfel încât D. 720
+elementul x i să fie egal cu suma primelor k elemente E. 48
+din şir.
+F. 6
+Pentru aceasta˘ cerinta˘ exista˘ un algoritm optim de rezolvare
+, 18. (3p.) Seconsidera˘functiaCdemaijos. Ceseafiseaza˘pen-
+avândcomplexitateadetimp: ,
+truapelulf(2,9)?
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Which of the following is true about the binary search algorithm when applied to a sorted array?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] Which of the following modifications can improve the performance of a linear search on an unsorted list?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care dintre următoarele algoritmuri de căutare are complexitatea medie de timp O(log n)?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Care dintre următoarele algoritmuri de căutare este cel mai eficient pentru a găsi un element într-un arbore binar de căutare echilibrat?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Se aplica˘ algorimtul se cautare binara pentru ele-
+cuvintele formate din cinci caractere distincte ale multimii
+mentulX=23invectorulcuelementele[23, 15, 20, 25, 30,
+[a,b,c,d,e,f]. Primele cinci solutii generate sunt: abc
+,
+de,
+35, 45]. Caresuntelementeledinvectorulcucaresevacom- abcdf, abced, abcef, abcfd. In , dicati care sunt cuvintele
+paraXinaplicareametodei.
+generateimediatînfa¸ta(inaintea)solu¸tiei
+,
+dcbae,darsiimediat
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Care dintre următoarele afirmații despre algoritmul de căutare binară este corectă atunci când se aplică pe un vector sortat de numere întregi?

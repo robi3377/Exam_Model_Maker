@@ -1,0 +1,172 @@
+
+=== source:54b42a53-7b67-4336-8212-0b4bb85a399a ===
+[MEDIUM] (3p.) Care este complexitatea de timp a algoritmului de- F. 20
+scrisprinfunctiaCdemaijos? 19. (3p.) Cesereturneazacaurmareaapeluluif(79804),con-
+void gen(int arr[], int n, int index, int siderandfunctiaCdefinitamaijos?
+1
+subset[]) { int f(int n) {
+1
+if (index == n) { int nr = 0;
+2 2
+printf("{ "); int p = 1;
+3 3
+for (int i = 0; i < n; i++) { while (n != 0) {
+4 4
+5 if (subset[i]) 5 int c = n % 10;
+printf("%d ", arr[i]); if (c > 0 && c < 9) {
+6 6
+} c = c + 1;
+7 7
+printf("}\n"); }
+8 8
+return; nr = nr + c ⁎ p;
+9 9
+} p = p ⁎ 10;
+10 10
+subset[index] = 1; n = n / 10;
+11 11
+gen(arr, n, index + 1, subset); }
+12 12
+subset[index] = 0; return nr;
+13 13
+gen(arr, n, index + 1, subset); }
+14 14
+}
+15
+int main() { A. 89915
+16
+int arr[] = {1, 2, 3, 4}; B. 50998
+17
+int n = 4; C. 80905
+18
+int subset[n]; D. 89905
+19
+gen(arr, n, 0, subset); E. 50908
+20
+} 20. (3p.) Cateciclurihamiltonieneexistaintr-ungrafneorien-
+21
+tatcompletcunnoduri? Consideramcadouaciclurisuntdiferite
+dacadiferaprincelputinomuchie.
+
+=== source:54b42a53-m01-ce08527d ===
+[MEDIUM] Consider a function that finds the sum of all elements in a 2D matrix of size n x n. What is the time complexity of this function?
+
+=== source:54b42a53-m02-ce08527d ===
+[MEDIUM] You are given a function that merges two sorted arrays, each of length n, into a single sorted array. What is the time complexity of this merge function?
+
+=== source:84586731-4c4a-41d1-887f-5e8ba9dadad5 ===
+[MEDIUM] (3p.) Care este complexitatea de timp a algoritmului de- F. 20
+scrisprinfunctiaCdemaijos? 19. (3p.) Cesereturneazacaurmareaapeluluif(79804),con-
+void gen(int arr[], int n, int index, int siderandfunctiaCdefinitamaijos?
+1
+subset[]) { int f(int n) {
+1
+if (index == n) { int nr = 0;
+2 2
+printf("{ "); int p = 1;
+3 3
+for (int i = 0; i < n; i++) { while (n != 0) {
+4 4
+5 if (subset[i]) 5 int c = n % 10;
+printf("%d ", arr[i]); if (c > 0 && c < 9) {
+6 6
+} c = c + 1;
+7 7
+printf("}\n"); }
+8 8
+return; nr = nr + c ⁎ p;
+9 9
+} p = p ⁎ 10;
+10 10
+subset[index] = 1; n = n / 10;
+11 11
+gen(arr, n, index + 1, subset); }
+12 12
+subset[index] = 0; return nr;
+13 13
+gen(arr, n, index + 1, subset); }
+14 14
+}
+15
+int main() { A. 89915
+16
+int arr[] = {1, 2, 3, 4}; B. 50998
+17
+int n = 4; C. 80905
+18
+int subset[n]; D. 89905
+19
+gen(arr, n, 0, subset); E. 50908
+20
+} 20. (3p.) Cateciclurihamiltonieneexistaintr-ungrafneorien-
+21
+tatcompletcunnoduri? Consideramcadouaciclurisuntdiferite
+dacadiferaprincelputinomuchie.
+
+=== source:84586731-m01-b9e91179 ===
+[MEDIUM] Care este complexitatea de timp a căutării binare într-un vector sortat de n elemente?
+
+=== source:84586731-m02-b9e91179 ===
+[MEDIUM] Se consideră un algoritm care sortează un vector de n elemente folosind metoda Bubble Sort. Care este complexitatea de timp a acestui algoritm în cel mai rău caz?
+
+=== source:c5fc6bf1-98b4-4a81-aa03-91f90bfdd6a0 ===
+[MEDIUM] (3p.) Care este complexitatea de timp a algoritmului de- F. 20
+scrisprinfunctiaCdemaijos? 19. (3p.) Cesereturneazacaurmareaapeluluif(79804),con-
+void gen(int arr[], int n, int index, int siderandfunctiaCdefinitamaijos?
+1
+subset[]) { int f(int n) {
+1
+if (index == n) { int nr = 0;
+2 2
+printf("{ "); int p = 1;
+3 3
+for (int i = 0; i < n; i++) { while (n != 0) {
+4 4
+5 if (subset[i]) 5 int c = n % 10;
+printf("%d ", arr[i]); if (c > 0 && c < 9) {
+6 6
+} c = c + 1;
+7 7
+printf("}\n"); }
+8 8
+return; nr = nr + c ⁎ p;
+9 9
+} p = p ⁎ 10;
+10 10
+subset[index] = 1; n = n / 10;
+11 11
+gen(arr, n, index + 1, subset); }
+12 12
+subset[index] = 0; return nr;
+13 13
+gen(arr, n, index + 1, subset); }
+14 14
+}
+15
+int main() { A. 89915
+16
+int arr[] = {1, 2, 3, 4}; B. 50998
+17
+int n = 4; C. 80905
+18
+int subset[n]; D. 89905
+19
+gen(arr, n, 0, subset); E. 50908
+20
+} 20. (3p.) Cateciclurihamiltonieneexistaintr-ungrafneorien-
+21
+tatcompletcunnoduri? Consideramcadouaciclurisuntdiferite
+dacadiferaprincelputinomuchie.
+
+=== source:c5fc6bf1-m01-1e26b8ef ===
+[MEDIUM] Având în vedere funcția următoare scrisă în limbajul C, care este complexitatea de timp a acesteia în cel mai rău caz?
+
+```c
+void exampleFunction(int n) {
+    for (int i = 0; i < n; i++) {
+        for (int j = i; j < n; j++) {
+            printf("%d %d", i, j);
+        }
+    }
+}
+```
